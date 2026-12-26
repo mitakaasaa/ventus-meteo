@@ -18,6 +18,19 @@ value is not the same as no value: delete the line instead.
 | `WEATHERD_BACKFILL_HOURS` | `168` | [How far back](#how-far-back-missed-data-is-collected) to collect what was missed, in hours. At most 168, `0` turns it off |
 | `RUST_LOG` | `info` | How much to log. `warn` leaves only problems, `info,ventus_collector=debug` shows more about collecting |
 
+## Request limits
+
+How they work for the caller is in [Read current values](../guide/read-current-values.md#request-limits).
+
+| Variable | Default | Meaning |
+|---|---|---|
+| `WEATHERD_HTTP_ANONYMOUS_PER_MINUTE` | `60` | Requests a minute without a key, for one address. Requests with a wrong key have a separate limit of the same size. `0` turns both off |
+| `WEATHERD_HTTP_USER_PER_MINUTE` | `600` | Requests a minute with a key, for one user. `0` turns it off |
+| `WEATHERD_HTTP_TRUSTED_PROXIES` | none | IP addresses of your own proxies, separated by commas: `127.0.0.1`. Behind a proxy, all requests come from its address. The service takes the real one from `X-Forwarded-For`, but only if the request comes from an address in this list. **Without it, all clients behind the proxy share one limit** |
+
+List only proxies that write `X-Forwarded-For` themselves, as Caddy does. Otherwise a client could write
+any address there and get around the limit.
+
 ## Database
 
 | Variable | Default | Meaning |

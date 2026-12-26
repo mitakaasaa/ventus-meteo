@@ -84,6 +84,10 @@ pub(crate) fn db_error(e: StorageError) -> Response {
         return bad_request("a parameter has a value that cannot be stored or compared");
     }
     tracing::error!(error = %e, "database query failed");
+    database_unavailable()
+}
+
+pub(crate) fn database_unavailable() -> Response {
     error(
         StatusCode::SERVICE_UNAVAILABLE,
         "database is unavailable".into(),

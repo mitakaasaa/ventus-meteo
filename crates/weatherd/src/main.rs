@@ -248,6 +248,7 @@ async fn serve(config: Config) -> Result<()> {
         monitor_handle,
         Some(storage),
         reloader,
+        config.http_limits,
         wait_for(shutdown_rx.clone()),
     );
     tasks.spawn_fallible("http api", async move {

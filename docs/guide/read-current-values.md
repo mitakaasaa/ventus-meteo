@@ -47,6 +47,21 @@ Ids that were not found are listed in `missing`; the rest of the answer is still
 If you need all stations all the time, [subscribe to live data](subscribe-to-live-data.md) instead of
 asking again and again.
 
+## Request limits
+
+| | Requests a minute | Counted for |
+|---|---|---|
+| without a key | 60 | your IP address (IPv6: the `/64` network) |
+| with a key | 600 | the user, all keys together |
+
+These are the defaults; the administrator can change them. You may send all of them at once: after that,
+the allowance refills evenly, one request a second without a key. A request for history counts as 5.
+
+Above the limit the answer is `429`. Wait as many seconds as the header `Retry-After` says.
+
+To use the higher limit, send your key with every request, also where it is not required:
+`-H "Authorization: Bearer $KEY"`. The administrator gives out the keys.
+
 ## Understand the answer
 
 | Field | Meaning | Unit |

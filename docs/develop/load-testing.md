@@ -28,6 +28,7 @@ with real stations.
    DATABASE_URL=postgres://weatherd:weatherd@localhost:5432/ventus_load \
      WEATHERD_PROVIDER=synthetic WEATHERD_SYNTHETIC_STATIONS=1000 \
      WEATHERD_MQTT_PORT=1884 WEATHERD_MQTT_CLIENT_ID=weatherd-load \
+     WEATHERD_HTTP_ANONYMOUS_PER_MINUTE=0 WEATHERD_HTTP_USER_PER_MINUTE=0 \
      WEATHERD_HTTP_ADDR=127.0.0.1:8090 target/release/weatherd
    ```
 

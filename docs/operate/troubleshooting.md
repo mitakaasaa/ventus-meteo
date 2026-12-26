@@ -43,6 +43,14 @@ Once a minute the log has a summary, for example `storage writer stats`. In it `
 - **`invalid value of WEATHERD_...`** or **`unknown source`**: a mistake in `.env`. Compare it with
   [Settings](../reference/settings.md).
 
+## Clients get 429 too early
+
+- **`requests come through a proxy that is not trusted`** in the log: the service sees only the address of the
+  proxy, so all clients share one limit. Set `WEATHERD_HTTP_TRUSTED_PROXIES`, see
+  [Request limits](../reference/settings.md#request-limits).
+- Many people behind one address, for example in an office: give them keys. With a key the user is counted, not
+  the address.
+
 ## A source brings nothing
 
 - **`poll failed`** with a growing `retry_in_s`: the source does not answer. The service keeps trying and

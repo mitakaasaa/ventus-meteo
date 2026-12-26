@@ -10,7 +10,6 @@ works.
 
 ## Before the first release
 
-- **Request limits for REST**: how many requests with a key and without.
 - **Comparison of sources** with each other and of stations with their neighbours. It should find sensors that
   are wrong by a constant amount, which the [monitor](develop/internals/station-monitor.md) cannot see. Known
   example: `dhmz-zavizan`.
