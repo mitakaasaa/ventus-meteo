@@ -3,11 +3,6 @@
 What is planned. Everything that is not listed here and is described in the [documentation](README.md) already
 works.
 
-## When the source code is opened
-
-- Switch on private vulnerability reporting ([CONTRIBUTING](../CONTRIBUTING.md) refers to it) and require the checks for
-  `master`.
-
 ## Before the first release
 
 - **Request limits for REST**: how many requests with a key and without.
