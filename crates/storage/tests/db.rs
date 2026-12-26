@@ -465,7 +465,9 @@ async fn precipitation_belongs_to_the_hour_it_ends(pool: PgPool) {
 ///   window are refreshed, and a change mark in a bucket on the edge would leave the window for
 ///   good, so the caught-up past would not get into the aggregate;
 /// - and it is narrower than the retention of raw data: otherwise a refresh would erase aggregates
-///   whose raw data is already gone.
+///   whose raw data is already gone;
+/// - compression of an aggregate begins past its refresh window: a refresh would have to change
+///   compressed chunks again and again.
 #[sqlx::test(migrations = "../../migrations")]
 async fn policies_match_the_backfill_depth(pool: PgPool) {
     let rows: Vec<(String, String, bool)> = sqlx::query_as(
@@ -473,6 +475,13 @@ async fn policies_match_the_backfill_depth(pool: PgPool) {
              CASE proc_name
                  WHEN 'policy_compression' THEN
                      (config->>'compress_after')::interval >= INTERVAL '7 days'
+                     AND NOT EXISTS (
+                         SELECT FROM timescaledb_information.jobs r
+                         WHERE r.hypertable_name = j.hypertable_name
+                             AND r.proc_name = 'policy_refresh_continuous_aggregate'
+                             AND (r.config->>'start_offset')::interval
+                                 >= (j.config->>'compress_after')::interval
+                     )
                  WHEN 'policy_retention' THEN
                      (config->>'drop_after')::interval = INTERVAL '30 days'
                  WHEN 'policy_refresh_continuous_aggregate' THEN
@@ -482,7 +491,7 @@ async fn policies_match_the_backfill_depth(pool: PgPool) {
                          + schedule_interval
                      AND (config->>'start_offset')::interval < INTERVAL '30 days'
              END
-         FROM timescaledb_information.jobs
+         FROM timescaledb_information.jobs j
          WHERE hypertable_name LIKE 'observation%'
          ORDER BY hypertable_name, proc_name",
     )
@@ -494,20 +503,81 @@ async fn policies_match_the_backfill_depth(pool: PgPool) {
         .map(|(table, proc, _)| (table.as_str(), proc.as_str()))
         .collect();
     let refresh = "policy_refresh_continuous_aggregate";
+    let compression = "policy_compression";
     assert_eq!(
         names,
         [
-            ("observation", "policy_compression"),
+            ("observation", compression),
             ("observation", "policy_retention"),
+            ("observation_1d", compression),
             ("observation_1d", refresh),
+            ("observation_1h", compression),
             ("observation_1h", refresh),
+            ("observation_precipitation_1d", compression),
             ("observation_precipitation_1d", refresh),
+            ("observation_precipitation_1h", compression),
             ("observation_precipitation_1h", refresh),
         ]
     );
     for (table, proc, ok) in &rows {
         assert!(ok, "{table}: {proc} does not match the backfill depth");
     }
+}
+
+/// Compressed hours and days read the same as before, and a measurement that comes late still gets
+/// into them.
+#[sqlx::test(migrations = "../../migrations")]
+async fn compressed_aggregates_read_and_refresh_as_before(pool: PgPool) {
+    stop_background_jobs(&pool).await;
+    let db = Storage::from_pool(pool.clone());
+    let t0 = day_start() - TimeDelta::days(3);
+    let hour = |h| t0 + TimeDelta::hours(h);
+    let report = |h: i64| Metrics {
+        temperature: Some(h as f32),
+        precipitation_1h: Some(0.5),
+        ..Metrics::default()
+    };
+    let rows: Vec<_> = (0..48)
+        .flat_map(|h| ["a", "b"].map(|id| obs(id, hour(h), report(h))))
+        .collect();
+    db.write(&[station("a"), station("b")], &rows)
+        .await
+        .expect("write");
+    run_refresh_policies(&pool).await;
+
+    let id = StationId::new("msc", "a");
+    let read = async || {
+        let hours = db.history_aggregate(&id, Resolution::Hour, hour(-1), hour(72), 100);
+        let days = db.history_aggregate(&id, Resolution::Day, hour(-24), hour(72), 100);
+        (hours.await.expect("hours"), days.await.expect("days"))
+    };
+    let before = read().await;
+    // 48 hours and the one that the report of 00:00 closes; the same for the days.
+    assert_eq!((before.0.len(), before.1.len()), (49, 3));
+
+    let compressed: i64 = sqlx::query_scalar(
+        "SELECT count(compress_chunk(c)) FROM unnest(ARRAY['observation_1h', 'observation_1d',
+             'observation_precipitation_1h', 'observation_precipitation_1d']) AS v,
+             show_chunks(v::regclass) AS c",
+    )
+    .fetch_one(&pool)
+    .await
+    .expect("compress");
+    assert!(compressed >= 4, "{compressed}");
+    assert_eq!(read().await, before);
+
+    let late = [obs("a", hour(5) + TimeDelta::minutes(30), temp(99.0))];
+    db.write(&[], &late).await.expect("write");
+    run_refresh_policies(&pool).await;
+    let (hours, days) = read().await;
+    assert_eq!((hours.len(), days.len()), (49, 3));
+    let max = |points: &[ventus_storage::Aggregate], bucket| {
+        let point = points.iter().find(|p| p.bucket == bucket).expect("point");
+        (point.samples, point.temperature.max)
+    };
+    assert_eq!(max(&hours, hour(5)), (2, Some(99.0)));
+    assert_eq!(max(&hours, hour(6)), (1, Some(6.0)));
+    assert_eq!(max(&days, t0), (25, Some(99.0)));
 }
 
 /// Compressed chunks give the same minutes and the same last observation as uncompressed ones (the

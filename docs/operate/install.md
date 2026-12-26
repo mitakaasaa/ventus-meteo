@@ -9,7 +9,7 @@ instead: it takes one command per part.
 ## Before you start
 
 - A Linux server with systemd. The steps are written for Debian and Ubuntu.
-- 2 processor cores, 4 GB of memory and 60 GB of disk for the first year with the default sources.
+- 2 processor cores, 4 GB of memory and 30 GB of disk for the first year with the default sources.
   [How much space the data takes](troubleshooting.md#the-disk-is-full) explains the number.
 - A domain name that points to the server. The examples use `weather.example.org`.
 - [Docker with Docker Compose](https://docs.docker.com/engine/install/), and
