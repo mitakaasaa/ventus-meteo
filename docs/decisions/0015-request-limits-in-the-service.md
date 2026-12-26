@@ -19,6 +19,8 @@ that asks for history without a pause could take them all.
   the database.
 - `X-Forwarded-For` is believed only from proxies named in the settings.
 - One task owns the counters, in memory. `/healthz` and `/openapi.json` have no limit.
+- `/v1/logout` takes nothing from the allowance of the user: whoever uses it up with a stolen key must not keep
+  the owner from revoking the key.
 
 ## Alternatives
 
@@ -29,7 +31,8 @@ that asks for history without a pause could take them all.
 ## Consequences
 
 - After a restart everybody has a full allowance.
-- Behind a proxy that is not named in the settings, all clients share one limit. The log warns about it.
+- Behind a proxy that is not named in the settings, all clients share one limit. The log warns about it
+  if the proxy is on the same host or in a private network.
 - A valid key is refused while its address has used up the allowance for wrong keys.
 - At most 100,000 clients are counted at once. In an attack from more addresses, the rest are not limited;
   only something in front of the service can help there.

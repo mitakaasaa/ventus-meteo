@@ -20,7 +20,7 @@ use axum::middleware::Next;
 use axum::response::{IntoResponse, Response};
 use tokio::sync::{Semaphore, mpsc, oneshot};
 use ventus_core::UserName;
-use ventus_storage::Storage;
+use ventus_storage::{KeyHash, Storage};
 
 use crate::auth::{ApiKey, AuthError, Caller, request_key};
 use crate::error::error;
@@ -32,13 +32,21 @@ const PERIOD: Duration = Duration::from_secs(60);
 const HISTORY_PATH: &str = "/v1/history/{station}";
 const HISTORY_COST: u32 = 5;
 
+/// Free for a user: whoever has got hold of a key and uses up the allowance must not keep the owner
+/// from revoking it. After one success the key is wrong, so it cannot be repeated.
+const LOGOUT_PATH: &str = "/v1/logout";
+
 /// How many keys are looked up at the same time. It keeps most connections to the database (5 by
 /// default) free for the handlers, and a flood of wrong keys cannot get far past its limit.
 const KEY_LOOKUPS: usize = 2;
 
-/// Longer than this we do not wait for the owner of a key: current values are served from memory
-/// and have to work while the database is down.
-const LOOKUP_TIMEOUT: Duration = Duration::from_secs(2);
+/// Longer than this a request does not wait for the owner of its key: current values are served
+/// from memory and have to work while the database is down.
+const ANSWER_TIMEOUT: Duration = Duration::from_secs(2);
+
+/// The lookup itself goes on after that, so that a wrong key is counted, but not forever: it holds
+/// one of the [`KEY_LOOKUPS`].
+const LOOKUP_TIMEOUT: Duration = Duration::from_secs(30);
 
 /// The most clients remembered at once. Only clients of the last minute are, so this is reached
 /// only in an attack from very many addresses. Clients that do not fit are not limited: refusing
@@ -266,7 +274,7 @@ impl RateLimiter {
                 peer.ip().to_canonical()
             });
         let trusted = &self.limits.trusted_proxies;
-        if peer.is_loopback()
+        if is_local(peer)
             && !trusted.contains(&peer)
             && self.limits.anonymous_per_minute > 0
             && headers.contains_key(FORWARDED_FOR)
@@ -287,34 +295,61 @@ impl RateLimiter {
         &self,
         key: &ApiKey,
         address: IpAddr,
-        storage: Option<&Storage>,
+        storage: Option<Storage>,
     ) -> Result<Caller, Response> {
         let Some(storage) = storage else {
             return Ok(Caller::NoDatabase);
         };
         let lookup = async {
             // The semaphore is never closed; without a permit we would only be less strict.
-            let _permit = self.key_lookups.acquire().await.ok();
-            // Under the permit: of a thousand wrong keys at once, only the allowed ones and the few
-            // that are already being looked up reach the database.
-            self.ask(Client::WrongKeys(address), 1, false)
-                .await
-                .map_err(Refusal::into_response)?;
-            match storage.user_by_key(&key.hash()).await {
-                Ok(Some(name)) => Ok(Caller::User(name)),
-                Ok(None) => Err(self.wrong_key(address).await),
-                Err(e) => {
-                    tracing::error!(error = %e, "cannot look up an api key");
-                    Ok(Caller::DatabaseFailed)
-                }
-            }
-        };
-        tokio::time::timeout(LOOKUP_TIMEOUT, lookup)
+            let permit = Arc::clone(&self.key_lookups).acquire_owned().await.ok();
+            // A task of its own: if the client closes the connection, the request is dropped here,
+            // but a wrong key must still be counted, and the permit has to be held for as long as
+            // the connection to the database is busy. The permits limit the number of tasks.
+            let limiter = self.clone();
+            let hash = key.hash();
+            tokio::spawn(async move {
+                let _permit = permit;
+                limiter.look_up(&hash, address, &storage).await
+            })
             .await
-            .unwrap_or_else(|_| {
+        };
+        match tokio::time::timeout(ANSWER_TIMEOUT, lookup).await {
+            Ok(Ok(found)) => found,
+            Ok(Err(e)) => {
+                tracing::error!(error = %e, "looking up an api key failed");
+                Ok(Caller::DatabaseFailed)
+            }
+            Err(_) => {
                 tracing::warn!("looking up an api key takes too long");
                 Ok(Caller::DatabaseFailed)
-            })
+            }
+        }
+    }
+
+    /// Runs under a permit: of a thousand wrong keys at once, only the allowed ones and the few
+    /// that are already being looked up reach the database.
+    async fn look_up(
+        &self,
+        hash: &KeyHash,
+        address: IpAddr,
+        storage: &Storage,
+    ) -> Result<Caller, Response> {
+        self.ask(Client::WrongKeys(address), 1, false)
+            .await
+            .map_err(Refusal::into_response)?;
+        match tokio::time::timeout(LOOKUP_TIMEOUT, storage.user_by_key(hash)).await {
+            Ok(Ok(Some(name))) => Ok(Caller::User(name)),
+            Ok(Ok(None)) => Err(self.wrong_key(address).await),
+            Ok(Err(e)) => {
+                tracing::error!(error = %e, "cannot look up an api key");
+                Ok(Caller::DatabaseFailed)
+            }
+            Err(_) => {
+                tracing::error!("the database does not answer whose an api key is");
+                Ok(Caller::DatabaseFailed)
+            }
+        }
     }
 
     async fn wrong_key(&self, address: IpAddr) -> Response {
@@ -333,7 +368,9 @@ fn forwarded_for(peer: IpAddr, headers: &HeaderMap, trusted: &[IpAddr]) -> IpAdd
         return peer;
     }
     let values = headers.get_all(FORWARDED_FOR).iter().rev();
-    for hop in values.flat_map(|value| value.to_str().unwrap_or_default().rsplit(',')) {
+    // Bytes: something unreadable written by the client must not hide what the proxy has added.
+    for hop in values.flat_map(|value| value.as_bytes().rsplit(|b| *b == b',')) {
+        let hop = str::from_utf8(hop).unwrap_or_default();
         let Ok(address) = hop.trim().parse::<IpAddr>() else {
             return peer;
         };
@@ -343,6 +380,15 @@ fn forwarded_for(peer: IpAddr, headers: &HeaderMap, trusted: &[IpAddr]) -> IpAdd
         }
     }
     peer
+}
+
+/// On this host or in a private network: where one's own proxy usually is. A client from the
+/// internet can send `X-Forwarded-For` too, and that says nothing about a proxy.
+fn is_local(address: IpAddr) -> bool {
+    match address {
+        IpAddr::V4(v4) => v4.is_loopback() || v4.is_private(),
+        IpAddr::V6(v6) => v6.is_loopback() || v6.is_unique_local(),
+    }
 }
 
 /// IPv4: the address itself, IPv6: its `/64` network.
@@ -365,7 +411,7 @@ pub(crate) async fn check(State(gate): State<Gate>, mut request: Request, next: 
     let address = limiter.address(request.extensions(), request.headers());
     let caller = match request_key(request.headers()) {
         Ok(None) => Caller::Anonymous,
-        Ok(Some(key)) => match limiter.identify(&key, address, storage.as_ref()).await {
+        Ok(Some(key)) => match limiter.identify(&key, address, storage).await {
             Ok(caller) => caller,
             Err(response) => return response,
         },
@@ -377,10 +423,10 @@ pub(crate) async fn check(State(gate): State<Gate>, mut request: Request, next: 
         Caller::Anonymous | Caller::NoDatabase | Caller::DatabaseFailed => Client::Address(address),
     };
     let path = request.extensions().get::<MatchedPath>();
-    let cost = if path.is_some_and(|path| path.as_str() == HISTORY_PATH) {
-        HISTORY_COST
-    } else {
-        1
+    let cost = match path.map(MatchedPath::as_str) {
+        Some(HISTORY_PATH) => HISTORY_COST,
+        Some(LOGOUT_PATH) if matches!(client, Client::User(_)) => 0,
+        _ => 1,
     };
     if let Err(refusal) = limiter.take(client, cost).await {
         return refusal.into_response();
@@ -471,7 +517,8 @@ mod tests {
         let resolve = |peer: &str, values: &[&str], trusted: &[IpAddr]| {
             let mut headers = HeaderMap::new();
             for value in values {
-                headers.append(FORWARDED_FOR, HeaderValue::from_str(value).expect("valid"));
+                let value = HeaderValue::from_bytes(value.as_bytes()).expect("valid");
+                headers.append(FORWARDED_FOR, value);
             }
             forwarded_for(ip(peer), &headers, trusted).to_string()
         };
@@ -484,12 +531,23 @@ mod tests {
             ("127.0.0.1", &["203.0.113.7, 10.0.0.2"], "203.0.113.7"),
             ("127.0.0.1", &["::ffff:203.0.113.7"], "203.0.113.7"),
             ("127.0.0.1", &["203.0.113.7, unknown"], "127.0.0.1"),
+            ("127.0.0.1", &["ÿ, 203.0.113.7"], "203.0.113.7"),
             ("127.0.0.1", &[], "127.0.0.1"),
             ("192.0.2.5", &["203.0.113.7"], "192.0.2.5"),
         ] {
             assert_eq!(resolve(peer, values, &trusted), expected, "{values:?}");
         }
         assert_eq!(resolve("127.0.0.1", &["203.0.113.7"], &[]), "127.0.0.1");
+    }
+
+    #[test]
+    fn own_proxies_are_local() {
+        for address in ["127.0.0.1", "172.18.0.2", "::1", "fd00::2"] {
+            assert!(is_local(ip(address)), "{address}");
+        }
+        for address in ["203.0.113.7", "2001:db8::1"] {
+            assert!(!is_local(ip(address)), "{address}");
+        }
     }
 
     #[test]

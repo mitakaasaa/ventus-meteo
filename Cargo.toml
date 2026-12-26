@@ -27,7 +27,7 @@ roxmltree = "0.21.3"
 # Without default features: HTTP/2, system-proxy and charset are not needed; TLS is rustls.
 reqwest = { version = "0.13.5", default-features = false, features = ["rustls", "gzip"] }
 
-# Without default features: form, matched-path, original-uri, tower-log are not needed.
+# Without default features: form, original-uri, tower-log are not needed.
 axum = { version = "0.8.9", default-features = false, features = ["http1", "json", "matched-path", "query", "tokio", "tracing"] }
 utoipa = { version = "6.0.0", features = ["chrono", "uuid"] }
 tower = { version = "0.5.3", features = ["util"] }

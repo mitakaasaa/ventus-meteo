@@ -5,6 +5,7 @@
 mod common;
 
 use std::net::SocketAddr;
+use std::time::Duration;
 
 use axum::Router;
 use axum::body::{Body, to_bytes};
@@ -227,6 +228,54 @@ async fn a_flood_of_wrong_keys_stays_within_the_limit(pool: PgPool) {
         }
     }
     assert_eq!(unauthorized, 2);
+}
+
+/// Closing the connection early neither saves the attempt nor frees the place in the queue to the
+/// database while the query is still running.
+#[sqlx::test(migrations = "../../migrations")]
+async fn an_abandoned_wrong_key_is_counted(pool: PgPool) {
+    let app = app(Some(Storage::from_pool(pool.clone())), limits());
+    let home = "203.0.113.1";
+    let mut slow = pool.begin().await.expect("transaction");
+    sqlx::raw_sql("LOCK TABLE api_key IN ACCESS EXCLUSIVE MODE")
+        .execute(&mut *slow)
+        .await
+        .expect("locked");
+    let wrong = || with_key(home, &ApiKey::generate().expect("os randomness"));
+    let busy = || pool.size() as usize - pool.num_idle();
+    for _ in 0..4 {
+        let key = wrong();
+        let request = status(&app, CHEAP, &key);
+        let abandoned = tokio::time::timeout(Duration::from_millis(100), request).await;
+        assert!(abandoned.is_err());
+    }
+    assert!(busy() <= 3, "the lock and two lookups, not {}", busy());
+    slow.rollback().await.expect("unlocked");
+    while busy() > 0 {
+        tokio::time::sleep(Duration::from_millis(10)).await;
+    }
+    tokio::time::sleep(Duration::from_millis(100)).await;
+    assert_eq!(status(&app, CHEAP, &wrong()).await, REFUSED);
+}
+
+/// Whoever uses up the allowance with a stolen key does not keep its owner from revoking it.
+#[sqlx::test(migrations = "../../migrations")]
+async fn a_key_can_be_revoked_without_an_allowance(pool: PgPool) {
+    let storage = Storage::from_pool(pool);
+    let key = new_key(&storage, "alice").await;
+    let app = app(Some(storage), limits());
+    let alice = with_key("203.0.113.1", &key);
+    for _ in 0..6 {
+        assert_eq!(status(&app, CHEAP, &alice).await, REACHED);
+    }
+    assert_eq!(status(&app, CHEAP, &alice).await, REFUSED);
+    let logout = Request::post("/v1/logout")
+        .header(header::AUTHORIZATION, format!("Bearer {}", key.reveal()))
+        .body(Body::empty())
+        .expect("valid request");
+    let answer = app.clone().oneshot(logout).await.expect("never fails");
+    assert_eq!(answer.status(), StatusCode::NO_CONTENT);
+    assert_eq!(status(&app, CHEAP, &alice).await, StatusCode::UNAUTHORIZED);
 }
 
 /// Current values are in memory: with the database down a key must not take them away.
