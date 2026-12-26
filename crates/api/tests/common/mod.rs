@@ -10,6 +10,7 @@ use chrono::{DateTime, DurationRound, SecondsFormat, TimeDelta, Utc};
 use serde_json::Value;
 use sqlx::PgPool;
 use tower::ServiceExt;
+use ventus_api::{Limits, RateLimiter, rate_limiter};
 use ventus_core::{Source, StationAliases, StationId, StationInfo};
 use ventus_processor::{query_channel, reload_channel};
 use ventus_storage::Storage;
@@ -22,7 +23,12 @@ pub fn router(storage: Option<Storage>) -> Router {
         ventus_monitor::query_channel().0,
         storage,
         reload_channel().0,
+        no_limits(),
     )
+}
+
+pub fn no_limits() -> RateLimiter {
+    rate_limiter(Limits::off()).0
 }
 
 /// The response to a `GET`: status and body. The body is JSON for any status, errors included.

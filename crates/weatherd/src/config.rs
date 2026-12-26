@@ -2,12 +2,13 @@
 //! structs.
 
 use std::env::VarError;
-use std::net::SocketAddr;
+use std::net::{IpAddr, SocketAddr};
 use std::str::FromStr;
 use std::time::Duration;
 
 use anyhow::{Context, Result, bail, ensure};
 use chrono::TimeDelta;
+use ventus_api::Limits;
 use ventus_collector::RunnerConfig;
 use ventus_collector::dwd_synop::DwdSynopConfig;
 use ventus_collector::esoh::ESohConfig;
@@ -30,6 +31,7 @@ const MAX_BACKFILL_HOURS: u32 = 7 * 24;
 pub struct Config {
     /// Address of the REST API. Only localhost by default; in a container, `0.0.0.0:8080`.
     pub http_addr: SocketAddr,
+    pub http_limits: Limits,
     /// Contains the password, which is why `Config` has no `Debug`: it will not get into a log by
     /// accident.
     pub database_url: String,
@@ -344,6 +346,7 @@ impl Config {
                 "WEATHERD_HTTP_ADDR",
                 SocketAddr::from(([127, 0, 0, 1], 8080)),
             )?,
+            http_limits: http_limits()?,
             database_url: database_url()?,
             db_max_connections: nonzero_or("WEATHERD_DB_MAX_CONNECTIONS", 5)?,
             db_restore_connections: nonzero_or("WEATHERD_DB_RESTORE_CONNECTIONS", 8)?,
@@ -371,6 +374,31 @@ impl Config {
         check_mqtt(sources, &config.mqtt.client_id)?;
         Ok(config)
     }
+}
+
+fn http_limits() -> Result<Limits> {
+    const PROXIES: &str = "WEATHERD_HTTP_TRUSTED_PROXIES";
+    let default = Limits::default();
+    let proxies: String = env_or(PROXIES, String::new())?;
+    Ok(Limits {
+        anonymous_per_minute: env_or(
+            "WEATHERD_HTTP_ANONYMOUS_PER_MINUTE",
+            default.anonymous_per_minute,
+        )?,
+        user_per_minute: env_or("WEATHERD_HTTP_USER_PER_MINUTE", default.user_per_minute)?,
+        trusted_proxies: addresses(&proxies)
+            .with_context(|| format!("invalid value of {PROXIES}: {proxies:?}"))?,
+    })
+}
+
+/// IP addresses separated by commas; an empty text is an empty list.
+fn addresses(list: &str) -> Result<Vec<IpAddr>> {
+    if list.trim().is_empty() {
+        return Ok(Vec::new());
+    }
+    list.split(',')
+        .map(|address| Ok(address.trim().parse::<IpAddr>()?.to_canonical()))
+        .collect()
 }
 
 /// A period in seconds. Zero is an error: a timer with a zero period panics, and polling without a
@@ -462,6 +490,15 @@ mod tests {
         assert_eq!(backfill_depth(0).expect("off"), TimeDelta::zero());
         assert_eq!(backfill_depth(168).expect("maximum"), TimeDelta::days(7));
         assert!(backfill_depth(169).is_err());
+    }
+
+    #[test]
+    fn proxies_are_a_list_of_addresses() {
+        assert!(addresses(" ").expect("empty").is_empty());
+        let list = addresses("127.0.0.1, ::1").expect("valid list");
+        assert_eq!(list.len(), 2);
+        assert!(addresses("127.0.0.1,").is_err());
+        assert!(addresses("localhost").is_err());
     }
 
     #[test]

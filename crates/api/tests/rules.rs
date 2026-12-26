@@ -817,6 +817,7 @@ async fn saved_rule_works_at_once(pool: PgPool) {
         ventus_monitor::query_channel().0,
         Some(storage),
         reloader,
+        common::no_limits(),
     );
     let alice = Client::new(&app, &key);
 

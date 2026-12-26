@@ -53,12 +53,15 @@ the data is used.
    POSTGRES_PASSWORD=$DB_PASSWORD
    DATABASE_URL=postgres://weatherd:$DB_PASSWORD@localhost:5432/weatherd
    WEATHERD_MQTT_PASSWORD=$(openssl rand -hex 24)
+   WEATHERD_HTTP_TRUSTED_PROXIES=127.0.0.1
    EOF
    umask 022
    ```
 
    Docker, the service and your shell all read this file. Write values without quotes and spaces. All
-   possible settings are in [Settings](../reference/settings.md).
+   possible settings are in [Settings](../reference/settings.md). The last line lets the service see the
+   addresses of the clients behind Caddy; it needs them for the
+   [request limits](../reference/settings.md#request-limits).
 
 4. Set up HTTPS. Replace the domain name in `Caddyfile` with yours, then:
 
@@ -113,8 +116,8 @@ The service collects data and starts again by itself after a failure or a reboot
 also downloads the last 7 days in the background. Current values do not wait for that.
 
 Everybody who knows the address can read the weather. The rules of a user are visible only to that user.
-There is no limit on how often somebody may ask, so if the address is public, consider a limit in front
-of the service.
+Everybody may send 60 requests a minute, and a user with a key 600. To change that, see
+[Request limits](../reference/settings.md#request-limits).
 
 ## If something goes wrong
 

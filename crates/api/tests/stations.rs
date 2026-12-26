@@ -102,7 +102,7 @@ fn router_of(monitor: Monitor, storage: Storage, api: Option<Storage>) -> Router
     tokio::spawn(async move { batches.closed().await });
     let (processor, _) = ventus_processor::query_channel(1);
     let reloader = ventus_processor::reload_channel().0;
-    ventus_api::router(processor, handle, api, reloader)
+    ventus_api::router(processor, handle, api, reloader, common::no_limits())
 }
 
 fn app(storage: Storage) -> Router {

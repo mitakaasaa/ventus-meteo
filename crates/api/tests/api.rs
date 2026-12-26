@@ -72,6 +72,7 @@ async fn app_with(observations: Vec<(&str, DateTime<Utc>, f32)>) -> Router {
         ventus_monitor::query_channel().0,
         None,
         reload_channel().0,
+        common::no_limits(),
     )
 }
 
@@ -368,7 +369,17 @@ async fn openapi_describes_all_endpoints_and_units() {
         security("/v1/events"),
         serde_json::json!([{}, {"api_key": []}])
     );
-    assert!(security("/v1/current").is_null());
+    // A key is not needed, but gives a higher limit.
+    assert_eq!(security("/v1/current"), security("/v1/events"));
+    assert!(security("/healthz").is_null());
+    for path in ["/v1/current", "/v1/rules", "/v1/history/{station}"] {
+        let responses = &body["paths"][path]["get"]["responses"];
+        assert!(responses["401"].is_object(), "{path}");
+        assert!(
+            responses["429"]["headers"]["Retry-After"].is_object(),
+            "{path}"
+        );
+    }
     for (list, fields) in [
         (
             "EventList",

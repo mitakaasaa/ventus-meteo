@@ -48,6 +48,16 @@ Find the text of the error or the symptom. All errors of the REST API look like
 - **The same event comes twice**: this is normal. Skip it by `id`, see
   [React to weather events](react-to-events.md#follow-the-events).
 
+## Requests
+
+- **`too many requests, try again in ... s`** (429): you have used up your
+  [request limit](read-current-values.md#request-limits). Wait as long as it says. If it happens often, use a
+  key, or [subscribe to live data](subscribe-to-live-data.md) instead of asking again and again.
+- **429 although you send a valid key and few requests**: either many requests with a wrong key came from your
+  address, so look for a program with an old key. Or the service cannot reach its database: then it does not
+  know whose key it is and applies the lower limit for your address.
+- **401 for current values, which need no key**: you sent a key, and it is wrong. Correct it or leave it out.
+
 ## Rules
 
 - **`API key is required`** (401): send the header `Authorization: Bearer ventus_...`.

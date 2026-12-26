@@ -5,13 +5,13 @@
 //! anonymous is allowed too. A name cannot be obtained past the check: the fields are private, and
 //! only the extractors create them.
 //!
-//! The key is checked in the database on every request, so revoking takes effect at once. A key
+//! The key is checked in the database on every request ([`crate::limits`]), so revoking takes effect at once. A key
 //! always has a lifetime, and `/v1/logout` ends it earlier.
 
 mod key;
 
 use axum::Router;
-use axum::extract::{FromRef, FromRequestParts, State};
+use axum::extract::{FromRequestParts, State};
 use axum::http::request::Parts;
 use axum::http::{HeaderMap, HeaderValue, StatusCode, header};
 use axum::response::{IntoResponse, Response};
@@ -21,11 +21,11 @@ use utoipa::openapi::security::{HttpAuthScheme, HttpBuilder, SecurityScheme};
 use ventus_core::UserName;
 use ventus_storage::Storage;
 
-use crate::error::{ErrorBody, db_error, error, no_database};
+use crate::error::{ErrorBody, database_unavailable, db_error, error, no_database};
 pub use key::ApiKey;
 
 /// Name of the scheme in OpenAPI (`security(("api_key" = []))`).
-const SCHEME: &str = "api_key";
+pub(crate) const SCHEME: &str = "api_key";
 
 #[derive(OpenApi)]
 #[openapi(paths(logout), modifiers(&ApiKeyScheme))]
@@ -88,7 +88,18 @@ async fn logout(
     }
 }
 
-/// The user of the request. Without a key, or with an invalid, expired or revoked one: 401.
+/// Who is asking. The middleware ([`crate::limits::check`]) finds it out once for each request and
+/// leaves it in the extensions; a wrong key does not get past it.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub(crate) enum Caller {
+    Anonymous,
+    User(UserName),
+    /// There is a key, but nothing to check it with. Only endpoints that need the user fail.
+    NoDatabase,
+    DatabaseFailed,
+}
+
+/// The user of the request. Without a key: 401.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub(crate) struct User(UserName);
 
@@ -109,32 +120,24 @@ impl MaybeUser {
     }
 }
 
-impl<S> FromRequestParts<S> for MaybeUser
-where
-    S: Send + Sync,
-    Option<Storage>: FromRef<S>,
-{
+impl<S: Send + Sync> FromRequestParts<S> for MaybeUser {
     type Rejection = AuthError;
 
-    async fn from_request_parts(parts: &mut Parts, state: &S) -> Result<Self, Self::Rejection> {
-        let Some(key) = request_key(&parts.headers)? else {
-            return Ok(Self(None));
-        };
-        let storage = Option::<Storage>::from_ref(state).ok_or(AuthError::NoDatabase)?;
-        let user = storage
-            .user_by_key(&key.hash())
-            .await
-            .map_err(AuthError::Database)?;
-        user.map(|name| Self(Some(name)))
-            .ok_or(AuthError::InvalidKey)
+    async fn from_request_parts(parts: &mut Parts, _: &S) -> Result<Self, Self::Rejection> {
+        match parts.extensions.get::<Caller>() {
+            Some(Caller::Anonymous) => Ok(Self(None)),
+            Some(Caller::User(name)) => Ok(Self(Some(name.clone()))),
+            Some(Caller::NoDatabase) => Err(AuthError::NoDatabase),
+            Some(Caller::DatabaseFailed) => Err(AuthError::DatabaseFailed),
+            None => {
+                tracing::error!("the route is not behind the middleware that checks keys");
+                Err(AuthError::DatabaseFailed)
+            }
+        }
     }
 }
 
-impl<S> FromRequestParts<S> for User
-where
-    S: Send + Sync,
-    Option<Storage>: FromRef<S>,
-{
+impl<S: Send + Sync> FromRequestParts<S> for User {
     type Rejection = AuthError;
 
     async fn from_request_parts(parts: &mut Parts, state: &S) -> Result<Self, Self::Rejection> {
@@ -144,7 +147,7 @@ where
 }
 
 /// The key of the request; `None`: there is no `Authorization` header.
-fn request_key(headers: &HeaderMap) -> Result<Option<ApiKey>, AuthError> {
+pub(crate) fn request_key(headers: &HeaderMap) -> Result<Option<ApiKey>, AuthError> {
     if !headers.contains_key(header::AUTHORIZATION) {
         return Ok(None);
     }
@@ -172,6 +175,8 @@ pub(crate) enum AuthError {
     /// Unknown, revoked, expired, or not looking like a key. We do not say what exactly is wrong.
     InvalidKey,
     NoDatabase,
+    /// The key could not be checked. The reason is already in the log.
+    DatabaseFailed,
     Database(ventus_storage::StorageError),
 }
 
@@ -187,6 +192,7 @@ impl IntoResponse for AuthError {
                 "API key is invalid, expired or revoked",
             ),
             Self::NoDatabase => no_database(),
+            Self::DatabaseFailed => database_unavailable(),
             Self::Database(e) => db_error(e),
         }
     }
@@ -194,10 +200,12 @@ impl IntoResponse for AuthError {
 
 fn unauthorized(challenge: &'static str, message: &str) -> Response {
     let mut response = error(StatusCode::UNAUTHORIZED, message.to_owned());
-    response.headers_mut().insert(
+    let headers = response.headers_mut();
+    headers.insert(
         header::WWW_AUTHENTICATE,
         HeaderValue::from_static(challenge),
     );
+    headers.insert(header::CACHE_CONTROL, HeaderValue::from_static("no-store"));
     response
 }
 
