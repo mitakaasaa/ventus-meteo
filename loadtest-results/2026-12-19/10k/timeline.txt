@@ -1,0 +1,37 @@
+2026-12-18T21:59:51.128Z === 10k: 10000 stations
+2026-12-18T21:59:51.534Z setup: users: 3, rules created: 50, enabled again: 0, disabled: 0; checked by the engine: 3 system and 50 user rules; keys: /home/mitakaasaa/Projects/ventus-meteo/loadtest-results/10k/keys.txt
+2026-12-18T21:59:51.677Z weatherd started (weatherd): pid 1221702 wrapper 1221697
+2026-12-18T21:59:51.678Z S1 start
+2026-12-18T21:59:56.681Z perf s1 enable
+2026-12-18T22:00:56.693Z perf s1 disable
+2026-12-18T22:14:51.918Z S1 end
+2026-12-18T22:14:51.920Z S2 start
+2026-12-18T22:34:51.929Z perf s2 enable
+2026-12-18T22:36:51.972Z perf s2 disable
+2026-12-18T23:14:52.498Z S2 end
+2026-12-18T23:14:52.500Z S4 start
+2026-12-18T23:19:22.508Z perf s4 enable
+2026-12-18T23:20:22.527Z perf s4 disable
+2026-12-18T23:25:52.655Z S4 end
+2026-12-18T23:25:52.658Z S5 start
+2026-12-18T23:27:52.665Z broker restart
+2026-12-18T23:27:53.346Z broker restarted
+2026-12-18T23:35:52.773Z S5 end
+2026-12-18T23:35:52.774Z weatherd stop: pid 1221702
+2026-12-18T23:35:52.975Z weatherd stopped
+2026-12-18T23:35:52.977Z S3 down for 3600 s
+2026-12-19T00:54:01.895Z weatherd started (weatherd-s3): pid 1330823 wrapper 1330823
+2026-12-19T00:54:01.901Z S3 start
+2026-12-19T01:09:02.100Z S3 end
+2026-12-19T01:09:02.102Z S6 setup --rules 0
+2026-12-19T01:09:02.238Z setup: users: 0, rules created: 0, enabled again: 0, disabled: 50; checked by the engine: 3 system and 0 user rules; keys: /home/mitakaasaa/Projects/ventus-meteo/loadtest-results/10k/keys-s6.txt
+2026-12-19T01:10:32.244Z S6 start
+2026-12-19T16:06:43.647Z S6 end
+2026-12-19T16:06:43.848Z rules back: users: 3, rules created: 0, enabled again: 50, disabled: 0; checked by the engine: 3 system and 50 user rules; keys: /home/mitakaasaa/Projects/ventus-meteo/loadtest-results/10k/keys.txt
+2026-12-19T16:08:13.853Z weatherd stop: pid 1330823
+2026-12-19T16:08:14.009Z weatherd stopped
+2026-12-19T16:08:14.137Z weatherd started (weatherd-heaptrack): pid 1364861 wrapper 1364837
+2026-12-19T16:08:14.139Z heaptrack start
+2026-12-19T16:23:14.365Z weatherd stop: pid 1364861
+2026-12-19T16:23:14.977Z weatherd stopped
+2026-12-19T16:23:14.978Z === 10k done

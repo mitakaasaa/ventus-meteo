@@ -1,0 +1,2945 @@
+at,name,cpu,mem
+2026-12-18T21:59:51Z,ventus-postgres-1,99.17%,179MiB / 7.412GiB
+2026-12-18T21:59:51Z,ventus-load-mosquitto-load-1,4.46%,20.02MiB / 7.412GiB
+2026-12-18T21:59:51Z,mem_available_mb,,2141
+2026-12-18T21:59:51Z,swap_used_mb,,5891
+2026-12-18T22:00:08Z,ventus-postgres-1,92.72%,208.9MiB / 7.412GiB
+2026-12-18T22:00:08Z,ventus-load-mosquitto-load-1,2.24%,100.6MiB / 7.412GiB
+2026-12-18T22:00:08Z,mem_available_mb,,2200
+2026-12-18T22:00:08Z,swap_used_mb,,5901
+2026-12-18T22:00:25Z,ventus-postgres-1,91.74%,278.3MiB / 7.412GiB
+2026-12-18T22:00:25Z,ventus-load-mosquitto-load-1,0.01%,116.5MiB / 7.412GiB
+2026-12-18T22:00:25Z,mem_available_mb,,2761
+2026-12-18T22:00:25Z,swap_used_mb,,6426
+2026-12-18T22:00:42Z,ventus-postgres-1,112.79%,325.1MiB / 7.412GiB
+2026-12-18T22:00:42Z,ventus-load-mosquitto-load-1,0.02%,115.8MiB / 7.412GiB
+2026-12-18T22:00:42Z,mem_available_mb,,2901
+2026-12-18T22:00:42Z,swap_used_mb,,6623
+2026-12-18T22:00:59Z,ventus-postgres-1,93.11%,412.9MiB / 7.412GiB
+2026-12-18T22:00:59Z,ventus-load-mosquitto-load-1,2.40%,143.5MiB / 7.412GiB
+2026-12-18T22:00:59Z,mem_available_mb,,2774
+2026-12-18T22:00:59Z,swap_used_mb,,6549
+2026-12-18T22:01:16Z,ventus-postgres-1,96.21%,490.8MiB / 7.412GiB
+2026-12-18T22:01:16Z,ventus-load-mosquitto-load-1,0.01%,143.5MiB / 7.412GiB
+2026-12-18T22:01:16Z,mem_available_mb,,2675
+2026-12-18T22:01:16Z,swap_used_mb,,6486
+2026-12-18T22:01:33Z,ventus-postgres-1,85.77%,545.9MiB / 7.412GiB
+2026-12-18T22:01:33Z,ventus-load-mosquitto-load-1,0.01%,143.5MiB / 7.412GiB
+2026-12-18T22:01:33Z,mem_available_mb,,2692
+2026-12-18T22:01:33Z,swap_used_mb,,6458
+2026-12-18T22:01:50Z,ventus-postgres-1,87.46%,608.8MiB / 7.412GiB
+2026-12-18T22:01:50Z,ventus-load-mosquitto-load-1,0.01%,143.3MiB / 7.412GiB
+2026-12-18T22:01:50Z,mem_available_mb,,2755
+2026-12-18T22:01:50Z,swap_used_mb,,6485
+2026-12-18T22:02:06Z,ventus-postgres-1,0.03%,644.8MiB / 7.412GiB
+2026-12-18T22:02:06Z,ventus-load-mosquitto-load-1,1.66%,170.6MiB / 7.412GiB
+2026-12-18T22:02:06Z,mem_available_mb,,2684
+2026-12-18T22:02:06Z,swap_used_mb,,6476
+2026-12-18T22:02:23Z,ventus-postgres-1,6.26%,644.9MiB / 7.412GiB
+2026-12-18T22:02:23Z,ventus-load-mosquitto-load-1,0.04%,170.7MiB / 7.412GiB
+2026-12-18T22:02:23Z,mem_available_mb,,2650
+2026-12-18T22:02:23Z,swap_used_mb,,6467
+2026-12-18T22:02:40Z,ventus-postgres-1,3.30%,644.8MiB / 7.412GiB
+2026-12-18T22:02:40Z,ventus-load-mosquitto-load-1,0.03%,170.2MiB / 7.412GiB
+2026-12-18T22:02:40Z,mem_available_mb,,2551
+2026-12-18T22:02:40Z,swap_used_mb,,6444
+2026-12-18T22:02:57Z,ventus-postgres-1,6.07%,645MiB / 7.412GiB
+2026-12-18T22:02:57Z,ventus-load-mosquitto-load-1,0.03%,170.4MiB / 7.412GiB
+2026-12-18T22:02:57Z,mem_available_mb,,2565
+2026-12-18T22:02:57Z,swap_used_mb,,6442
+2026-12-18T22:03:14Z,ventus-postgres-1,6.64%,646.1MiB / 7.412GiB
+2026-12-18T22:03:14Z,ventus-load-mosquitto-load-1,0.04%,174.9MiB / 7.412GiB
+2026-12-18T22:03:14Z,mem_available_mb,,2560
+2026-12-18T22:03:14Z,swap_used_mb,,6430
+2026-12-18T22:03:31Z,ventus-postgres-1,2.18%,645.7MiB / 7.412GiB
+2026-12-18T22:03:31Z,ventus-load-mosquitto-load-1,0.05%,174.9MiB / 7.412GiB
+2026-12-18T22:03:31Z,mem_available_mb,,2561
+2026-12-18T22:03:31Z,swap_used_mb,,6429
+2026-12-18T22:03:48Z,ventus-postgres-1,1.90%,645.4MiB / 7.412GiB
+2026-12-18T22:03:48Z,ventus-load-mosquitto-load-1,0.05%,174.9MiB / 7.412GiB
+2026-12-18T22:03:48Z,mem_available_mb,,2488
+2026-12-18T22:03:48Z,swap_used_mb,,6373
+2026-12-18T22:04:05Z,ventus-postgres-1,6.70%,650.2MiB / 7.412GiB
+2026-12-18T22:04:05Z,ventus-load-mosquitto-load-1,0.03%,180.3MiB / 7.412GiB
+2026-12-18T22:04:05Z,mem_available_mb,,2461
+2026-12-18T22:04:05Z,swap_used_mb,,6364
+2026-12-18T22:04:22Z,ventus-postgres-1,2.13%,646.9MiB / 7.412GiB
+2026-12-18T22:04:22Z,ventus-load-mosquitto-load-1,0.05%,180MiB / 7.412GiB
+2026-12-18T22:04:22Z,mem_available_mb,,2441
+2026-12-18T22:04:22Z,swap_used_mb,,6329
+2026-12-18T22:04:40Z,ventus-postgres-1,2.76%,647.3MiB / 7.412GiB
+2026-12-18T22:04:40Z,ventus-load-mosquitto-load-1,0.04%,179.5MiB / 7.412GiB
+2026-12-18T22:04:40Z,mem_available_mb,,2405
+2026-12-18T22:04:40Z,swap_used_mb,,6301
+2026-12-18T22:04:57Z,ventus-postgres-1,8.68%,646.9MiB / 7.412GiB
+2026-12-18T22:04:57Z,ventus-load-mosquitto-load-1,0.05%,179.7MiB / 7.412GiB
+2026-12-18T22:04:57Z,mem_available_mb,,2450
+2026-12-18T22:04:57Z,swap_used_mb,,6288
+2026-12-18T22:05:14Z,ventus-postgres-1,0.02%,647.8MiB / 7.412GiB
+2026-12-18T22:05:14Z,ventus-load-mosquitto-load-1,0.04%,184.6MiB / 7.412GiB
+2026-12-18T22:05:14Z,mem_available_mb,,2428
+2026-12-18T22:05:14Z,swap_used_mb,,6285
+2026-12-18T22:05:31Z,ventus-postgres-1,0.02%,647.8MiB / 7.412GiB
+2026-12-18T22:05:31Z,ventus-load-mosquitto-load-1,0.04%,184.3MiB / 7.412GiB
+2026-12-18T22:05:31Z,mem_available_mb,,2429
+2026-12-18T22:05:31Z,swap_used_mb,,6284
+2026-12-18T22:05:48Z,ventus-postgres-1,0.59%,647.2MiB / 7.412GiB
+2026-12-18T22:05:48Z,ventus-load-mosquitto-load-1,0.04%,184.3MiB / 7.412GiB
+2026-12-18T22:05:48Z,mem_available_mb,,2435
+2026-12-18T22:05:48Z,swap_used_mb,,6284
+2026-12-18T22:06:05Z,ventus-postgres-1,2.62%,648.3MiB / 7.412GiB
+2026-12-18T22:06:05Z,ventus-load-mosquitto-load-1,0.05%,184.3MiB / 7.412GiB
+2026-12-18T22:06:05Z,mem_available_mb,,2432
+2026-12-18T22:06:05Z,swap_used_mb,,6281
+2026-12-18T22:06:22Z,ventus-postgres-1,9.28%,649.7MiB / 7.412GiB
+2026-12-18T22:06:22Z,ventus-load-mosquitto-load-1,0.06%,189.9MiB / 7.412GiB
+2026-12-18T22:06:22Z,mem_available_mb,,2514
+2026-12-18T22:06:22Z,swap_used_mb,,6304
+2026-12-18T22:06:39Z,ventus-postgres-1,2.42%,649.5MiB / 7.412GiB
+2026-12-18T22:06:39Z,ventus-load-mosquitto-load-1,0.04%,189.2MiB / 7.412GiB
+2026-12-18T22:06:39Z,mem_available_mb,,2497
+2026-12-18T22:06:39Z,swap_used_mb,,6302
+2026-12-18T22:06:56Z,ventus-postgres-1,2.53%,650.1MiB / 7.412GiB
+2026-12-18T22:06:56Z,ventus-load-mosquitto-load-1,0.04%,189.5MiB / 7.412GiB
+2026-12-18T22:06:56Z,mem_available_mb,,2482
+2026-12-18T22:06:56Z,swap_used_mb,,6301
+2026-12-18T22:07:13Z,ventus-postgres-1,17.03%,651.1MiB / 7.412GiB
+2026-12-18T22:07:13Z,ventus-load-mosquitto-load-1,13.65%,196.7MiB / 7.412GiB
+2026-12-18T22:07:13Z,mem_available_mb,,2446
+2026-12-18T22:07:13Z,swap_used_mb,,6295
+2026-12-18T22:07:30Z,ventus-postgres-1,1.52%,651.6MiB / 7.412GiB
+2026-12-18T22:07:30Z,ventus-load-mosquitto-load-1,0.03%,195.8MiB / 7.412GiB
+2026-12-18T22:07:30Z,mem_available_mb,,2085
+2026-12-18T22:07:30Z,swap_used_mb,,6111
+2026-12-18T22:07:47Z,ventus-postgres-1,0.29%,651.5MiB / 7.412GiB
+2026-12-18T22:07:47Z,ventus-load-mosquitto-load-1,0.04%,195.8MiB / 7.412GiB
+2026-12-18T22:07:47Z,mem_available_mb,,2214
+2026-12-18T22:07:47Z,swap_used_mb,,6106
+2026-12-18T22:08:04Z,ventus-postgres-1,2.83%,649.5MiB / 7.412GiB
+2026-12-18T22:08:04Z,ventus-load-mosquitto-load-1,0.04%,195.8MiB / 7.412GiB
+2026-12-18T22:08:04Z,mem_available_mb,,2019
+2026-12-18T22:08:04Z,swap_used_mb,,5996
+2026-12-18T22:08:22Z,ventus-postgres-1,0.47%,650.9MiB / 7.412GiB
+2026-12-18T22:08:22Z,ventus-load-mosquitto-load-1,0.05%,200.3MiB / 7.412GiB
+2026-12-18T22:08:22Z,mem_available_mb,,2061
+2026-12-18T22:08:22Z,swap_used_mb,,5994
+2026-12-18T22:08:39Z,ventus-postgres-1,0.43%,650.9MiB / 7.412GiB
+2026-12-18T22:08:39Z,ventus-load-mosquitto-load-1,0.05%,200.1MiB / 7.412GiB
+2026-12-18T22:08:39Z,mem_available_mb,,2049
+2026-12-18T22:08:39Z,swap_used_mb,,5994
+2026-12-18T22:08:56Z,ventus-postgres-1,3.12%,651.9MiB / 7.412GiB
+2026-12-18T22:08:56Z,ventus-load-mosquitto-load-1,0.04%,200.6MiB / 7.412GiB
+2026-12-18T22:08:56Z,mem_available_mb,,2039
+2026-12-18T22:08:56Z,swap_used_mb,,5992
+2026-12-18T22:09:13Z,ventus-postgres-1,0.49%,652.1MiB / 7.412GiB
+2026-12-18T22:09:13Z,ventus-load-mosquitto-load-1,0.05%,200.1MiB / 7.412GiB
+2026-12-18T22:09:13Z,mem_available_mb,,2051
+2026-12-18T22:09:13Z,swap_used_mb,,5992
+2026-12-18T22:09:30Z,ventus-postgres-1,11.60%,655.8MiB / 7.412GiB
+2026-12-18T22:09:30Z,ventus-load-mosquitto-load-1,0.05%,202.4MiB / 7.412GiB
+2026-12-18T22:09:30Z,mem_available_mb,,2060
+2026-12-18T22:09:30Z,swap_used_mb,,5984
+2026-12-18T22:09:47Z,ventus-postgres-1,0.52%,655.8MiB / 7.412GiB
+2026-12-18T22:09:47Z,ventus-load-mosquitto-load-1,0.04%,202.1MiB / 7.412GiB
+2026-12-18T22:09:47Z,mem_available_mb,,2035
+2026-12-18T22:09:47Z,swap_used_mb,,5982
+2026-12-18T22:10:04Z,ventus-postgres-1,0.64%,756.6MiB / 7.412GiB
+2026-12-18T22:10:04Z,ventus-load-mosquitto-load-1,0.04%,202.1MiB / 7.412GiB
+2026-12-18T22:10:04Z,mem_available_mb,,1942
+2026-12-18T22:10:04Z,swap_used_mb,,5886
+2026-12-18T22:10:21Z,ventus-postgres-1,7.39%,757.4MiB / 7.412GiB
+2026-12-18T22:10:21Z,ventus-load-mosquitto-load-1,0.06%,203.8MiB / 7.412GiB
+2026-12-18T22:10:21Z,mem_available_mb,,1928
+2026-12-18T22:10:21Z,swap_used_mb,,5886
+2026-12-18T22:10:38Z,ventus-postgres-1,0.02%,757.2MiB / 7.412GiB
+2026-12-18T22:10:38Z,ventus-load-mosquitto-load-1,0.06%,203.3MiB / 7.412GiB
+2026-12-18T22:10:38Z,mem_available_mb,,1958
+2026-12-18T22:10:38Z,swap_used_mb,,5886
+2026-12-18T22:10:55Z,ventus-postgres-1,0.01%,756.6MiB / 7.412GiB
+2026-12-18T22:10:55Z,ventus-load-mosquitto-load-1,0.04%,203.3MiB / 7.412GiB
+2026-12-18T22:10:55Z,mem_available_mb,,1947
+2026-12-18T22:10:55Z,swap_used_mb,,5885
+2026-12-18T22:11:12Z,ventus-postgres-1,9.74%,757.2MiB / 7.412GiB
+2026-12-18T22:11:12Z,ventus-load-mosquitto-load-1,0.04%,203.3MiB / 7.412GiB
+2026-12-18T22:11:12Z,mem_available_mb,,1928
+2026-12-18T22:11:12Z,swap_used_mb,,5885
+2026-12-18T22:11:29Z,ventus-postgres-1,0.31%,757.2MiB / 7.412GiB
+2026-12-18T22:11:29Z,ventus-load-mosquitto-load-1,0.08%,204MiB / 7.412GiB
+2026-12-18T22:11:29Z,mem_available_mb,,1949
+2026-12-18T22:11:29Z,swap_used_mb,,5884
+2026-12-18T22:11:47Z,ventus-postgres-1,1.09%,757.7MiB / 7.412GiB
+2026-12-18T22:11:47Z,ventus-load-mosquitto-load-1,0.05%,204MiB / 7.412GiB
+2026-12-18T22:11:47Z,mem_available_mb,,1935
+2026-12-18T22:11:47Z,swap_used_mb,,5884
+2026-12-18T22:12:04Z,ventus-postgres-1,0.01%,757.2MiB / 7.412GiB
+2026-12-18T22:12:04Z,ventus-load-mosquitto-load-1,0.03%,204MiB / 7.412GiB
+2026-12-18T22:12:04Z,mem_available_mb,,1910
+2026-12-18T22:12:04Z,swap_used_mb,,5883
+2026-12-18T22:12:21Z,ventus-postgres-1,2.34%,757.5MiB / 7.412GiB
+2026-12-18T22:12:21Z,ventus-load-mosquitto-load-1,0.06%,204.2MiB / 7.412GiB
+2026-12-18T22:12:21Z,mem_available_mb,,1925
+2026-12-18T22:12:21Z,swap_used_mb,,5883
+2026-12-18T22:12:38Z,ventus-postgres-1,1.21%,757.8MiB / 7.412GiB
+2026-12-18T22:12:38Z,ventus-load-mosquitto-load-1,0.05%,204.2MiB / 7.412GiB
+2026-12-18T22:12:38Z,mem_available_mb,,1886
+2026-12-18T22:12:38Z,swap_used_mb,,5882
+2026-12-18T22:12:55Z,ventus-postgres-1,0.02%,757.4MiB / 7.412GiB
+2026-12-18T22:12:55Z,ventus-load-mosquitto-load-1,0.05%,204.4MiB / 7.412GiB
+2026-12-18T22:12:55Z,mem_available_mb,,1858
+2026-12-18T22:12:55Z,swap_used_mb,,5881
+2026-12-18T22:13:12Z,ventus-postgres-1,2.25%,757.6MiB / 7.412GiB
+2026-12-18T22:13:12Z,ventus-load-mosquitto-load-1,0.04%,204.2MiB / 7.412GiB
+2026-12-18T22:13:12Z,mem_available_mb,,1916
+2026-12-18T22:13:12Z,swap_used_mb,,5814
+2026-12-18T22:13:29Z,ventus-postgres-1,6.12%,758.2MiB / 7.412GiB
+2026-12-18T22:13:29Z,ventus-load-mosquitto-load-1,0.06%,204.8MiB / 7.412GiB
+2026-12-18T22:13:29Z,mem_available_mb,,1885
+2026-12-18T22:13:29Z,swap_used_mb,,5812
+2026-12-18T22:13:46Z,ventus-postgres-1,1.73%,758.2MiB / 7.412GiB
+2026-12-18T22:13:46Z,ventus-load-mosquitto-load-1,0.04%,204.4MiB / 7.412GiB
+2026-12-18T22:13:46Z,mem_available_mb,,1878
+2026-12-18T22:13:46Z,swap_used_mb,,5812
+2026-12-18T22:14:03Z,ventus-postgres-1,0.01%,757.2MiB / 7.412GiB
+2026-12-18T22:14:03Z,ventus-load-mosquitto-load-1,0.04%,204.4MiB / 7.412GiB
+2026-12-18T22:14:03Z,mem_available_mb,,1849
+2026-12-18T22:14:03Z,swap_used_mb,,5809
+2026-12-18T22:14:20Z,ventus-postgres-1,10.88%,757.7MiB / 7.412GiB
+2026-12-18T22:14:20Z,ventus-load-mosquitto-load-1,0.05%,204.4MiB / 7.412GiB
+2026-12-18T22:14:20Z,mem_available_mb,,1894
+2026-12-18T22:14:20Z,swap_used_mb,,5809
+2026-12-18T22:14:37Z,ventus-postgres-1,0.03%,758.5MiB / 7.412GiB
+2026-12-18T22:14:37Z,ventus-load-mosquitto-load-1,0.04%,204.7MiB / 7.412GiB
+2026-12-18T22:14:37Z,mem_available_mb,,1918
+2026-12-18T22:14:37Z,swap_used_mb,,5803
+2026-12-18T22:14:54Z,ventus-postgres-1,0.01%,756.9MiB / 7.412GiB
+2026-12-18T22:14:54Z,ventus-load-mosquitto-load-1,0.06%,204.8MiB / 7.412GiB
+2026-12-18T22:14:54Z,mem_available_mb,,1850
+2026-12-18T22:14:54Z,swap_used_mb,,5789
+2026-12-18T22:15:11Z,ventus-postgres-1,6.93%,756.4MiB / 7.412GiB
+2026-12-18T22:15:11Z,ventus-load-mosquitto-load-1,0.04%,204.6MiB / 7.412GiB
+2026-12-18T22:15:11Z,mem_available_mb,,1840
+2026-12-18T22:15:11Z,swap_used_mb,,5787
+2026-12-18T22:15:28Z,ventus-postgres-1,0.01%,753.6MiB / 7.412GiB
+2026-12-18T22:15:28Z,ventus-load-mosquitto-load-1,7.00%,206MiB / 7.412GiB
+2026-12-18T22:15:28Z,mem_available_mb,,1793
+2026-12-18T22:15:28Z,swap_used_mb,,5774
+2026-12-18T22:15:46Z,ventus-postgres-1,0.02%,753.7MiB / 7.412GiB
+2026-12-18T22:15:46Z,ventus-load-mosquitto-load-1,0.04%,204.7MiB / 7.412GiB
+2026-12-18T22:15:46Z,mem_available_mb,,1884
+2026-12-18T22:15:46Z,swap_used_mb,,5773
+2026-12-18T22:16:03Z,ventus-postgres-1,2.40%,754.4MiB / 7.412GiB
+2026-12-18T22:16:03Z,ventus-load-mosquitto-load-1,0.06%,204.7MiB / 7.412GiB
+2026-12-18T22:16:03Z,mem_available_mb,,1861
+2026-12-18T22:16:03Z,swap_used_mb,,5772
+2026-12-18T22:16:20Z,ventus-postgres-1,0.42%,754.3MiB / 7.412GiB
+2026-12-18T22:16:20Z,ventus-load-mosquitto-load-1,0.06%,204.7MiB / 7.412GiB
+2026-12-18T22:16:20Z,mem_available_mb,,1870
+2026-12-18T22:16:20Z,swap_used_mb,,5772
+2026-12-18T22:16:37Z,ventus-postgres-1,1.54%,755.1MiB / 7.412GiB
+2026-12-18T22:16:37Z,ventus-load-mosquitto-load-1,0.04%,205.2MiB / 7.412GiB
+2026-12-18T22:16:37Z,mem_available_mb,,1843
+2026-12-18T22:16:37Z,swap_used_mb,,5770
+2026-12-18T22:16:54Z,ventus-postgres-1,2.53%,755.7MiB / 7.412GiB
+2026-12-18T22:16:54Z,ventus-load-mosquitto-load-1,0.05%,204.8MiB / 7.412GiB
+2026-12-18T22:16:54Z,mem_available_mb,,1854
+2026-12-18T22:16:54Z,swap_used_mb,,5770
+2026-12-18T22:17:11Z,ventus-postgres-1,0.37%,754.7MiB / 7.412GiB
+2026-12-18T22:17:11Z,ventus-load-mosquitto-load-1,0.04%,204.8MiB / 7.412GiB
+2026-12-18T22:17:11Z,mem_available_mb,,1852
+2026-12-18T22:17:11Z,swap_used_mb,,5770
+2026-12-18T22:17:28Z,ventus-postgres-1,0.38%,755.5MiB / 7.412GiB
+2026-12-18T22:17:28Z,ventus-load-mosquitto-load-1,0.08%,205MiB / 7.412GiB
+2026-12-18T22:17:28Z,mem_available_mb,,1861
+2026-12-18T22:17:28Z,swap_used_mb,,5770
+2026-12-18T22:17:45Z,ventus-postgres-1,0.48%,755.5MiB / 7.412GiB
+2026-12-18T22:17:45Z,ventus-load-mosquitto-load-1,0.05%,204.9MiB / 7.412GiB
+2026-12-18T22:17:45Z,mem_available_mb,,1863
+2026-12-18T22:17:45Z,swap_used_mb,,5769
+2026-12-18T22:18:02Z,ventus-postgres-1,2.93%,755.5MiB / 7.412GiB
+2026-12-18T22:18:02Z,ventus-load-mosquitto-load-1,0.04%,204.9MiB / 7.412GiB
+2026-12-18T22:18:02Z,mem_available_mb,,1858
+2026-12-18T22:18:02Z,swap_used_mb,,5769
+2026-12-18T22:18:19Z,ventus-postgres-1,7.20%,756.2MiB / 7.412GiB
+2026-12-18T22:18:19Z,ventus-load-mosquitto-load-1,0.07%,204.9MiB / 7.412GiB
+2026-12-18T22:18:19Z,mem_available_mb,,1857
+2026-12-18T22:18:19Z,swap_used_mb,,5769
+2026-12-18T22:18:36Z,ventus-postgres-1,0.31%,756.2MiB / 7.412GiB
+2026-12-18T22:18:36Z,ventus-load-mosquitto-load-1,0.06%,204.9MiB / 7.412GiB
+2026-12-18T22:18:36Z,mem_available_mb,,1853
+2026-12-18T22:18:36Z,swap_used_mb,,5768
+2026-12-18T22:18:53Z,ventus-postgres-1,0.36%,756MiB / 7.412GiB
+2026-12-18T22:18:53Z,ventus-load-mosquitto-load-1,0.05%,205.3MiB / 7.412GiB
+2026-12-18T22:18:53Z,mem_available_mb,,1849
+2026-12-18T22:18:53Z,swap_used_mb,,5767
+2026-12-18T22:19:10Z,ventus-postgres-1,3.22%,755.4MiB / 7.412GiB
+2026-12-18T22:19:10Z,ventus-load-mosquitto-load-1,0.04%,205MiB / 7.412GiB
+2026-12-18T22:19:10Z,mem_available_mb,,1832
+2026-12-18T22:19:10Z,swap_used_mb,,5767
+2026-12-18T22:19:27Z,ventus-postgres-1,0.41%,765.3MiB / 7.412GiB
+2026-12-18T22:19:27Z,ventus-load-mosquitto-load-1,0.04%,205.3MiB / 7.412GiB
+2026-12-18T22:19:27Z,mem_available_mb,,1838
+2026-12-18T22:19:27Z,swap_used_mb,,5758
+2026-12-18T22:19:45Z,ventus-postgres-1,2.47%,765.6MiB / 7.412GiB
+2026-12-18T22:19:45Z,ventus-load-mosquitto-load-1,0.04%,205.7MiB / 7.412GiB
+2026-12-18T22:19:45Z,mem_available_mb,,1864
+2026-12-18T22:19:45Z,swap_used_mb,,5758
+2026-12-18T22:20:02Z,ventus-postgres-1,7.97%,768.9MiB / 7.412GiB
+2026-12-18T22:20:02Z,ventus-load-mosquitto-load-1,0.05%,205.2MiB / 7.412GiB
+2026-12-18T22:20:02Z,mem_available_mb,,1819
+2026-12-18T22:20:02Z,swap_used_mb,,5757
+2026-12-18T22:20:19Z,ventus-postgres-1,0.33%,769.6MiB / 7.412GiB
+2026-12-18T22:20:19Z,ventus-load-mosquitto-load-1,0.08%,205.2MiB / 7.412GiB
+2026-12-18T22:20:19Z,mem_available_mb,,1818
+2026-12-18T22:20:19Z,swap_used_mb,,5757
+2026-12-18T22:20:36Z,ventus-postgres-1,9.26%,769.4MiB / 7.412GiB
+2026-12-18T22:20:36Z,ventus-load-mosquitto-load-1,0.04%,205.2MiB / 7.412GiB
+2026-12-18T22:20:36Z,mem_available_mb,,1787
+2026-12-18T22:20:36Z,swap_used_mb,,5757
+2026-12-18T22:20:53Z,ventus-postgres-1,0.03%,768.4MiB / 7.412GiB
+2026-12-18T22:20:53Z,ventus-load-mosquitto-load-1,0.04%,205.5MiB / 7.412GiB
+2026-12-18T22:20:53Z,mem_available_mb,,1780
+2026-12-18T22:20:53Z,swap_used_mb,,5756
+2026-12-18T22:21:10Z,ventus-postgres-1,3.23%,769.2MiB / 7.412GiB
+2026-12-18T22:21:10Z,ventus-load-mosquitto-load-1,0.04%,205.3MiB / 7.412GiB
+2026-12-18T22:21:10Z,mem_available_mb,,1787
+2026-12-18T22:21:10Z,swap_used_mb,,5756
+2026-12-18T22:21:27Z,ventus-postgres-1,6.99%,769.4MiB / 7.412GiB
+2026-12-18T22:21:27Z,ventus-load-mosquitto-load-1,0.05%,205.3MiB / 7.412GiB
+2026-12-18T22:21:27Z,mem_available_mb,,1782
+2026-12-18T22:21:27Z,swap_used_mb,,5756
+2026-12-18T22:21:44Z,ventus-postgres-1,2.29%,769.2MiB / 7.412GiB
+2026-12-18T22:21:44Z,ventus-load-mosquitto-load-1,7.51%,206.2MiB / 7.412GiB
+2026-12-18T22:21:44Z,mem_available_mb,,1793
+2026-12-18T22:21:44Z,swap_used_mb,,5756
+2026-12-18T22:22:01Z,ventus-postgres-1,0.46%,769.1MiB / 7.412GiB
+2026-12-18T22:22:01Z,ventus-load-mosquitto-load-1,0.04%,205.4MiB / 7.412GiB
+2026-12-18T22:22:01Z,mem_available_mb,,1782
+2026-12-18T22:22:01Z,swap_used_mb,,5756
+2026-12-18T22:22:18Z,ventus-postgres-1,9.19%,769.6MiB / 7.412GiB
+2026-12-18T22:22:18Z,ventus-load-mosquitto-load-1,0.05%,205.4MiB / 7.412GiB
+2026-12-18T22:22:18Z,mem_available_mb,,1779
+2026-12-18T22:22:18Z,swap_used_mb,,5756
+2026-12-18T22:22:35Z,ventus-postgres-1,0.32%,769.1MiB / 7.412GiB
+2026-12-18T22:22:35Z,ventus-load-mosquitto-load-1,0.05%,205.4MiB / 7.412GiB
+2026-12-18T22:22:35Z,mem_available_mb,,1776
+2026-12-18T22:22:35Z,swap_used_mb,,5755
+2026-12-18T22:22:52Z,ventus-postgres-1,3.54%,769.2MiB / 7.412GiB
+2026-12-18T22:22:52Z,ventus-load-mosquitto-load-1,0.04%,205.8MiB / 7.412GiB
+2026-12-18T22:22:52Z,mem_available_mb,,1773
+2026-12-18T22:22:52Z,swap_used_mb,,5755
+2026-12-18T22:23:10Z,ventus-postgres-1,0.98%,769.5MiB / 7.412GiB
+2026-12-18T22:23:10Z,ventus-load-mosquitto-load-1,0.04%,205.5MiB / 7.412GiB
+2026-12-18T22:23:10Z,mem_available_mb,,1767
+2026-12-18T22:23:10Z,swap_used_mb,,5755
+2026-12-18T22:23:27Z,ventus-postgres-1,2.49%,769.9MiB / 7.412GiB
+2026-12-18T22:23:27Z,ventus-load-mosquitto-load-1,0.05%,205.8MiB / 7.412GiB
+2026-12-18T22:23:27Z,mem_available_mb,,1871
+2026-12-18T22:23:27Z,swap_used_mb,,5755
+2026-12-18T22:23:44Z,ventus-postgres-1,0.33%,769.7MiB / 7.412GiB
+2026-12-18T22:23:44Z,ventus-load-mosquitto-load-1,0.04%,205.5MiB / 7.412GiB
+2026-12-18T22:23:44Z,mem_available_mb,,1785
+2026-12-18T22:23:44Z,swap_used_mb,,5754
+2026-12-18T22:24:01Z,ventus-postgres-1,1.15%,767.7MiB / 7.412GiB
+2026-12-18T22:24:01Z,ventus-load-mosquitto-load-1,0.04%,205.8MiB / 7.412GiB
+2026-12-18T22:24:01Z,mem_available_mb,,1676
+2026-12-18T22:24:01Z,swap_used_mb,,5752
+2026-12-18T22:24:18Z,ventus-postgres-1,2.60%,768MiB / 7.412GiB
+2026-12-18T22:24:18Z,ventus-load-mosquitto-load-1,0.04%,205.7MiB / 7.412GiB
+2026-12-18T22:24:18Z,mem_available_mb,,1716
+2026-12-18T22:24:18Z,swap_used_mb,,5751
+2026-12-18T22:24:35Z,ventus-postgres-1,7.42%,768MiB / 7.412GiB
+2026-12-18T22:24:35Z,ventus-load-mosquitto-load-1,0.05%,205.7MiB / 7.412GiB
+2026-12-18T22:24:35Z,mem_available_mb,,1704
+2026-12-18T22:24:35Z,swap_used_mb,,5751
+2026-12-18T22:24:52Z,ventus-postgres-1,6.86%,768MiB / 7.412GiB
+2026-12-18T22:24:52Z,ventus-load-mosquitto-load-1,4.80%,206.6MiB / 7.412GiB
+2026-12-18T22:24:52Z,mem_available_mb,,1721
+2026-12-18T22:24:52Z,swap_used_mb,,5751
+2026-12-18T22:25:09Z,ventus-postgres-1,0.20%,768.2MiB / 7.412GiB
+2026-12-18T22:25:09Z,ventus-load-mosquitto-load-1,0.08%,205.9MiB / 7.412GiB
+2026-12-18T22:25:09Z,mem_available_mb,,1714
+2026-12-18T22:25:09Z,swap_used_mb,,5751
+2026-12-18T22:25:26Z,ventus-postgres-1,0.20%,767.8MiB / 7.412GiB
+2026-12-18T22:25:26Z,ventus-load-mosquitto-load-1,0.04%,206MiB / 7.412GiB
+2026-12-18T22:25:26Z,mem_available_mb,,1712
+2026-12-18T22:25:26Z,swap_used_mb,,5751
+2026-12-18T22:25:43Z,ventus-postgres-1,0.02%,767.5MiB / 7.412GiB
+2026-12-18T22:25:43Z,ventus-load-mosquitto-load-1,0.05%,205.8MiB / 7.412GiB
+2026-12-18T22:25:43Z,mem_available_mb,,1707
+2026-12-18T22:25:43Z,swap_used_mb,,5751
+2026-12-18T22:26:00Z,ventus-postgres-1,3.41%,768.2MiB / 7.412GiB
+2026-12-18T22:26:00Z,ventus-load-mosquitto-load-1,0.04%,206.9MiB / 7.412GiB
+2026-12-18T22:26:00Z,mem_available_mb,,1701
+2026-12-18T22:26:00Z,swap_used_mb,,5751
+2026-12-18T22:26:17Z,ventus-postgres-1,6.46%,768.4MiB / 7.412GiB
+2026-12-18T22:26:17Z,ventus-load-mosquitto-load-1,0.06%,206MiB / 7.412GiB
+2026-12-18T22:26:17Z,mem_available_mb,,1737
+2026-12-18T22:26:17Z,swap_used_mb,,5751
+2026-12-18T22:26:34Z,ventus-postgres-1,0.18%,767.5MiB / 7.412GiB
+2026-12-18T22:26:34Z,ventus-load-mosquitto-load-1,0.05%,206MiB / 7.412GiB
+2026-12-18T22:26:34Z,mem_available_mb,,1764
+2026-12-18T22:26:34Z,swap_used_mb,,5749
+2026-12-18T22:26:51Z,ventus-postgres-1,0.18%,767.8MiB / 7.412GiB
+2026-12-18T22:26:51Z,ventus-load-mosquitto-load-1,0.05%,206.2MiB / 7.412GiB
+2026-12-18T22:26:51Z,mem_available_mb,,1757
+2026-12-18T22:26:51Z,swap_used_mb,,5748
+2026-12-18T22:27:09Z,ventus-postgres-1,2.63%,767.6MiB / 7.412GiB
+2026-12-18T22:27:09Z,ventus-load-mosquitto-load-1,0.07%,206.2MiB / 7.412GiB
+2026-12-18T22:27:09Z,mem_available_mb,,1760
+2026-12-18T22:27:09Z,swap_used_mb,,5748
+2026-12-18T22:27:26Z,ventus-postgres-1,0.23%,767.2MiB / 7.412GiB
+2026-12-18T22:27:26Z,ventus-load-mosquitto-load-1,0.05%,206.4MiB / 7.412GiB
+2026-12-18T22:27:26Z,mem_available_mb,,1747
+2026-12-18T22:27:26Z,swap_used_mb,,5747
+2026-12-18T22:27:43Z,ventus-postgres-1,2.16%,768MiB / 7.412GiB
+2026-12-18T22:27:43Z,ventus-load-mosquitto-load-1,0.04%,206.1MiB / 7.412GiB
+2026-12-18T22:27:43Z,mem_available_mb,,1738
+2026-12-18T22:27:43Z,swap_used_mb,,5747
+2026-12-18T22:28:00Z,ventus-postgres-1,2.89%,767.8MiB / 7.412GiB
+2026-12-18T22:28:00Z,ventus-load-mosquitto-load-1,1.49%,207.1MiB / 7.412GiB
+2026-12-18T22:28:00Z,mem_available_mb,,1730
+2026-12-18T22:28:00Z,swap_used_mb,,5747
+2026-12-18T22:28:17Z,ventus-postgres-1,0.18%,768MiB / 7.412GiB
+2026-12-18T22:28:17Z,ventus-load-mosquitto-load-1,0.05%,206.2MiB / 7.412GiB
+2026-12-18T22:28:17Z,mem_available_mb,,1734
+2026-12-18T22:28:17Z,swap_used_mb,,5747
+2026-12-18T22:28:34Z,ventus-postgres-1,7.50%,768.1MiB / 7.412GiB
+2026-12-18T22:28:34Z,ventus-load-mosquitto-load-1,0.06%,206.2MiB / 7.412GiB
+2026-12-18T22:28:34Z,mem_available_mb,,1717
+2026-12-18T22:28:34Z,swap_used_mb,,5747
+2026-12-18T22:28:51Z,ventus-postgres-1,0.20%,768.4MiB / 7.412GiB
+2026-12-18T22:28:51Z,ventus-load-mosquitto-load-1,0.07%,206.5MiB / 7.412GiB
+2026-12-18T22:28:51Z,mem_available_mb,,1728
+2026-12-18T22:28:51Z,swap_used_mb,,5747
+2026-12-18T22:29:08Z,ventus-postgres-1,15.37%,769.2MiB / 7.412GiB
+2026-12-18T22:29:08Z,ventus-load-mosquitto-load-1,0.04%,207.1MiB / 7.412GiB
+2026-12-18T22:29:08Z,mem_available_mb,,1758
+2026-12-18T22:29:08Z,swap_used_mb,,5746
+2026-12-18T22:29:25Z,ventus-postgres-1,2.69%,768.2MiB / 7.412GiB
+2026-12-18T22:29:25Z,ventus-load-mosquitto-load-1,0.04%,206.4MiB / 7.412GiB
+2026-12-18T22:29:25Z,mem_available_mb,,1749
+2026-12-18T22:29:25Z,swap_used_mb,,5746
+2026-12-18T22:29:42Z,ventus-postgres-1,2.43%,768.9MiB / 7.412GiB
+2026-12-18T22:29:42Z,ventus-load-mosquitto-load-1,0.04%,206.4MiB / 7.412GiB
+2026-12-18T22:29:42Z,mem_available_mb,,1749
+2026-12-18T22:29:42Z,swap_used_mb,,5746
+2026-12-18T22:29:59Z,ventus-postgres-1,0.29%,763.2MiB / 7.412GiB
+2026-12-18T22:29:59Z,ventus-load-mosquitto-load-1,0.07%,206.7MiB / 7.412GiB
+2026-12-18T22:29:59Z,mem_available_mb,,1772
+2026-12-18T22:29:59Z,swap_used_mb,,5746
+2026-12-18T22:30:16Z,ventus-postgres-1,2.38%,760.3MiB / 7.412GiB
+2026-12-18T22:30:16Z,ventus-load-mosquitto-load-1,0.04%,206.6MiB / 7.412GiB
+2026-12-18T22:30:16Z,mem_available_mb,,1798
+2026-12-18T22:30:16Z,swap_used_mb,,5746
+2026-12-18T22:30:33Z,ventus-postgres-1,0.00%,759.4MiB / 7.412GiB
+2026-12-18T22:30:33Z,ventus-load-mosquitto-load-1,0.06%,206.6MiB / 7.412GiB
+2026-12-18T22:30:33Z,mem_available_mb,,1799
+2026-12-18T22:30:33Z,swap_used_mb,,5745
+2026-12-18T22:30:51Z,ventus-postgres-1,3.78%,759.8MiB / 7.412GiB
+2026-12-18T22:30:51Z,ventus-load-mosquitto-load-1,0.05%,207.1MiB / 7.412GiB
+2026-12-18T22:30:51Z,mem_available_mb,,1798
+2026-12-18T22:30:51Z,swap_used_mb,,5745
+2026-12-18T22:31:08Z,ventus-postgres-1,9.38%,760.5MiB / 7.412GiB
+2026-12-18T22:31:08Z,ventus-load-mosquitto-load-1,8.46%,207.8MiB / 7.412GiB
+2026-12-18T22:31:08Z,mem_available_mb,,1694
+2026-12-18T22:31:08Z,swap_used_mb,,5739
+2026-12-18T22:31:25Z,ventus-postgres-1,0.80%,759.9MiB / 7.412GiB
+2026-12-18T22:31:25Z,ventus-load-mosquitto-load-1,0.01%,207MiB / 7.412GiB
+2026-12-18T22:31:25Z,mem_available_mb,,1597
+2026-12-18T22:31:25Z,swap_used_mb,,5707
+2026-12-18T22:31:42Z,ventus-postgres-1,5.21%,761.7MiB / 7.412GiB
+2026-12-18T22:31:42Z,ventus-load-mosquitto-load-1,0.02%,206.8MiB / 7.412GiB
+2026-12-18T22:31:42Z,mem_available_mb,,1381
+2026-12-18T22:31:42Z,swap_used_mb,,5693
+2026-12-18T22:31:59Z,ventus-postgres-1,0.00%,757.6MiB / 7.412GiB
+2026-12-18T22:31:59Z,ventus-load-mosquitto-load-1,0.07%,206.8MiB / 7.412GiB
+2026-12-18T22:31:59Z,mem_available_mb,,1446
+2026-12-18T22:31:59Z,swap_used_mb,,5692
+2026-12-18T22:32:16Z,ventus-postgres-1,2.40%,757.8MiB / 7.412GiB
+2026-12-18T22:32:16Z,ventus-load-mosquitto-load-1,0.04%,207.8MiB / 7.412GiB
+2026-12-18T22:32:16Z,mem_available_mb,,1470
+2026-12-18T22:32:16Z,swap_used_mb,,5690
+2026-12-18T22:32:33Z,ventus-postgres-1,6.71%,758.3MiB / 7.412GiB
+2026-12-18T22:32:33Z,ventus-load-mosquitto-load-1,0.03%,207MiB / 7.412GiB
+2026-12-18T22:32:33Z,mem_available_mb,,1408
+2026-12-18T22:32:33Z,swap_used_mb,,5689
+2026-12-18T22:32:50Z,ventus-postgres-1,5.12%,758.3MiB / 7.412GiB
+2026-12-18T22:32:50Z,ventus-load-mosquitto-load-1,0.05%,207MiB / 7.412GiB
+2026-12-18T22:32:50Z,mem_available_mb,,1465
+2026-12-18T22:32:50Z,swap_used_mb,,5689
+2026-12-18T22:33:07Z,ventus-postgres-1,0.00%,758.1MiB / 7.412GiB
+2026-12-18T22:33:07Z,ventus-load-mosquitto-load-1,0.04%,207MiB / 7.412GiB
+2026-12-18T22:33:07Z,mem_available_mb,,1465
+2026-12-18T22:33:07Z,swap_used_mb,,5689
+2026-12-18T22:33:24Z,ventus-postgres-1,9.58%,759.2MiB / 7.412GiB
+2026-12-18T22:33:24Z,ventus-load-mosquitto-load-1,0.05%,207.4MiB / 7.412GiB
+2026-12-18T22:33:24Z,mem_available_mb,,1458
+2026-12-18T22:33:24Z,swap_used_mb,,5689
+2026-12-18T22:33:41Z,ventus-postgres-1,2.60%,759.1MiB / 7.412GiB
+2026-12-18T22:33:41Z,ventus-load-mosquitto-load-1,0.05%,207.1MiB / 7.412GiB
+2026-12-18T22:33:41Z,mem_available_mb,,1471
+2026-12-18T22:33:41Z,swap_used_mb,,5687
+2026-12-18T22:33:58Z,ventus-postgres-1,1.49%,758.6MiB / 7.412GiB
+2026-12-18T22:33:58Z,ventus-load-mosquitto-load-1,0.05%,207.1MiB / 7.412GiB
+2026-12-18T22:33:58Z,mem_available_mb,,1469
+2026-12-18T22:33:58Z,swap_used_mb,,5686
+2026-12-18T22:34:16Z,ventus-postgres-1,9.02%,758.6MiB / 7.412GiB
+2026-12-18T22:34:16Z,ventus-load-mosquitto-load-1,9.10%,207.9MiB / 7.412GiB
+2026-12-18T22:34:16Z,mem_available_mb,,1461
+2026-12-18T22:34:16Z,swap_used_mb,,5686
+2026-12-18T22:34:33Z,ventus-postgres-1,2.13%,759MiB / 7.412GiB
+2026-12-18T22:34:33Z,ventus-load-mosquitto-load-1,0.05%,207.4MiB / 7.412GiB
+2026-12-18T22:34:33Z,mem_available_mb,,1457
+2026-12-18T22:34:33Z,swap_used_mb,,5686
+2026-12-18T22:34:50Z,ventus-postgres-1,3.54%,759.2MiB / 7.412GiB
+2026-12-18T22:34:50Z,ventus-load-mosquitto-load-1,0.06%,207.4MiB / 7.412GiB
+2026-12-18T22:34:50Z,mem_available_mb,,1429
+2026-12-18T22:34:50Z,swap_used_mb,,5686
+2026-12-18T22:35:07Z,ventus-postgres-1,2.04%,759MiB / 7.412GiB
+2026-12-18T22:35:07Z,ventus-load-mosquitto-load-1,0.04%,207.4MiB / 7.412GiB
+2026-12-18T22:35:07Z,mem_available_mb,,1503
+2026-12-18T22:35:07Z,swap_used_mb,,5686
+2026-12-18T22:35:24Z,ventus-postgres-1,14.72%,759.6MiB / 7.412GiB
+2026-12-18T22:35:24Z,ventus-load-mosquitto-load-1,0.05%,208.5MiB / 7.412GiB
+2026-12-18T22:35:24Z,mem_available_mb,,1467
+2026-12-18T22:35:24Z,swap_used_mb,,5686
+2026-12-18T22:35:41Z,ventus-postgres-1,0.90%,759.5MiB / 7.412GiB
+2026-12-18T22:35:41Z,ventus-load-mosquitto-load-1,0.04%,207.6MiB / 7.412GiB
+2026-12-18T22:35:41Z,mem_available_mb,,1455
+2026-12-18T22:35:41Z,swap_used_mb,,5682
+2026-12-18T22:35:58Z,ventus-postgres-1,7.66%,759.6MiB / 7.412GiB
+2026-12-18T22:35:58Z,ventus-load-mosquitto-load-1,0.08%,207.6MiB / 7.412GiB
+2026-12-18T22:35:58Z,mem_available_mb,,1444
+2026-12-18T22:35:58Z,swap_used_mb,,5676
+2026-12-18T22:36:15Z,ventus-postgres-1,0.19%,759.6MiB / 7.412GiB
+2026-12-18T22:36:15Z,ventus-load-mosquitto-load-1,0.05%,207.6MiB / 7.412GiB
+2026-12-18T22:36:15Z,mem_available_mb,,1460
+2026-12-18T22:36:15Z,swap_used_mb,,5676
+2026-12-18T22:36:32Z,ventus-postgres-1,9.08%,760.5MiB / 7.412GiB
+2026-12-18T22:36:32Z,ventus-load-mosquitto-load-1,0.04%,207.9MiB / 7.412GiB
+2026-12-18T22:36:32Z,mem_available_mb,,1469
+2026-12-18T22:36:32Z,swap_used_mb,,5676
+2026-12-18T22:36:49Z,ventus-postgres-1,0.46%,760.6MiB / 7.412GiB
+2026-12-18T22:36:49Z,ventus-load-mosquitto-load-1,0.07%,207.8MiB / 7.412GiB
+2026-12-18T22:36:49Z,mem_available_mb,,1474
+2026-12-18T22:36:49Z,swap_used_mb,,5676
+2026-12-18T22:37:06Z,ventus-postgres-1,2.15%,759.6MiB / 7.412GiB
+2026-12-18T22:37:06Z,ventus-load-mosquitto-load-1,0.05%,207.8MiB / 7.412GiB
+2026-12-18T22:37:06Z,mem_available_mb,,1479
+2026-12-18T22:37:06Z,swap_used_mb,,5676
+2026-12-18T22:37:23Z,ventus-postgres-1,19.94%,760.8MiB / 7.412GiB
+2026-12-18T22:37:23Z,ventus-load-mosquitto-load-1,9.92%,209MiB / 7.412GiB
+2026-12-18T22:37:23Z,mem_available_mb,,1475
+2026-12-18T22:37:23Z,swap_used_mb,,5676
+2026-12-18T22:37:40Z,ventus-postgres-1,2.24%,760.9MiB / 7.412GiB
+2026-12-18T22:37:40Z,ventus-load-mosquitto-load-1,0.05%,208.1MiB / 7.412GiB
+2026-12-18T22:37:40Z,mem_available_mb,,1486
+2026-12-18T22:37:40Z,swap_used_mb,,5675
+2026-12-18T22:37:57Z,ventus-postgres-1,0.22%,760.8MiB / 7.412GiB
+2026-12-18T22:37:57Z,ventus-load-mosquitto-load-1,0.05%,208.1MiB / 7.412GiB
+2026-12-18T22:37:57Z,mem_available_mb,,1479
+2026-12-18T22:37:57Z,swap_used_mb,,5675
+2026-12-18T22:38:15Z,ventus-postgres-1,3.42%,761MiB / 7.412GiB
+2026-12-18T22:38:15Z,ventus-load-mosquitto-load-1,0.04%,208.1MiB / 7.412GiB
+2026-12-18T22:38:15Z,mem_available_mb,,1491
+2026-12-18T22:38:15Z,swap_used_mb,,5675
+2026-12-18T22:38:32Z,ventus-postgres-1,0.23%,761.6MiB / 7.412GiB
+2026-12-18T22:38:32Z,ventus-load-mosquitto-load-1,0.05%,208.9MiB / 7.412GiB
+2026-12-18T22:38:32Z,mem_available_mb,,1389
+2026-12-18T22:38:32Z,swap_used_mb,,5652
+2026-12-18T22:38:49Z,ventus-postgres-1,0.21%,761.4MiB / 7.412GiB
+2026-12-18T22:38:49Z,ventus-load-mosquitto-load-1,0.03%,208.2MiB / 7.412GiB
+2026-12-18T22:38:49Z,mem_available_mb,,1453
+2026-12-18T22:38:49Z,swap_used_mb,,5652
+2026-12-18T22:39:06Z,ventus-postgres-1,0.21%,761.5MiB / 7.412GiB
+2026-12-18T22:39:06Z,ventus-load-mosquitto-load-1,0.04%,208.2MiB / 7.412GiB
+2026-12-18T22:39:06Z,mem_available_mb,,1459
+2026-12-18T22:39:06Z,swap_used_mb,,5652
+2026-12-18T22:39:23Z,ventus-postgres-1,0.16%,762.1MiB / 7.412GiB
+2026-12-18T22:39:23Z,ventus-load-mosquitto-load-1,0.03%,208.8MiB / 7.412GiB
+2026-12-18T22:39:23Z,mem_available_mb,,1435
+2026-12-18T22:39:23Z,swap_used_mb,,5651
+2026-12-18T22:39:40Z,ventus-postgres-1,0.93%,762.8MiB / 7.412GiB
+2026-12-18T22:39:40Z,ventus-load-mosquitto-load-1,0.04%,208.6MiB / 7.412GiB
+2026-12-18T22:39:40Z,mem_available_mb,,1404
+2026-12-18T22:39:40Z,swap_used_mb,,5651
+2026-12-18T22:39:57Z,ventus-postgres-1,0.30%,762.1MiB / 7.412GiB
+2026-12-18T22:39:57Z,ventus-load-mosquitto-load-1,0.05%,208.7MiB / 7.412GiB
+2026-12-18T22:39:57Z,mem_available_mb,,1444
+2026-12-18T22:39:57Z,swap_used_mb,,5651
+2026-12-18T22:40:14Z,ventus-postgres-1,2.27%,762.2MiB / 7.412GiB
+2026-12-18T22:40:14Z,ventus-load-mosquitto-load-1,0.04%,208.4MiB / 7.412GiB
+2026-12-18T22:40:14Z,mem_available_mb,,1418
+2026-12-18T22:40:14Z,swap_used_mb,,5650
+2026-12-18T22:40:31Z,ventus-postgres-1,7.28%,762.8MiB / 7.412GiB
+2026-12-18T22:40:31Z,ventus-load-mosquitto-load-1,3.96%,209.3MiB / 7.412GiB
+2026-12-18T22:40:31Z,mem_available_mb,,1467
+2026-12-18T22:40:31Z,swap_used_mb,,5650
+2026-12-18T22:40:48Z,ventus-postgres-1,1.94%,762.2MiB / 7.412GiB
+2026-12-18T22:40:48Z,ventus-load-mosquitto-load-1,0.05%,208.6MiB / 7.412GiB
+2026-12-18T22:40:48Z,mem_available_mb,,1466
+2026-12-18T22:40:48Z,swap_used_mb,,5650
+2026-12-18T22:41:05Z,ventus-postgres-1,0.18%,761.8MiB / 7.412GiB
+2026-12-18T22:41:05Z,ventus-load-mosquitto-load-1,0.05%,208.6MiB / 7.412GiB
+2026-12-18T22:41:05Z,mem_available_mb,,1468
+2026-12-18T22:41:05Z,swap_used_mb,,5650
+2026-12-18T22:41:22Z,ventus-postgres-1,8.71%,754.8MiB / 7.412GiB
+2026-12-18T22:41:22Z,ventus-load-mosquitto-load-1,0.01%,208.7MiB / 7.412GiB
+2026-12-18T22:41:22Z,mem_available_mb,,1359
+2026-12-18T22:41:22Z,swap_used_mb,,5650
+2026-12-18T22:41:39Z,ventus-postgres-1,0.19%,754.9MiB / 7.412GiB
+2026-12-18T22:41:39Z,ventus-load-mosquitto-load-1,0.08%,208.7MiB / 7.412GiB
+2026-12-18T22:41:39Z,mem_available_mb,,1483
+2026-12-18T22:41:39Z,swap_used_mb,,5650
+2026-12-18T22:41:56Z,ventus-postgres-1,2.12%,755.1MiB / 7.412GiB
+2026-12-18T22:41:56Z,ventus-load-mosquitto-load-1,0.05%,208.8MiB / 7.412GiB
+2026-12-18T22:41:56Z,mem_available_mb,,1444
+2026-12-18T22:41:56Z,swap_used_mb,,5650
+2026-12-18T22:42:14Z,ventus-postgres-1,9.70%,755.1MiB / 7.412GiB
+2026-12-18T22:42:14Z,ventus-load-mosquitto-load-1,0.03%,208.5MiB / 7.412GiB
+2026-12-18T22:42:14Z,mem_available_mb,,1458
+2026-12-18T22:42:14Z,swap_used_mb,,5650
+2026-12-18T22:42:31Z,ventus-postgres-1,3.58%,755.1MiB / 7.412GiB
+2026-12-18T22:42:31Z,ventus-load-mosquitto-load-1,0.04%,208.8MiB / 7.412GiB
+2026-12-18T22:42:31Z,mem_available_mb,,1464
+2026-12-18T22:42:31Z,swap_used_mb,,5650
+2026-12-18T22:42:48Z,ventus-postgres-1,0.35%,761MiB / 7.412GiB
+2026-12-18T22:42:48Z,ventus-load-mosquitto-load-1,0.04%,208.7MiB / 7.412GiB
+2026-12-18T22:42:48Z,mem_available_mb,,1477
+2026-12-18T22:42:48Z,swap_used_mb,,5650
+2026-12-18T22:43:05Z,ventus-postgres-1,3.19%,761.4MiB / 7.412GiB
+2026-12-18T22:43:05Z,ventus-load-mosquitto-load-1,0.04%,208.7MiB / 7.412GiB
+2026-12-18T22:43:05Z,mem_available_mb,,1471
+2026-12-18T22:43:05Z,swap_used_mb,,5650
+2026-12-18T22:43:22Z,ventus-postgres-1,0.25%,761.4MiB / 7.412GiB
+2026-12-18T22:43:22Z,ventus-load-mosquitto-load-1,0.05%,208.9MiB / 7.412GiB
+2026-12-18T22:43:22Z,mem_available_mb,,1466
+2026-12-18T22:43:22Z,swap_used_mb,,5650
+2026-12-18T22:43:39Z,ventus-postgres-1,10.87%,761.3MiB / 7.412GiB
+2026-12-18T22:43:39Z,ventus-load-mosquitto-load-1,9.28%,209.8MiB / 7.412GiB
+2026-12-18T22:43:39Z,mem_available_mb,,1474
+2026-12-18T22:43:39Z,swap_used_mb,,5650
+2026-12-18T22:43:56Z,ventus-postgres-1,9.66%,761.5MiB / 7.412GiB
+2026-12-18T22:43:56Z,ventus-load-mosquitto-load-1,0.05%,209.1MiB / 7.412GiB
+2026-12-18T22:43:56Z,mem_available_mb,,1474
+2026-12-18T22:43:56Z,swap_used_mb,,5650
+2026-12-18T22:44:13Z,ventus-postgres-1,2.48%,761.6MiB / 7.412GiB
+2026-12-18T22:44:13Z,ventus-load-mosquitto-load-1,0.05%,208.8MiB / 7.412GiB
+2026-12-18T22:44:13Z,mem_available_mb,,1475
+2026-12-18T22:44:13Z,swap_used_mb,,5650
+2026-12-18T22:44:30Z,ventus-postgres-1,0.20%,761.5MiB / 7.412GiB
+2026-12-18T22:44:30Z,ventus-load-mosquitto-load-1,0.06%,208.8MiB / 7.412GiB
+2026-12-18T22:44:30Z,mem_available_mb,,1482
+2026-12-18T22:44:30Z,swap_used_mb,,5650
+2026-12-18T22:44:47Z,ventus-postgres-1,0.20%,762.1MiB / 7.412GiB
+2026-12-18T22:44:47Z,ventus-load-mosquitto-load-1,0.05%,209.3MiB / 7.412GiB
+2026-12-18T22:44:47Z,mem_available_mb,,1486
+2026-12-18T22:44:47Z,swap_used_mb,,5650
+2026-12-18T22:45:04Z,ventus-postgres-1,0.22%,761.9MiB / 7.412GiB
+2026-12-18T22:45:04Z,ventus-load-mosquitto-load-1,0.06%,208.9MiB / 7.412GiB
+2026-12-18T22:45:04Z,mem_available_mb,,1475
+2026-12-18T22:45:04Z,swap_used_mb,,5649
+2026-12-18T22:45:20Z,ventus-postgres-1,4.00%,762.1MiB / 7.412GiB
+2026-12-18T22:45:20Z,ventus-load-mosquitto-load-1,0.06%,209.2MiB / 7.412GiB
+2026-12-18T22:45:20Z,mem_available_mb,,1402
+2026-12-18T22:45:20Z,swap_used_mb,,5648
+2026-12-18T22:45:38Z,ventus-postgres-1,9.84%,762MiB / 7.412GiB
+2026-12-18T22:45:38Z,ventus-load-mosquitto-load-1,0.07%,208.9MiB / 7.412GiB
+2026-12-18T22:45:38Z,mem_available_mb,,1429
+2026-12-18T22:45:38Z,swap_used_mb,,5648
+2026-12-18T22:45:55Z,ventus-postgres-1,0.00%,762MiB / 7.412GiB
+2026-12-18T22:45:55Z,ventus-load-mosquitto-load-1,0.05%,209.1MiB / 7.412GiB
+2026-12-18T22:45:55Z,mem_available_mb,,1498
+2026-12-18T22:45:55Z,swap_used_mb,,5648
+2026-12-18T22:46:12Z,ventus-postgres-1,1.84%,765.5MiB / 7.412GiB
+2026-12-18T22:46:12Z,ventus-load-mosquitto-load-1,0.04%,209.1MiB / 7.412GiB
+2026-12-18T22:46:12Z,mem_available_mb,,1445
+2026-12-18T22:46:12Z,swap_used_mb,,5648
+2026-12-18T22:46:29Z,ventus-postgres-1,2.20%,762.1MiB / 7.412GiB
+2026-12-18T22:46:29Z,ventus-load-mosquitto-load-1,0.06%,209.3MiB / 7.412GiB
+2026-12-18T22:46:29Z,mem_available_mb,,1445
+2026-12-18T22:46:29Z,swap_used_mb,,5648
+2026-12-18T22:46:46Z,ventus-postgres-1,2.59%,763.5MiB / 7.412GiB
+2026-12-18T22:46:46Z,ventus-load-mosquitto-load-1,0.05%,210.2MiB / 7.412GiB
+2026-12-18T22:46:46Z,mem_available_mb,,1473
+2026-12-18T22:46:46Z,swap_used_mb,,5648
+2026-12-18T22:47:03Z,ventus-postgres-1,9.47%,763.4MiB / 7.412GiB
+2026-12-18T22:47:03Z,ventus-load-mosquitto-load-1,0.05%,209.2MiB / 7.412GiB
+2026-12-18T22:47:03Z,mem_available_mb,,1470
+2026-12-18T22:47:03Z,swap_used_mb,,5648
+2026-12-18T22:47:20Z,ventus-postgres-1,3.74%,763.9MiB / 7.412GiB
+2026-12-18T22:47:20Z,ventus-load-mosquitto-load-1,0.04%,209.2MiB / 7.412GiB
+2026-12-18T22:47:20Z,mem_available_mb,,1433
+2026-12-18T22:47:20Z,swap_used_mb,,5648
+2026-12-18T22:47:37Z,ventus-postgres-1,0.17%,763.1MiB / 7.412GiB
+2026-12-18T22:47:37Z,ventus-load-mosquitto-load-1,0.04%,209.2MiB / 7.412GiB
+2026-12-18T22:47:37Z,mem_available_mb,,1376
+2026-12-18T22:47:37Z,swap_used_mb,,5643
+2026-12-18T22:47:54Z,ventus-postgres-1,8.45%,764MiB / 7.412GiB
+2026-12-18T22:47:54Z,ventus-load-mosquitto-load-1,0.05%,209.6MiB / 7.412GiB
+2026-12-18T22:47:54Z,mem_available_mb,,1409
+2026-12-18T22:47:54Z,swap_used_mb,,5643
+2026-12-18T22:48:11Z,ventus-postgres-1,3.29%,763.5MiB / 7.412GiB
+2026-12-18T22:48:11Z,ventus-load-mosquitto-load-1,0.05%,209.3MiB / 7.412GiB
+2026-12-18T22:48:11Z,mem_available_mb,,1401
+2026-12-18T22:48:11Z,swap_used_mb,,5643
+2026-12-18T22:48:28Z,ventus-postgres-1,0.82%,763.8MiB / 7.412GiB
+2026-12-18T22:48:28Z,ventus-load-mosquitto-load-1,0.04%,209.6MiB / 7.412GiB
+2026-12-18T22:48:28Z,mem_available_mb,,1601
+2026-12-18T22:48:28Z,swap_used_mb,,5642
+2026-12-18T22:48:45Z,ventus-postgres-1,0.16%,764MiB / 7.412GiB
+2026-12-18T22:48:45Z,ventus-load-mosquitto-load-1,0.02%,209.3MiB / 7.412GiB
+2026-12-18T22:48:45Z,mem_available_mb,,3021
+2026-12-18T22:48:45Z,swap_used_mb,,4271
+2026-12-18T22:49:02Z,ventus-postgres-1,1.38%,763.8MiB / 7.412GiB
+2026-12-18T22:49:02Z,ventus-load-mosquitto-load-1,0.03%,209.5MiB / 7.412GiB
+2026-12-18T22:49:02Z,mem_available_mb,,3024
+2026-12-18T22:49:02Z,swap_used_mb,,4271
+2026-12-18T22:49:20Z,ventus-postgres-1,0.11%,764.5MiB / 7.412GiB
+2026-12-18T22:49:20Z,ventus-load-mosquitto-load-1,0.04%,209.5MiB / 7.412GiB
+2026-12-18T22:49:20Z,mem_available_mb,,2906
+2026-12-18T22:49:20Z,swap_used_mb,,4271
+2026-12-18T22:49:37Z,ventus-postgres-1,6.11%,764.2MiB / 7.412GiB
+2026-12-18T22:49:37Z,ventus-load-mosquitto-load-1,0.04%,209.5MiB / 7.412GiB
+2026-12-18T22:49:37Z,mem_available_mb,,2914
+2026-12-18T22:49:37Z,swap_used_mb,,4271
+2026-12-18T22:49:54Z,ventus-postgres-1,9.05%,764.5MiB / 7.412GiB
+2026-12-18T22:49:54Z,ventus-load-mosquitto-load-1,1.57%,210.4MiB / 7.412GiB
+2026-12-18T22:49:54Z,mem_available_mb,,3038
+2026-12-18T22:49:54Z,swap_used_mb,,4271
+2026-12-18T22:50:11Z,ventus-postgres-1,7.61%,764.9MiB / 7.412GiB
+2026-12-18T22:50:11Z,ventus-load-mosquitto-load-1,0.04%,209.7MiB / 7.412GiB
+2026-12-18T22:50:11Z,mem_available_mb,,3053
+2026-12-18T22:50:11Z,swap_used_mb,,4271
+2026-12-18T22:50:28Z,ventus-postgres-1,0.03%,765.1MiB / 7.412GiB
+2026-12-18T22:50:28Z,ventus-load-mosquitto-load-1,0.04%,209.9MiB / 7.412GiB
+2026-12-18T22:50:28Z,mem_available_mb,,3048
+2026-12-18T22:50:28Z,swap_used_mb,,4271
+2026-12-18T22:50:45Z,ventus-postgres-1,1.03%,764.4MiB / 7.412GiB
+2026-12-18T22:50:45Z,ventus-load-mosquitto-load-1,0.04%,209.7MiB / 7.412GiB
+2026-12-18T22:50:45Z,mem_available_mb,,3046
+2026-12-18T22:50:45Z,swap_used_mb,,4271
+2026-12-18T22:51:02Z,ventus-postgres-1,1.87%,764.6MiB / 7.412GiB
+2026-12-18T22:51:02Z,ventus-load-mosquitto-load-1,0.04%,210.1MiB / 7.412GiB
+2026-12-18T22:51:02Z,mem_available_mb,,3036
+2026-12-18T22:51:02Z,swap_used_mb,,4271
+2026-12-18T22:51:19Z,ventus-postgres-1,0.17%,765.1MiB / 7.412GiB
+2026-12-18T22:51:19Z,ventus-load-mosquitto-load-1,0.06%,209.8MiB / 7.412GiB
+2026-12-18T22:51:19Z,mem_available_mb,,3051
+2026-12-18T22:51:19Z,swap_used_mb,,4271
+2026-12-18T22:51:36Z,ventus-postgres-1,0.16%,765.1MiB / 7.412GiB
+2026-12-18T22:51:36Z,ventus-load-mosquitto-load-1,0.04%,209.8MiB / 7.412GiB
+2026-12-18T22:51:36Z,mem_available_mb,,3044
+2026-12-18T22:51:36Z,swap_used_mb,,4271
+2026-12-18T22:51:53Z,ventus-postgres-1,2.44%,765MiB / 7.412GiB
+2026-12-18T22:51:53Z,ventus-load-mosquitto-load-1,0.36%,210.6MiB / 7.412GiB
+2026-12-18T22:51:53Z,mem_available_mb,,3043
+2026-12-18T22:51:53Z,swap_used_mb,,4271
+2026-12-18T22:52:10Z,ventus-postgres-1,0.74%,765.6MiB / 7.412GiB
+2026-12-18T22:52:10Z,ventus-load-mosquitto-load-1,0.04%,210MiB / 7.412GiB
+2026-12-18T22:52:10Z,mem_available_mb,,3079
+2026-12-18T22:52:10Z,swap_used_mb,,4270
+2026-12-18T22:52:27Z,ventus-postgres-1,0.15%,765.3MiB / 7.412GiB
+2026-12-18T22:52:27Z,ventus-load-mosquitto-load-1,0.03%,210MiB / 7.412GiB
+2026-12-18T22:52:27Z,mem_available_mb,,3088
+2026-12-18T22:52:27Z,swap_used_mb,,4270
+2026-12-18T22:52:44Z,ventus-postgres-1,0.19%,765.7MiB / 7.412GiB
+2026-12-18T22:52:44Z,ventus-load-mosquitto-load-1,0.03%,210MiB / 7.412GiB
+2026-12-18T22:52:44Z,mem_available_mb,,3088
+2026-12-18T22:52:44Z,swap_used_mb,,4270
+2026-12-18T22:53:01Z,ventus-postgres-1,1.57%,766.2MiB / 7.412GiB
+2026-12-18T22:53:01Z,ventus-load-mosquitto-load-1,0.03%,210.2MiB / 7.412GiB
+2026-12-18T22:53:01Z,mem_available_mb,,3090
+2026-12-18T22:53:01Z,swap_used_mb,,4270
+2026-12-18T22:53:18Z,ventus-postgres-1,0.18%,765.6MiB / 7.412GiB
+2026-12-18T22:53:18Z,ventus-load-mosquitto-load-1,0.06%,210.1MiB / 7.412GiB
+2026-12-18T22:53:18Z,mem_available_mb,,3093
+2026-12-18T22:53:18Z,swap_used_mb,,4270
+2026-12-18T22:53:35Z,ventus-postgres-1,1.02%,766.1MiB / 7.412GiB
+2026-12-18T22:53:35Z,ventus-load-mosquitto-load-1,0.04%,210.4MiB / 7.412GiB
+2026-12-18T22:53:35Z,mem_available_mb,,3104
+2026-12-18T22:53:35Z,swap_used_mb,,4270
+2026-12-18T22:53:52Z,ventus-postgres-1,0.15%,766.3MiB / 7.412GiB
+2026-12-18T22:53:52Z,ventus-load-mosquitto-load-1,0.04%,210.1MiB / 7.412GiB
+2026-12-18T22:53:52Z,mem_available_mb,,3100
+2026-12-18T22:53:52Z,swap_used_mb,,4270
+2026-12-18T22:54:09Z,ventus-postgres-1,6.37%,766.3MiB / 7.412GiB
+2026-12-18T22:54:09Z,ventus-load-mosquitto-load-1,0.07%,210.3MiB / 7.412GiB
+2026-12-18T22:54:09Z,mem_available_mb,,3084
+2026-12-18T22:54:09Z,swap_used_mb,,4270
+2026-12-18T22:54:26Z,ventus-postgres-1,0.20%,766.4MiB / 7.412GiB
+2026-12-18T22:54:26Z,ventus-load-mosquitto-load-1,0.03%,210.3MiB / 7.412GiB
+2026-12-18T22:54:26Z,mem_available_mb,,3102
+2026-12-18T22:54:26Z,swap_used_mb,,4270
+2026-12-18T22:54:43Z,ventus-postgres-1,0.17%,766.7MiB / 7.412GiB
+2026-12-18T22:54:43Z,ventus-load-mosquitto-load-1,0.04%,210.3MiB / 7.412GiB
+2026-12-18T22:54:43Z,mem_available_mb,,3097
+2026-12-18T22:54:43Z,swap_used_mb,,4270
+2026-12-18T22:55:01Z,ventus-postgres-1,7.60%,767.1MiB / 7.412GiB
+2026-12-18T22:55:01Z,ventus-load-mosquitto-load-1,0.04%,210.8MiB / 7.412GiB
+2026-12-18T22:55:01Z,mem_available_mb,,3100
+2026-12-18T22:55:01Z,swap_used_mb,,4270
+2026-12-18T22:55:18Z,ventus-postgres-1,0.15%,767.2MiB / 7.412GiB
+2026-12-18T22:55:18Z,ventus-load-mosquitto-load-1,0.04%,210.5MiB / 7.412GiB
+2026-12-18T22:55:18Z,mem_available_mb,,3094
+2026-12-18T22:55:18Z,swap_used_mb,,4270
+2026-12-18T22:55:35Z,ventus-postgres-1,0.00%,766.9MiB / 7.412GiB
+2026-12-18T22:55:35Z,ventus-load-mosquitto-load-1,0.04%,210.5MiB / 7.412GiB
+2026-12-18T22:55:35Z,mem_available_mb,,3097
+2026-12-18T22:55:35Z,swap_used_mb,,4270
+2026-12-18T22:55:52Z,ventus-postgres-1,0.01%,766.3MiB / 7.412GiB
+2026-12-18T22:55:52Z,ventus-load-mosquitto-load-1,0.03%,210.7MiB / 7.412GiB
+2026-12-18T22:55:52Z,mem_available_mb,,3108
+2026-12-18T22:55:52Z,swap_used_mb,,4270
+2026-12-18T22:56:09Z,ventus-postgres-1,1.04%,766.7MiB / 7.412GiB
+2026-12-18T22:56:09Z,ventus-load-mosquitto-load-1,0.07%,210.7MiB / 7.412GiB
+2026-12-18T22:56:09Z,mem_available_mb,,3088
+2026-12-18T22:56:09Z,swap_used_mb,,4270
+2026-12-18T22:56:26Z,ventus-postgres-1,1.16%,767MiB / 7.412GiB
+2026-12-18T22:56:26Z,ventus-load-mosquitto-load-1,0.04%,210.9MiB / 7.412GiB
+2026-12-18T22:56:26Z,mem_available_mb,,3081
+2026-12-18T22:56:26Z,swap_used_mb,,4270
+2026-12-18T22:56:43Z,ventus-postgres-1,1.07%,767.2MiB / 7.412GiB
+2026-12-18T22:56:43Z,ventus-load-mosquitto-load-1,0.04%,210.7MiB / 7.412GiB
+2026-12-18T22:56:43Z,mem_available_mb,,3094
+2026-12-18T22:56:43Z,swap_used_mb,,4270
+2026-12-18T22:57:00Z,ventus-postgres-1,0.59%,767.5MiB / 7.412GiB
+2026-12-18T22:57:00Z,ventus-load-mosquitto-load-1,0.04%,210.7MiB / 7.412GiB
+2026-12-18T22:57:00Z,mem_available_mb,,3101
+2026-12-18T22:57:00Z,swap_used_mb,,4270
+2026-12-18T22:57:17Z,ventus-postgres-1,0.01%,767.3MiB / 7.412GiB
+2026-12-18T22:57:17Z,ventus-load-mosquitto-load-1,0.04%,210.8MiB / 7.412GiB
+2026-12-18T22:57:17Z,mem_available_mb,,3090
+2026-12-18T22:57:17Z,swap_used_mb,,4270
+2026-12-18T22:57:34Z,ventus-postgres-1,0.02%,767.5MiB / 7.412GiB
+2026-12-18T22:57:34Z,ventus-load-mosquitto-load-1,0.04%,210.8MiB / 7.412GiB
+2026-12-18T22:57:34Z,mem_available_mb,,3090
+2026-12-18T22:57:34Z,swap_used_mb,,4270
+2026-12-18T22:57:51Z,ventus-postgres-1,1.67%,766.8MiB / 7.412GiB
+2026-12-18T22:57:51Z,ventus-load-mosquitto-load-1,0.06%,211.1MiB / 7.412GiB
+2026-12-18T22:57:51Z,mem_available_mb,,3100
+2026-12-18T22:57:51Z,swap_used_mb,,4270
+2026-12-18T22:58:08Z,ventus-postgres-1,6.94%,767.9MiB / 7.412GiB
+2026-12-18T22:58:08Z,ventus-load-mosquitto-load-1,0.04%,211.5MiB / 7.412GiB
+2026-12-18T22:58:08Z,mem_available_mb,,3097
+2026-12-18T22:58:08Z,swap_used_mb,,4270
+2026-12-18T22:58:25Z,ventus-postgres-1,1.15%,767.5MiB / 7.412GiB
+2026-12-18T22:58:25Z,ventus-load-mosquitto-load-1,0.04%,211.3MiB / 7.412GiB
+2026-12-18T22:58:25Z,mem_available_mb,,3091
+2026-12-18T22:58:25Z,swap_used_mb,,4270
+2026-12-18T22:58:42Z,ventus-postgres-1,0.00%,768MiB / 7.412GiB
+2026-12-18T22:58:42Z,ventus-load-mosquitto-load-1,0.04%,211MiB / 7.412GiB
+2026-12-18T22:58:42Z,mem_available_mb,,3090
+2026-12-18T22:58:42Z,swap_used_mb,,4270
+2026-12-18T22:58:59Z,ventus-postgres-1,0.00%,768.1MiB / 7.412GiB
+2026-12-18T22:58:59Z,ventus-load-mosquitto-load-1,0.05%,211.3MiB / 7.412GiB
+2026-12-18T22:58:59Z,mem_available_mb,,3106
+2026-12-18T22:58:59Z,swap_used_mb,,4270
+2026-12-18T22:59:16Z,ventus-postgres-1,0.03%,767.8MiB / 7.412GiB
+2026-12-18T22:59:16Z,ventus-load-mosquitto-load-1,0.04%,211.4MiB / 7.412GiB
+2026-12-18T22:59:16Z,mem_available_mb,,3080
+2026-12-18T22:59:16Z,swap_used_mb,,4269
+2026-12-18T22:59:33Z,ventus-postgres-1,0.03%,769.3MiB / 7.412GiB
+2026-12-18T22:59:33Z,ventus-load-mosquitto-load-1,0.04%,211.2MiB / 7.412GiB
+2026-12-18T22:59:33Z,mem_available_mb,,3080
+2026-12-18T22:59:33Z,swap_used_mb,,4268
+2026-12-18T22:59:50Z,ventus-postgres-1,16.64%,774.3MiB / 7.412GiB
+2026-12-18T22:59:50Z,ventus-load-mosquitto-load-1,0.02%,211.4MiB / 7.412GiB
+2026-12-18T22:59:50Z,mem_available_mb,,3076
+2026-12-18T22:59:50Z,swap_used_mb,,4268
+2026-12-18T23:00:07Z,ventus-postgres-1,0.99%,774.2MiB / 7.412GiB
+2026-12-18T23:00:07Z,ventus-load-mosquitto-load-1,0.04%,211.2MiB / 7.412GiB
+2026-12-18T23:00:07Z,mem_available_mb,,3082
+2026-12-18T23:00:07Z,swap_used_mb,,4268
+2026-12-18T23:00:24Z,ventus-postgres-1,6.81%,774.5MiB / 7.412GiB
+2026-12-18T23:00:24Z,ventus-load-mosquitto-load-1,0.03%,213.1MiB / 7.412GiB
+2026-12-18T23:00:24Z,mem_available_mb,,3064
+2026-12-18T23:00:24Z,swap_used_mb,,4268
+2026-12-18T23:00:41Z,ventus-postgres-1,6.98%,774.2MiB / 7.412GiB
+2026-12-18T23:00:41Z,ventus-load-mosquitto-load-1,0.01%,212.9MiB / 7.412GiB
+2026-12-18T23:00:41Z,mem_available_mb,,2916
+2026-12-18T23:00:41Z,swap_used_mb,,4268
+2026-12-18T23:00:58Z,ventus-postgres-1,1.29%,774.8MiB / 7.412GiB
+2026-12-18T23:00:58Z,ventus-load-mosquitto-load-1,0.04%,213.1MiB / 7.412GiB
+2026-12-18T23:00:58Z,mem_available_mb,,3055
+2026-12-18T23:00:58Z,swap_used_mb,,4268
+2026-12-18T23:01:15Z,ventus-postgres-1,6.02%,783.6MiB / 7.412GiB
+2026-12-18T23:01:15Z,ventus-load-mosquitto-load-1,7.06%,220.5MiB / 7.412GiB
+2026-12-18T23:01:15Z,mem_available_mb,,3038
+2026-12-18T23:01:15Z,swap_used_mb,,4267
+2026-12-18T23:01:33Z,ventus-postgres-1,1.22%,782.8MiB / 7.412GiB
+2026-12-18T23:01:33Z,ventus-load-mosquitto-load-1,0.03%,245.2MiB / 7.412GiB
+2026-12-18T23:01:33Z,mem_available_mb,,3017
+2026-12-18T23:01:33Z,swap_used_mb,,4267
+2026-12-18T23:01:50Z,ventus-postgres-1,0.59%,783.4MiB / 7.412GiB
+2026-12-18T23:01:50Z,ventus-load-mosquitto-load-1,0.04%,244.7MiB / 7.412GiB
+2026-12-18T23:01:50Z,mem_available_mb,,3023
+2026-12-18T23:01:50Z,swap_used_mb,,4267
+2026-12-18T23:02:07Z,ventus-postgres-1,0.20%,782.9MiB / 7.412GiB
+2026-12-18T23:02:07Z,ventus-load-mosquitto-load-1,0.03%,244.7MiB / 7.412GiB
+2026-12-18T23:02:07Z,mem_available_mb,,3019
+2026-12-18T23:02:07Z,swap_used_mb,,4267
+2026-12-18T23:02:24Z,ventus-postgres-1,0.19%,785.2MiB / 7.412GiB
+2026-12-18T23:02:24Z,ventus-load-mosquitto-load-1,0.04%,253.4MiB / 7.412GiB
+2026-12-18T23:02:24Z,mem_available_mb,,3005
+2026-12-18T23:02:24Z,swap_used_mb,,4261
+2026-12-18T23:02:41Z,ventus-postgres-1,1.42%,785.1MiB / 7.412GiB
+2026-12-18T23:02:41Z,ventus-load-mosquitto-load-1,0.04%,253.3MiB / 7.412GiB
+2026-12-18T23:02:41Z,mem_available_mb,,3015
+2026-12-18T23:02:41Z,swap_used_mb,,4261
+2026-12-18T23:02:58Z,ventus-postgres-1,0.15%,785.6MiB / 7.412GiB
+2026-12-18T23:02:58Z,ventus-load-mosquitto-load-1,0.04%,253.3MiB / 7.412GiB
+2026-12-18T23:02:58Z,mem_available_mb,,3002
+2026-12-18T23:02:58Z,swap_used_mb,,4261
+2026-12-18T23:03:15Z,ventus-postgres-1,2.32%,785.4MiB / 7.412GiB
+2026-12-18T23:03:15Z,ventus-load-mosquitto-load-1,0.04%,253.3MiB / 7.412GiB
+2026-12-18T23:03:15Z,mem_available_mb,,3005
+2026-12-18T23:03:15Z,swap_used_mb,,4261
+2026-12-18T23:03:32Z,ventus-postgres-1,0.66%,792.4MiB / 7.412GiB
+2026-12-18T23:03:32Z,ventus-load-mosquitto-load-1,0.03%,253.5MiB / 7.412GiB
+2026-12-18T23:03:32Z,mem_available_mb,,2991
+2026-12-18T23:03:32Z,swap_used_mb,,4260
+2026-12-18T23:03:49Z,ventus-postgres-1,1.13%,786.3MiB / 7.412GiB
+2026-12-18T23:03:49Z,ventus-load-mosquitto-load-1,0.06%,253.5MiB / 7.412GiB
+2026-12-18T23:03:49Z,mem_available_mb,,3011
+2026-12-18T23:03:49Z,swap_used_mb,,4260
+2026-12-18T23:04:06Z,ventus-postgres-1,0.15%,785.8MiB / 7.412GiB
+2026-12-18T23:04:06Z,ventus-load-mosquitto-load-1,0.04%,253.5MiB / 7.412GiB
+2026-12-18T23:04:06Z,mem_available_mb,,3004
+2026-12-18T23:04:06Z,swap_used_mb,,4260
+2026-12-18T23:04:23Z,ventus-postgres-1,8.12%,786.6MiB / 7.412GiB
+2026-12-18T23:04:23Z,ventus-load-mosquitto-load-1,0.04%,254.1MiB / 7.412GiB
+2026-12-18T23:04:23Z,mem_available_mb,,3014
+2026-12-18T23:04:23Z,swap_used_mb,,4260
+2026-12-18T23:04:40Z,ventus-postgres-1,0.84%,786.6MiB / 7.412GiB
+2026-12-18T23:04:40Z,ventus-load-mosquitto-load-1,0.04%,253.7MiB / 7.412GiB
+2026-12-18T23:04:40Z,mem_available_mb,,3009
+2026-12-18T23:04:40Z,swap_used_mb,,4260
+2026-12-18T23:04:57Z,ventus-postgres-1,1.19%,786.4MiB / 7.412GiB
+2026-12-18T23:04:57Z,ventus-load-mosquitto-load-1,0.03%,253.7MiB / 7.412GiB
+2026-12-18T23:04:57Z,mem_available_mb,,3002
+2026-12-18T23:04:57Z,swap_used_mb,,4260
+2026-12-18T23:05:14Z,ventus-postgres-1,6.11%,786.6MiB / 7.412GiB
+2026-12-18T23:05:14Z,ventus-load-mosquitto-load-1,0.04%,253.7MiB / 7.412GiB
+2026-12-18T23:05:14Z,mem_available_mb,,3019
+2026-12-18T23:05:14Z,swap_used_mb,,4260
+2026-12-18T23:05:31Z,ventus-postgres-1,1.02%,786.3MiB / 7.412GiB
+2026-12-18T23:05:31Z,ventus-load-mosquitto-load-1,0.04%,253.9MiB / 7.412GiB
+2026-12-18T23:05:31Z,mem_available_mb,,3044
+2026-12-18T23:05:31Z,swap_used_mb,,4260
+2026-12-18T23:05:48Z,ventus-postgres-1,1.00%,786.2MiB / 7.412GiB
+2026-12-18T23:05:48Z,ventus-load-mosquitto-load-1,0.06%,253.9MiB / 7.412GiB
+2026-12-18T23:05:48Z,mem_available_mb,,3042
+2026-12-18T23:05:48Z,swap_used_mb,,4260
+2026-12-18T23:06:05Z,ventus-postgres-1,1.69%,786.2MiB / 7.412GiB
+2026-12-18T23:06:05Z,ventus-load-mosquitto-load-1,0.04%,253.9MiB / 7.412GiB
+2026-12-18T23:06:05Z,mem_available_mb,,3054
+2026-12-18T23:06:05Z,swap_used_mb,,4260
+2026-12-18T23:06:22Z,ventus-postgres-1,1.81%,785.6MiB / 7.412GiB
+2026-12-18T23:06:22Z,ventus-load-mosquitto-load-1,0.97%,254.9MiB / 7.412GiB
+2026-12-18T23:06:22Z,mem_available_mb,,3037
+2026-12-18T23:06:22Z,swap_used_mb,,4259
+2026-12-18T23:06:39Z,ventus-postgres-1,0.00%,786.3MiB / 7.412GiB
+2026-12-18T23:06:39Z,ventus-load-mosquitto-load-1,0.06%,254.1MiB / 7.412GiB
+2026-12-18T23:06:39Z,mem_available_mb,,3052
+2026-12-18T23:06:39Z,swap_used_mb,,4259
+2026-12-18T23:06:56Z,ventus-postgres-1,1.02%,786.6MiB / 7.412GiB
+2026-12-18T23:06:56Z,ventus-load-mosquitto-load-1,0.04%,254.1MiB / 7.412GiB
+2026-12-18T23:06:56Z,mem_available_mb,,3044
+2026-12-18T23:06:56Z,swap_used_mb,,4259
+2026-12-18T23:07:13Z,ventus-postgres-1,1.08%,786MiB / 7.412GiB
+2026-12-18T23:07:13Z,ventus-load-mosquitto-load-1,0.04%,254.1MiB / 7.412GiB
+2026-12-18T23:07:13Z,mem_available_mb,,3054
+2026-12-18T23:07:13Z,swap_used_mb,,4259
+2026-12-18T23:07:31Z,ventus-postgres-1,7.26%,786.9MiB / 7.412GiB
+2026-12-18T23:07:31Z,ventus-load-mosquitto-load-1,0.03%,254.5MiB / 7.412GiB
+2026-12-18T23:07:31Z,mem_available_mb,,3052
+2026-12-18T23:07:31Z,swap_used_mb,,4259
+2026-12-18T23:07:48Z,ventus-postgres-1,0.02%,786.9MiB / 7.412GiB
+2026-12-18T23:07:48Z,ventus-load-mosquitto-load-1,0.04%,254.3MiB / 7.412GiB
+2026-12-18T23:07:48Z,mem_available_mb,,3042
+2026-12-18T23:07:48Z,swap_used_mb,,4259
+2026-12-18T23:08:05Z,ventus-postgres-1,0.14%,787MiB / 7.412GiB
+2026-12-18T23:08:05Z,ventus-load-mosquitto-load-1,0.05%,254.3MiB / 7.412GiB
+2026-12-18T23:08:05Z,mem_available_mb,,3041
+2026-12-18T23:08:05Z,swap_used_mb,,4259
+2026-12-18T23:08:21Z,ventus-postgres-1,2.58%,787.4MiB / 7.412GiB
+2026-12-18T23:08:21Z,ventus-load-mosquitto-load-1,0.05%,254.5MiB / 7.412GiB
+2026-12-18T23:08:21Z,mem_available_mb,,3038
+2026-12-18T23:08:21Z,swap_used_mb,,4259
+2026-12-18T23:08:38Z,ventus-postgres-1,0.00%,787.5MiB / 7.412GiB
+2026-12-18T23:08:38Z,ventus-load-mosquitto-load-1,0.04%,254.5MiB / 7.412GiB
+2026-12-18T23:08:38Z,mem_available_mb,,3046
+2026-12-18T23:08:38Z,swap_used_mb,,4259
+2026-12-18T23:08:55Z,ventus-postgres-1,1.03%,787.1MiB / 7.412GiB
+2026-12-18T23:08:55Z,ventus-load-mosquitto-load-1,0.04%,254.7MiB / 7.412GiB
+2026-12-18T23:08:55Z,mem_available_mb,,3049
+2026-12-18T23:08:55Z,swap_used_mb,,4259
+2026-12-18T23:09:12Z,ventus-postgres-1,4.52%,792MiB / 7.412GiB
+2026-12-18T23:09:12Z,ventus-load-mosquitto-load-1,0.04%,254.5MiB / 7.412GiB
+2026-12-18T23:09:12Z,mem_available_mb,,3038
+2026-12-18T23:09:12Z,swap_used_mb,,4259
+2026-12-18T23:09:29Z,ventus-postgres-1,1.04%,787.7MiB / 7.412GiB
+2026-12-18T23:09:29Z,ventus-load-mosquitto-load-1,0.07%,255MiB / 7.412GiB
+2026-12-18T23:09:29Z,mem_available_mb,,3037
+2026-12-18T23:09:29Z,swap_used_mb,,4259
+2026-12-18T23:09:46Z,ventus-postgres-1,0.03%,787.2MiB / 7.412GiB
+2026-12-18T23:09:46Z,ventus-load-mosquitto-load-1,0.04%,254.6MiB / 7.412GiB
+2026-12-18T23:09:46Z,mem_available_mb,,3033
+2026-12-18T23:09:46Z,swap_used_mb,,4259
+2026-12-18T23:10:03Z,ventus-postgres-1,0.00%,787.6MiB / 7.412GiB
+2026-12-18T23:10:03Z,ventus-load-mosquitto-load-1,0.05%,254.6MiB / 7.412GiB
+2026-12-18T23:10:03Z,mem_available_mb,,3041
+2026-12-18T23:10:03Z,swap_used_mb,,4259
+2026-12-18T23:10:19Z,ventus-postgres-1,1.58%,787.4MiB / 7.412GiB
+2026-12-18T23:10:19Z,ventus-load-mosquitto-load-1,0.05%,254.6MiB / 7.412GiB
+2026-12-18T23:10:19Z,mem_available_mb,,3038
+2026-12-18T23:10:19Z,swap_used_mb,,4259
+2026-12-18T23:10:36Z,ventus-postgres-1,0.03%,787.5MiB / 7.412GiB
+2026-12-18T23:10:36Z,ventus-load-mosquitto-load-1,0.04%,255.1MiB / 7.412GiB
+2026-12-18T23:10:36Z,mem_available_mb,,3035
+2026-12-18T23:10:36Z,swap_used_mb,,4259
+2026-12-18T23:10:53Z,ventus-postgres-1,1.74%,787.9MiB / 7.412GiB
+2026-12-18T23:10:53Z,ventus-load-mosquitto-load-1,0.04%,255MiB / 7.412GiB
+2026-12-18T23:10:53Z,mem_available_mb,,3035
+2026-12-18T23:10:53Z,swap_used_mb,,4259
+2026-12-18T23:11:10Z,ventus-postgres-1,0.82%,788.2MiB / 7.412GiB
+2026-12-18T23:11:10Z,ventus-load-mosquitto-load-1,0.04%,254.8MiB / 7.412GiB
+2026-12-18T23:11:10Z,mem_available_mb,,3037
+2026-12-18T23:11:10Z,swap_used_mb,,4259
+2026-12-18T23:11:27Z,ventus-postgres-1,1.75%,787.8MiB / 7.412GiB
+2026-12-18T23:11:27Z,ventus-load-mosquitto-load-1,0.04%,254.8MiB / 7.412GiB
+2026-12-18T23:11:27Z,mem_available_mb,,3028
+2026-12-18T23:11:27Z,swap_used_mb,,4259
+2026-12-18T23:11:44Z,ventus-postgres-1,0.64%,788.9MiB / 7.412GiB
+2026-12-18T23:11:44Z,ventus-load-mosquitto-load-1,0.04%,254.9MiB / 7.412GiB
+2026-12-18T23:11:44Z,mem_available_mb,,3039
+2026-12-18T23:11:44Z,swap_used_mb,,4259
+2026-12-18T23:12:01Z,ventus-postgres-1,1.14%,788.8MiB / 7.412GiB
+2026-12-18T23:12:01Z,ventus-load-mosquitto-load-1,0.04%,255MiB / 7.412GiB
+2026-12-18T23:12:01Z,mem_available_mb,,3041
+2026-12-18T23:12:01Z,swap_used_mb,,4259
+2026-12-18T23:12:18Z,ventus-postgres-1,1.15%,788.4MiB / 7.412GiB
+2026-12-18T23:12:18Z,ventus-load-mosquitto-load-1,0.04%,254.9MiB / 7.412GiB
+2026-12-18T23:12:18Z,mem_available_mb,,3043
+2026-12-18T23:12:18Z,swap_used_mb,,4259
+2026-12-18T23:12:35Z,ventus-postgres-1,6.75%,789.7MiB / 7.412GiB
+2026-12-18T23:12:35Z,ventus-load-mosquitto-load-1,2.77%,255.7MiB / 7.412GiB
+2026-12-18T23:12:35Z,mem_available_mb,,3034
+2026-12-18T23:12:35Z,swap_used_mb,,4259
+2026-12-18T23:12:53Z,ventus-postgres-1,1.18%,789.1MiB / 7.412GiB
+2026-12-18T23:12:53Z,ventus-load-mosquitto-load-1,0.04%,255.3MiB / 7.412GiB
+2026-12-18T23:12:53Z,mem_available_mb,,3040
+2026-12-18T23:12:53Z,swap_used_mb,,4259
+2026-12-18T23:13:10Z,ventus-postgres-1,0.15%,789.2MiB / 7.412GiB
+2026-12-18T23:13:10Z,ventus-load-mosquitto-load-1,0.04%,255.1MiB / 7.412GiB
+2026-12-18T23:13:10Z,mem_available_mb,,3028
+2026-12-18T23:13:10Z,swap_used_mb,,4259
+2026-12-18T23:13:27Z,ventus-postgres-1,0.17%,789.4MiB / 7.412GiB
+2026-12-18T23:13:27Z,ventus-load-mosquitto-load-1,0.04%,255.3MiB / 7.412GiB
+2026-12-18T23:13:27Z,mem_available_mb,,3043
+2026-12-18T23:13:27Z,swap_used_mb,,4259
+2026-12-18T23:13:44Z,ventus-postgres-1,0.19%,789.6MiB / 7.412GiB
+2026-12-18T23:13:44Z,ventus-load-mosquitto-load-1,0.04%,255.5MiB / 7.412GiB
+2026-12-18T23:13:44Z,mem_available_mb,,3039
+2026-12-18T23:13:44Z,swap_used_mb,,4259
+2026-12-18T23:14:01Z,ventus-postgres-1,0.17%,789.9MiB / 7.412GiB
+2026-12-18T23:14:01Z,ventus-load-mosquitto-load-1,0.04%,255.3MiB / 7.412GiB
+2026-12-18T23:14:01Z,mem_available_mb,,3036
+2026-12-18T23:14:01Z,swap_used_mb,,4259
+2026-12-18T23:14:18Z,ventus-postgres-1,7.46%,789.9MiB / 7.412GiB
+2026-12-18T23:14:18Z,ventus-load-mosquitto-load-1,0.06%,255.3MiB / 7.412GiB
+2026-12-18T23:14:18Z,mem_available_mb,,3033
+2026-12-18T23:14:18Z,swap_used_mb,,4259
+2026-12-18T23:14:35Z,ventus-postgres-1,1.14%,789.9MiB / 7.412GiB
+2026-12-18T23:14:35Z,ventus-load-mosquitto-load-1,0.04%,255.3MiB / 7.412GiB
+2026-12-18T23:14:35Z,mem_available_mb,,3038
+2026-12-18T23:14:35Z,swap_used_mb,,4259
+2026-12-18T23:14:52Z,ventus-postgres-1,6.79%,790.1MiB / 7.412GiB
+2026-12-18T23:14:52Z,ventus-load-mosquitto-load-1,1.68%,256.1MiB / 7.412GiB
+2026-12-18T23:14:52Z,mem_available_mb,,3002
+2026-12-18T23:14:52Z,swap_used_mb,,4257
+2026-12-18T23:15:09Z,ventus-postgres-1,2.06%,790.2MiB / 7.412GiB
+2026-12-18T23:15:09Z,ventus-load-mosquitto-load-1,0.08%,255.5MiB / 7.412GiB
+2026-12-18T23:15:09Z,mem_available_mb,,3002
+2026-12-18T23:15:09Z,swap_used_mb,,4257
+2026-12-18T23:15:26Z,ventus-postgres-1,132.39%,809MiB / 7.412GiB
+2026-12-18T23:15:26Z,ventus-load-mosquitto-load-1,0.01%,255.7MiB / 7.412GiB
+2026-12-18T23:15:26Z,mem_available_mb,,2859
+2026-12-18T23:15:26Z,swap_used_mb,,4255
+2026-12-18T23:15:43Z,ventus-postgres-1,152.26%,809.9MiB / 7.412GiB
+2026-12-18T23:15:43Z,ventus-load-mosquitto-load-1,1.88%,256.5MiB / 7.412GiB
+2026-12-18T23:15:43Z,mem_available_mb,,2796
+2026-12-18T23:15:43Z,swap_used_mb,,4255
+2026-12-18T23:16:00Z,ventus-postgres-1,130.39%,810.6MiB / 7.412GiB
+2026-12-18T23:16:00Z,ventus-load-mosquitto-load-1,0.02%,255.7MiB / 7.412GiB
+2026-12-18T23:16:00Z,mem_available_mb,,2822
+2026-12-18T23:16:00Z,swap_used_mb,,4255
+2026-12-18T23:16:17Z,ventus-postgres-1,126.91%,810.4MiB / 7.412GiB
+2026-12-18T23:16:17Z,ventus-load-mosquitto-load-1,0.02%,255.7MiB / 7.412GiB
+2026-12-18T23:16:17Z,mem_available_mb,,2779
+2026-12-18T23:16:17Z,swap_used_mb,,4255
+2026-12-18T23:16:34Z,ventus-postgres-1,144.86%,810.8MiB / 7.412GiB
+2026-12-18T23:16:34Z,ventus-load-mosquitto-load-1,0.01%,255.7MiB / 7.412GiB
+2026-12-18T23:16:34Z,mem_available_mb,,2770
+2026-12-18T23:16:34Z,swap_used_mb,,4255
+2026-12-18T23:16:51Z,ventus-postgres-1,152.17%,811.6MiB / 7.412GiB
+2026-12-18T23:16:51Z,ventus-load-mosquitto-load-1,0.02%,256.6MiB / 7.412GiB
+2026-12-18T23:16:51Z,mem_available_mb,,2779
+2026-12-18T23:16:51Z,swap_used_mb,,4255
+2026-12-18T23:17:08Z,ventus-postgres-1,134.87%,810.9MiB / 7.412GiB
+2026-12-18T23:17:08Z,ventus-load-mosquitto-load-1,0.02%,255.9MiB / 7.412GiB
+2026-12-18T23:17:08Z,mem_available_mb,,2772
+2026-12-18T23:17:08Z,swap_used_mb,,4255
+2026-12-18T23:17:25Z,ventus-postgres-1,130.34%,811.3MiB / 7.412GiB
+2026-12-18T23:17:25Z,ventus-load-mosquitto-load-1,0.02%,255.9MiB / 7.412GiB
+2026-12-18T23:17:25Z,mem_available_mb,,2774
+2026-12-18T23:17:25Z,swap_used_mb,,4254
+2026-12-18T23:17:42Z,ventus-postgres-1,146.04%,811.6MiB / 7.412GiB
+2026-12-18T23:17:42Z,ventus-load-mosquitto-load-1,0.02%,255.9MiB / 7.412GiB
+2026-12-18T23:17:42Z,mem_available_mb,,2792
+2026-12-18T23:17:42Z,swap_used_mb,,4254
+2026-12-18T23:17:59Z,ventus-postgres-1,149.03%,812.1MiB / 7.412GiB
+2026-12-18T23:17:59Z,ventus-load-mosquitto-load-1,0.03%,256MiB / 7.412GiB
+2026-12-18T23:17:59Z,mem_available_mb,,2744
+2026-12-18T23:17:59Z,swap_used_mb,,4254
+2026-12-18T23:18:16Z,ventus-postgres-1,153.14%,812.2MiB / 7.412GiB
+2026-12-18T23:18:16Z,ventus-load-mosquitto-load-1,0.02%,256MiB / 7.412GiB
+2026-12-18T23:18:16Z,mem_available_mb,,2727
+2026-12-18T23:18:16Z,swap_used_mb,,4254
+2026-12-18T23:18:33Z,ventus-postgres-1,166.20%,812.2MiB / 7.412GiB
+2026-12-18T23:18:33Z,ventus-load-mosquitto-load-1,0.02%,256MiB / 7.412GiB
+2026-12-18T23:18:33Z,mem_available_mb,,2762
+2026-12-18T23:18:33Z,swap_used_mb,,4254
+2026-12-18T23:18:50Z,ventus-postgres-1,139.64%,812.3MiB / 7.412GiB
+2026-12-18T23:18:50Z,ventus-load-mosquitto-load-1,2.52%,257.2MiB / 7.412GiB
+2026-12-18T23:18:50Z,mem_available_mb,,2718
+2026-12-18T23:18:50Z,swap_used_mb,,4254
+2026-12-18T23:19:07Z,ventus-postgres-1,170.25%,813.6MiB / 7.412GiB
+2026-12-18T23:19:07Z,ventus-load-mosquitto-load-1,0.02%,256.2MiB / 7.412GiB
+2026-12-18T23:19:07Z,mem_available_mb,,2721
+2026-12-18T23:19:07Z,swap_used_mb,,4254
+2026-12-18T23:19:24Z,ventus-postgres-1,148.61%,813.4MiB / 7.412GiB
+2026-12-18T23:19:24Z,ventus-load-mosquitto-load-1,0.02%,256.7MiB / 7.412GiB
+2026-12-18T23:19:24Z,mem_available_mb,,2731
+2026-12-18T23:19:24Z,swap_used_mb,,4254
+2026-12-18T23:19:41Z,ventus-postgres-1,151.60%,813.3MiB / 7.412GiB
+2026-12-18T23:19:41Z,ventus-load-mosquitto-load-1,0.02%,256.2MiB / 7.412GiB
+2026-12-18T23:19:41Z,mem_available_mb,,2736
+2026-12-18T23:19:41Z,swap_used_mb,,4254
+2026-12-18T23:19:58Z,ventus-postgres-1,199.70%,824.3MiB / 7.412GiB
+2026-12-18T23:19:58Z,ventus-load-mosquitto-load-1,0.02%,257.2MiB / 7.412GiB
+2026-12-18T23:19:58Z,mem_available_mb,,2718
+2026-12-18T23:19:58Z,swap_used_mb,,4254
+2026-12-18T23:20:15Z,ventus-postgres-1,141.04%,819.6MiB / 7.412GiB
+2026-12-18T23:20:15Z,ventus-load-mosquitto-load-1,0.02%,256.4MiB / 7.412GiB
+2026-12-18T23:20:15Z,mem_available_mb,,2734
+2026-12-18T23:20:15Z,swap_used_mb,,4254
+2026-12-18T23:20:32Z,ventus-postgres-1,146.09%,818.2MiB / 7.412GiB
+2026-12-18T23:20:32Z,ventus-load-mosquitto-load-1,0.01%,256.4MiB / 7.412GiB
+2026-12-18T23:20:32Z,mem_available_mb,,2722
+2026-12-18T23:20:32Z,swap_used_mb,,4254
+2026-12-18T23:20:49Z,ventus-postgres-1,157.86%,819MiB / 7.412GiB
+2026-12-18T23:20:49Z,ventus-load-mosquitto-load-1,0.03%,256.4MiB / 7.412GiB
+2026-12-18T23:20:49Z,mem_available_mb,,2688
+2026-12-18T23:20:49Z,swap_used_mb,,4254
+2026-12-18T23:21:06Z,ventus-postgres-1,142.17%,820.1MiB / 7.412GiB
+2026-12-18T23:21:06Z,ventus-load-mosquitto-load-1,0.02%,256.6MiB / 7.412GiB
+2026-12-18T23:21:06Z,mem_available_mb,,2683
+2026-12-18T23:21:06Z,swap_used_mb,,4254
+2026-12-18T23:21:23Z,ventus-postgres-1,137.83%,820.3MiB / 7.412GiB
+2026-12-18T23:21:23Z,ventus-load-mosquitto-load-1,0.02%,257.1MiB / 7.412GiB
+2026-12-18T23:21:23Z,mem_available_mb,,2685
+2026-12-18T23:21:23Z,swap_used_mb,,4254
+2026-12-18T23:21:40Z,ventus-postgres-1,144.19%,820.1MiB / 7.412GiB
+2026-12-18T23:21:40Z,ventus-load-mosquitto-load-1,0.02%,256.6MiB / 7.412GiB
+2026-12-18T23:21:40Z,mem_available_mb,,2696
+2026-12-18T23:21:40Z,swap_used_mb,,4254
+2026-12-18T23:21:57Z,ventus-postgres-1,148.77%,820MiB / 7.412GiB
+2026-12-18T23:21:57Z,ventus-load-mosquitto-load-1,1.50%,258MiB / 7.412GiB
+2026-12-18T23:21:57Z,mem_available_mb,,2702
+2026-12-18T23:21:57Z,swap_used_mb,,4254
+2026-12-18T23:22:14Z,ventus-postgres-1,143.44%,820.4MiB / 7.412GiB
+2026-12-18T23:22:14Z,ventus-load-mosquitto-load-1,0.02%,256.7MiB / 7.412GiB
+2026-12-18T23:22:14Z,mem_available_mb,,2721
+2026-12-18T23:22:14Z,swap_used_mb,,4254
+2026-12-18T23:22:31Z,ventus-postgres-1,153.63%,820.8MiB / 7.412GiB
+2026-12-18T23:22:31Z,ventus-load-mosquitto-load-1,0.02%,256.7MiB / 7.412GiB
+2026-12-18T23:22:31Z,mem_available_mb,,2700
+2026-12-18T23:22:31Z,swap_used_mb,,4254
+2026-12-18T23:22:48Z,ventus-postgres-1,140.02%,820.9MiB / 7.412GiB
+2026-12-18T23:22:48Z,ventus-load-mosquitto-load-1,0.02%,256.7MiB / 7.412GiB
+2026-12-18T23:22:48Z,mem_available_mb,,2707
+2026-12-18T23:22:48Z,swap_used_mb,,4254
+2026-12-18T23:23:05Z,ventus-postgres-1,145.38%,820.9MiB / 7.412GiB
+2026-12-18T23:23:05Z,ventus-load-mosquitto-load-1,0.02%,257MiB / 7.412GiB
+2026-12-18T23:23:05Z,mem_available_mb,,2696
+2026-12-18T23:23:05Z,swap_used_mb,,4254
+2026-12-18T23:23:22Z,ventus-postgres-1,130.50%,821.6MiB / 7.412GiB
+2026-12-18T23:23:22Z,ventus-load-mosquitto-load-1,0.02%,257.1MiB / 7.412GiB
+2026-12-18T23:23:22Z,mem_available_mb,,2703
+2026-12-18T23:23:22Z,swap_used_mb,,4254
+2026-12-18T23:23:39Z,ventus-postgres-1,160.76%,821.6MiB / 7.412GiB
+2026-12-18T23:23:39Z,ventus-load-mosquitto-load-1,0.03%,256.9MiB / 7.412GiB
+2026-12-18T23:23:39Z,mem_available_mb,,2685
+2026-12-18T23:23:39Z,swap_used_mb,,4254
+2026-12-18T23:23:56Z,ventus-postgres-1,159.28%,821.9MiB / 7.412GiB
+2026-12-18T23:23:56Z,ventus-load-mosquitto-load-1,0.02%,257.1MiB / 7.412GiB
+2026-12-18T23:23:56Z,mem_available_mb,,2680
+2026-12-18T23:23:56Z,swap_used_mb,,4254
+2026-12-18T23:24:13Z,ventus-postgres-1,152.00%,821.9MiB / 7.412GiB
+2026-12-18T23:24:13Z,ventus-load-mosquitto-load-1,0.02%,257.1MiB / 7.412GiB
+2026-12-18T23:24:13Z,mem_available_mb,,2685
+2026-12-18T23:24:13Z,swap_used_mb,,4254
+2026-12-18T23:24:30Z,ventus-postgres-1,136.87%,822.8MiB / 7.412GiB
+2026-12-18T23:24:30Z,ventus-load-mosquitto-load-1,0.02%,257.3MiB / 7.412GiB
+2026-12-18T23:24:30Z,mem_available_mb,,2702
+2026-12-18T23:24:30Z,swap_used_mb,,4254
+2026-12-18T23:24:48Z,ventus-postgres-1,151.32%,822MiB / 7.412GiB
+2026-12-18T23:24:48Z,ventus-load-mosquitto-load-1,0.02%,257MiB / 7.412GiB
+2026-12-18T23:24:48Z,mem_available_mb,,2693
+2026-12-18T23:24:48Z,swap_used_mb,,4254
+2026-12-18T23:25:05Z,ventus-postgres-1,144.86%,822.3MiB / 7.412GiB
+2026-12-18T23:25:05Z,ventus-load-mosquitto-load-1,0.43%,257.9MiB / 7.412GiB
+2026-12-18T23:25:05Z,mem_available_mb,,2691
+2026-12-18T23:25:05Z,swap_used_mb,,4254
+2026-12-18T23:25:22Z,ventus-postgres-1,0.14%,822.5MiB / 7.412GiB
+2026-12-18T23:25:22Z,ventus-load-mosquitto-load-1,0.02%,257.5MiB / 7.412GiB
+2026-12-18T23:25:22Z,mem_available_mb,,2840
+2026-12-18T23:25:22Z,swap_used_mb,,4253
+2026-12-18T23:25:39Z,ventus-postgres-1,1.04%,821.7MiB / 7.412GiB
+2026-12-18T23:25:39Z,ventus-load-mosquitto-load-1,0.07%,257.2MiB / 7.412GiB
+2026-12-18T23:25:39Z,mem_available_mb,,2857
+2026-12-18T23:25:39Z,swap_used_mb,,4253
+2026-12-18T23:25:56Z,ventus-postgres-1,1.02%,820.8MiB / 7.412GiB
+2026-12-18T23:25:56Z,ventus-load-mosquitto-load-1,0.03%,257.5MiB / 7.412GiB
+2026-12-18T23:25:56Z,mem_available_mb,,2823
+2026-12-18T23:25:56Z,swap_used_mb,,4250
+2026-12-18T23:26:13Z,ventus-postgres-1,1.09%,821.9MiB / 7.412GiB
+2026-12-18T23:26:13Z,ventus-load-mosquitto-load-1,0.04%,258.6MiB / 7.412GiB
+2026-12-18T23:26:13Z,mem_available_mb,,2835
+2026-12-18T23:26:13Z,swap_used_mb,,4250
+2026-12-18T23:26:30Z,ventus-postgres-1,0.07%,821.6MiB / 7.412GiB
+2026-12-18T23:26:30Z,ventus-load-mosquitto-load-1,0.04%,257.5MiB / 7.412GiB
+2026-12-18T23:26:30Z,mem_available_mb,,2849
+2026-12-18T23:26:30Z,swap_used_mb,,4250
+2026-12-18T23:26:47Z,ventus-postgres-1,1.00%,821.7MiB / 7.412GiB
+2026-12-18T23:26:47Z,ventus-load-mosquitto-load-1,0.03%,257.5MiB / 7.412GiB
+2026-12-18T23:26:47Z,mem_available_mb,,2854
+2026-12-18T23:26:47Z,swap_used_mb,,4250
+2026-12-18T23:27:04Z,ventus-postgres-1,0.01%,821.7MiB / 7.412GiB
+2026-12-18T23:27:04Z,ventus-load-mosquitto-load-1,0.04%,257.5MiB / 7.412GiB
+2026-12-18T23:27:04Z,mem_available_mb,,2866
+2026-12-18T23:27:04Z,swap_used_mb,,4250
+2026-12-18T23:27:21Z,ventus-postgres-1,10.01%,823.1MiB / 7.412GiB
+2026-12-18T23:27:21Z,ventus-load-mosquitto-load-1,0.04%,258.2MiB / 7.412GiB
+2026-12-18T23:27:21Z,mem_available_mb,,2836
+2026-12-18T23:27:21Z,swap_used_mb,,4250
+2026-12-18T23:27:38Z,ventus-postgres-1,0.02%,822.3MiB / 7.412GiB
+2026-12-18T23:27:38Z,ventus-load-mosquitto-load-1,0.03%,257.7MiB / 7.412GiB
+2026-12-18T23:27:38Z,mem_available_mb,,2848
+2026-12-18T23:27:38Z,swap_used_mb,,4250
+2026-12-18T23:27:55Z,ventus-postgres-1,1.78%,822.2MiB / 7.412GiB
+2026-12-18T23:27:55Z,ventus-load-mosquitto-load-1,12.62%,24.57MiB / 7.412GiB
+2026-12-18T23:27:55Z,mem_available_mb,,3005
+2026-12-18T23:27:55Z,swap_used_mb,,4238
+2026-12-18T23:28:12Z,ventus-postgres-1,6.08%,822.8MiB / 7.412GiB
+2026-12-18T23:28:12Z,ventus-load-mosquitto-load-1,6.94%,110.6MiB / 7.412GiB
+2026-12-18T23:28:12Z,mem_available_mb,,2967
+2026-12-18T23:28:12Z,swap_used_mb,,4238
+2026-12-18T23:28:29Z,ventus-postgres-1,0.98%,822.2MiB / 7.412GiB
+2026-12-18T23:28:29Z,ventus-load-mosquitto-load-1,2.13%,161.2MiB / 7.412GiB
+2026-12-18T23:28:29Z,mem_available_mb,,2914
+2026-12-18T23:28:29Z,swap_used_mb,,4238
+2026-12-18T23:28:46Z,ventus-postgres-1,0.01%,822MiB / 7.412GiB
+2026-12-18T23:28:46Z,ventus-load-mosquitto-load-1,0.03%,160.9MiB / 7.412GiB
+2026-12-18T23:28:46Z,mem_available_mb,,2915
+2026-12-18T23:28:46Z,swap_used_mb,,4238
+2026-12-18T23:29:03Z,ventus-postgres-1,6.90%,823.1MiB / 7.412GiB
+2026-12-18T23:29:03Z,ventus-load-mosquitto-load-1,0.04%,160.9MiB / 7.412GiB
+2026-12-18T23:29:03Z,mem_available_mb,,2941
+2026-12-18T23:29:03Z,swap_used_mb,,4238
+2026-12-18T23:29:20Z,ventus-postgres-1,1.55%,823.3MiB / 7.412GiB
+2026-12-18T23:29:20Z,ventus-load-mosquitto-load-1,0.04%,161MiB / 7.412GiB
+2026-12-18T23:29:20Z,mem_available_mb,,2936
+2026-12-18T23:29:20Z,swap_used_mb,,4238
+2026-12-18T23:29:37Z,ventus-postgres-1,1.69%,822.3MiB / 7.412GiB
+2026-12-18T23:29:37Z,ventus-load-mosquitto-load-1,0.04%,161MiB / 7.412GiB
+2026-12-18T23:29:37Z,mem_available_mb,,2938
+2026-12-18T23:29:37Z,swap_used_mb,,4238
+2026-12-18T23:29:54Z,ventus-postgres-1,0.01%,822.5MiB / 7.412GiB
+2026-12-18T23:29:54Z,ventus-load-mosquitto-load-1,0.03%,161.5MiB / 7.412GiB
+2026-12-18T23:29:54Z,mem_available_mb,,2934
+2026-12-18T23:29:54Z,swap_used_mb,,4237
+2026-12-18T23:30:11Z,ventus-postgres-1,1.00%,822.3MiB / 7.412GiB
+2026-12-18T23:30:11Z,ventus-load-mosquitto-load-1,0.04%,161MiB / 7.412GiB
+2026-12-18T23:30:11Z,mem_available_mb,,2935
+2026-12-18T23:30:11Z,swap_used_mb,,4237
+2026-12-18T23:30:28Z,ventus-postgres-1,0.03%,822.2MiB / 7.412GiB
+2026-12-18T23:30:28Z,ventus-load-mosquitto-load-1,0.03%,161.3MiB / 7.412GiB
+2026-12-18T23:30:28Z,mem_available_mb,,2946
+2026-12-18T23:30:28Z,swap_used_mb,,4237
+2026-12-18T23:30:46Z,ventus-postgres-1,7.22%,823.1MiB / 7.412GiB
+2026-12-18T23:30:46Z,ventus-load-mosquitto-load-1,0.04%,161MiB / 7.412GiB
+2026-12-18T23:30:46Z,mem_available_mb,,2939
+2026-12-18T23:30:46Z,swap_used_mb,,4237
+2026-12-18T23:31:03Z,ventus-postgres-1,0.16%,817MiB / 7.412GiB
+2026-12-18T23:31:03Z,ventus-load-mosquitto-load-1,0.04%,161.3MiB / 7.412GiB
+2026-12-18T23:31:03Z,mem_available_mb,,2937
+2026-12-18T23:31:03Z,swap_used_mb,,4237
+2026-12-18T23:31:20Z,ventus-postgres-1,6.26%,811.3MiB / 7.412GiB
+2026-12-18T23:31:20Z,ventus-load-mosquitto-load-1,0.10%,162.1MiB / 7.412GiB
+2026-12-18T23:31:20Z,mem_available_mb,,2955
+2026-12-18T23:31:20Z,swap_used_mb,,4237
+2026-12-18T23:31:37Z,ventus-postgres-1,0.19%,811.5MiB / 7.412GiB
+2026-12-18T23:31:37Z,ventus-load-mosquitto-load-1,0.04%,161.1MiB / 7.412GiB
+2026-12-18T23:31:37Z,mem_available_mb,,2946
+2026-12-18T23:31:37Z,swap_used_mb,,4237
+2026-12-18T23:31:54Z,ventus-postgres-1,0.17%,811.1MiB / 7.412GiB
+2026-12-18T23:31:54Z,ventus-load-mosquitto-load-1,0.03%,161.3MiB / 7.412GiB
+2026-12-18T23:31:54Z,mem_available_mb,,2949
+2026-12-18T23:31:54Z,swap_used_mb,,4237
+2026-12-18T23:32:11Z,ventus-postgres-1,7.74%,812MiB / 7.412GiB
+2026-12-18T23:32:11Z,ventus-load-mosquitto-load-1,0.04%,161.1MiB / 7.412GiB
+2026-12-18T23:32:11Z,mem_available_mb,,2648
+2026-12-18T23:32:11Z,swap_used_mb,,4217
+2026-12-18T23:32:28Z,ventus-postgres-1,0.16%,812MiB / 7.412GiB
+2026-12-18T23:32:28Z,ventus-load-mosquitto-load-1,0.04%,161.4MiB / 7.412GiB
+2026-12-18T23:32:28Z,mem_available_mb,,2734
+2026-12-18T23:32:28Z,swap_used_mb,,4217
+2026-12-18T23:32:45Z,ventus-postgres-1,1.32%,812.3MiB / 7.412GiB
+2026-12-18T23:32:45Z,ventus-load-mosquitto-load-1,0.05%,161.1MiB / 7.412GiB
+2026-12-18T23:32:45Z,mem_available_mb,,2739
+2026-12-18T23:32:45Z,swap_used_mb,,4217
+2026-12-18T23:33:02Z,ventus-postgres-1,0.13%,812MiB / 7.412GiB
+2026-12-18T23:33:02Z,ventus-load-mosquitto-load-1,0.03%,161.1MiB / 7.412GiB
+2026-12-18T23:33:02Z,mem_available_mb,,2737
+2026-12-18T23:33:02Z,swap_used_mb,,4217
+2026-12-18T23:33:19Z,ventus-postgres-1,1.12%,812MiB / 7.412GiB
+2026-12-18T23:33:19Z,ventus-load-mosquitto-load-1,0.06%,161.1MiB / 7.412GiB
+2026-12-18T23:33:19Z,mem_available_mb,,2828
+2026-12-18T23:33:19Z,swap_used_mb,,4217
+2026-12-18T23:33:36Z,ventus-postgres-1,0.15%,813.1MiB / 7.412GiB
+2026-12-18T23:33:36Z,ventus-load-mosquitto-load-1,0.04%,161.4MiB / 7.412GiB
+2026-12-18T23:33:36Z,mem_available_mb,,2816
+2026-12-18T23:33:36Z,swap_used_mb,,4217
+2026-12-18T23:33:53Z,ventus-postgres-1,6.01%,813.5MiB / 7.412GiB
+2026-12-18T23:33:53Z,ventus-load-mosquitto-load-1,0.04%,161.4MiB / 7.412GiB
+2026-12-18T23:33:53Z,mem_available_mb,,2829
+2026-12-18T23:33:53Z,swap_used_mb,,4217
+2026-12-18T23:34:10Z,ventus-postgres-1,0.17%,812.4MiB / 7.412GiB
+2026-12-18T23:34:10Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:34:10Z,mem_available_mb,,2827
+2026-12-18T23:34:10Z,swap_used_mb,,4217
+2026-12-18T23:34:27Z,ventus-postgres-1,7.75%,812.6MiB / 7.412GiB
+2026-12-18T23:34:27Z,ventus-load-mosquitto-load-1,0.05%,161.4MiB / 7.412GiB
+2026-12-18T23:34:27Z,mem_available_mb,,2828
+2026-12-18T23:34:27Z,swap_used_mb,,4217
+2026-12-18T23:34:44Z,ventus-postgres-1,0.14%,813.4MiB / 7.412GiB
+2026-12-18T23:34:44Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:34:44Z,mem_available_mb,,2823
+2026-12-18T23:34:44Z,swap_used_mb,,4217
+2026-12-18T23:35:01Z,ventus-postgres-1,2.19%,813.5MiB / 7.412GiB
+2026-12-18T23:35:01Z,ventus-load-mosquitto-load-1,0.05%,161.2MiB / 7.412GiB
+2026-12-18T23:35:01Z,mem_available_mb,,2807
+2026-12-18T23:35:01Z,swap_used_mb,,4217
+2026-12-18T23:35:18Z,ventus-postgres-1,6.20%,813.5MiB / 7.412GiB
+2026-12-18T23:35:18Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:35:18Z,mem_available_mb,,2829
+2026-12-18T23:35:18Z,swap_used_mb,,4217
+2026-12-18T23:35:35Z,ventus-postgres-1,0.98%,812.9MiB / 7.412GiB
+2026-12-18T23:35:35Z,ventus-load-mosquitto-load-1,0.03%,161.8MiB / 7.412GiB
+2026-12-18T23:35:35Z,mem_available_mb,,2846
+2026-12-18T23:35:35Z,swap_used_mb,,4217
+2026-12-18T23:35:52Z,ventus-postgres-1,0.00%,788.7MiB / 7.412GiB
+2026-12-18T23:35:52Z,ventus-load-mosquitto-load-1,0.04%,161.8MiB / 7.412GiB
+2026-12-18T23:35:52Z,mem_available_mb,,3650
+2026-12-18T23:35:52Z,swap_used_mb,,4212
+2026-12-18T23:36:09Z,ventus-postgres-1,6.39%,788.9MiB / 7.412GiB
+2026-12-18T23:36:09Z,ventus-load-mosquitto-load-1,0.06%,161.2MiB / 7.412GiB
+2026-12-18T23:36:09Z,mem_available_mb,,3664
+2026-12-18T23:36:09Z,swap_used_mb,,4212
+2026-12-18T23:36:26Z,ventus-postgres-1,0.05%,789.1MiB / 7.412GiB
+2026-12-18T23:36:26Z,ventus-load-mosquitto-load-1,0.02%,161.2MiB / 7.412GiB
+2026-12-18T23:36:26Z,mem_available_mb,,3594
+2026-12-18T23:36:26Z,swap_used_mb,,4212
+2026-12-18T23:36:44Z,ventus-postgres-1,0.04%,788.9MiB / 7.412GiB
+2026-12-18T23:36:44Z,ventus-load-mosquitto-load-1,0.01%,161.2MiB / 7.412GiB
+2026-12-18T23:36:44Z,mem_available_mb,,3657
+2026-12-18T23:36:44Z,swap_used_mb,,4211
+2026-12-18T23:37:01Z,ventus-postgres-1,0.04%,789.3MiB / 7.412GiB
+2026-12-18T23:37:01Z,ventus-load-mosquitto-load-1,0.01%,161.2MiB / 7.412GiB
+2026-12-18T23:37:01Z,mem_available_mb,,3634
+2026-12-18T23:37:01Z,swap_used_mb,,4209
+2026-12-18T23:37:18Z,ventus-postgres-1,0.58%,788.7MiB / 7.412GiB
+2026-12-18T23:37:18Z,ventus-load-mosquitto-load-1,0.01%,161.2MiB / 7.412GiB
+2026-12-18T23:37:18Z,mem_available_mb,,3625
+2026-12-18T23:37:18Z,swap_used_mb,,4209
+2026-12-18T23:37:35Z,ventus-postgres-1,4.62%,794MiB / 7.412GiB
+2026-12-18T23:37:35Z,ventus-load-mosquitto-load-1,0.01%,161.2MiB / 7.412GiB
+2026-12-18T23:37:35Z,mem_available_mb,,3605
+2026-12-18T23:37:35Z,swap_used_mb,,4209
+2026-12-18T23:37:52Z,ventus-postgres-1,1.95%,788.5MiB / 7.412GiB
+2026-12-18T23:37:52Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-18T23:37:52Z,mem_available_mb,,3636
+2026-12-18T23:37:52Z,swap_used_mb,,4208
+2026-12-18T23:38:09Z,ventus-postgres-1,0.08%,788.6MiB / 7.412GiB
+2026-12-18T23:38:09Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:38:09Z,mem_available_mb,,3653
+2026-12-18T23:38:09Z,swap_used_mb,,4208
+2026-12-18T23:38:26Z,ventus-postgres-1,6.54%,789MiB / 7.412GiB
+2026-12-18T23:38:26Z,ventus-load-mosquitto-load-1,0.05%,161.2MiB / 7.412GiB
+2026-12-18T23:38:26Z,mem_available_mb,,3684
+2026-12-18T23:38:26Z,swap_used_mb,,4208
+2026-12-18T23:38:43Z,ventus-postgres-1,0.13%,789.2MiB / 7.412GiB
+2026-12-18T23:38:43Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:38:43Z,mem_available_mb,,3643
+2026-12-18T23:38:43Z,swap_used_mb,,4208
+2026-12-18T23:39:00Z,ventus-postgres-1,0.12%,789MiB / 7.412GiB
+2026-12-18T23:39:00Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-18T23:39:00Z,mem_available_mb,,3691
+2026-12-18T23:39:00Z,swap_used_mb,,4208
+2026-12-18T23:39:17Z,ventus-postgres-1,0.15%,788.8MiB / 7.412GiB
+2026-12-18T23:39:17Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-18T23:39:17Z,mem_available_mb,,3681
+2026-12-18T23:39:17Z,swap_used_mb,,4208
+2026-12-18T23:39:34Z,ventus-postgres-1,0.16%,789.4MiB / 7.412GiB
+2026-12-18T23:39:34Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:39:34Z,mem_available_mb,,3698
+2026-12-18T23:39:34Z,swap_used_mb,,4208
+2026-12-18T23:39:51Z,ventus-postgres-1,1.08%,789MiB / 7.412GiB
+2026-12-18T23:39:51Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:39:51Z,mem_available_mb,,3702
+2026-12-18T23:39:51Z,swap_used_mb,,4208
+2026-12-18T23:40:08Z,ventus-postgres-1,0.16%,788.4MiB / 7.412GiB
+2026-12-18T23:40:08Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-18T23:40:08Z,mem_available_mb,,3673
+2026-12-18T23:40:08Z,swap_used_mb,,4208
+2026-12-18T23:40:25Z,ventus-postgres-1,1.17%,789.1MiB / 7.412GiB
+2026-12-18T23:40:25Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:40:25Z,mem_available_mb,,3701
+2026-12-18T23:40:25Z,swap_used_mb,,4208
+2026-12-18T23:40:42Z,ventus-postgres-1,1.07%,788.5MiB / 7.412GiB
+2026-12-18T23:40:42Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:40:42Z,mem_available_mb,,3709
+2026-12-18T23:40:42Z,swap_used_mb,,4208
+2026-12-18T23:40:59Z,ventus-postgres-1,1.65%,788.4MiB / 7.412GiB
+2026-12-18T23:40:59Z,ventus-load-mosquitto-load-1,0.06%,161.2MiB / 7.412GiB
+2026-12-18T23:40:59Z,mem_available_mb,,3705
+2026-12-18T23:40:59Z,swap_used_mb,,4208
+2026-12-18T23:41:16Z,ventus-postgres-1,0.01%,788.3MiB / 7.412GiB
+2026-12-18T23:41:16Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:41:16Z,mem_available_mb,,3700
+2026-12-18T23:41:16Z,swap_used_mb,,4208
+2026-12-18T23:41:33Z,ventus-postgres-1,0.00%,788.6MiB / 7.412GiB
+2026-12-18T23:41:33Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-18T23:41:33Z,mem_available_mb,,3712
+2026-12-18T23:41:33Z,swap_used_mb,,4208
+2026-12-18T23:41:50Z,ventus-postgres-1,0.01%,788.6MiB / 7.412GiB
+2026-12-18T23:41:50Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-18T23:41:50Z,mem_available_mb,,3703
+2026-12-18T23:41:50Z,swap_used_mb,,4208
+2026-12-18T23:42:07Z,ventus-postgres-1,1.06%,788.2MiB / 7.412GiB
+2026-12-18T23:42:07Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:42:07Z,mem_available_mb,,3704
+2026-12-18T23:42:07Z,swap_used_mb,,4208
+2026-12-18T23:42:24Z,ventus-postgres-1,1.00%,789MiB / 7.412GiB
+2026-12-18T23:42:24Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:42:24Z,mem_available_mb,,3708
+2026-12-18T23:42:24Z,swap_used_mb,,4208
+2026-12-18T23:42:42Z,ventus-postgres-1,1.07%,788.5MiB / 7.412GiB
+2026-12-18T23:42:42Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-18T23:42:42Z,mem_available_mb,,3725
+2026-12-18T23:42:42Z,swap_used_mb,,4208
+2026-12-18T23:42:59Z,ventus-postgres-1,0.00%,788.5MiB / 7.412GiB
+2026-12-18T23:42:59Z,ventus-load-mosquitto-load-1,0.06%,161.2MiB / 7.412GiB
+2026-12-18T23:42:59Z,mem_available_mb,,3718
+2026-12-18T23:42:59Z,swap_used_mb,,4208
+2026-12-18T23:43:16Z,ventus-postgres-1,0.97%,788.7MiB / 7.412GiB
+2026-12-18T23:43:16Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:43:16Z,mem_available_mb,,3709
+2026-12-18T23:43:16Z,swap_used_mb,,4208
+2026-12-18T23:43:33Z,ventus-postgres-1,0.70%,788.8MiB / 7.412GiB
+2026-12-18T23:43:33Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:43:33Z,mem_available_mb,,3697
+2026-12-18T23:43:33Z,swap_used_mb,,4208
+2026-12-18T23:43:50Z,ventus-postgres-1,0.01%,788.3MiB / 7.412GiB
+2026-12-18T23:43:50Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:43:50Z,mem_available_mb,,3710
+2026-12-18T23:43:50Z,swap_used_mb,,4208
+2026-12-18T23:44:07Z,ventus-postgres-1,1.02%,788.8MiB / 7.412GiB
+2026-12-18T23:44:07Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-18T23:44:07Z,mem_available_mb,,3709
+2026-12-18T23:44:07Z,swap_used_mb,,4208
+2026-12-18T23:44:24Z,ventus-postgres-1,0.00%,788.1MiB / 7.412GiB
+2026-12-18T23:44:24Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:44:24Z,mem_available_mb,,3716
+2026-12-18T23:44:24Z,swap_used_mb,,4208
+2026-12-18T23:44:41Z,ventus-postgres-1,0.00%,787.8MiB / 7.412GiB
+2026-12-18T23:44:41Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-18T23:44:41Z,mem_available_mb,,3709
+2026-12-18T23:44:41Z,swap_used_mb,,4208
+2026-12-18T23:44:58Z,ventus-postgres-1,6.89%,788.8MiB / 7.412GiB
+2026-12-18T23:44:58Z,ventus-load-mosquitto-load-1,0.05%,161.2MiB / 7.412GiB
+2026-12-18T23:44:58Z,mem_available_mb,,3701
+2026-12-18T23:44:58Z,swap_used_mb,,4208
+2026-12-18T23:45:15Z,ventus-postgres-1,1.05%,788MiB / 7.412GiB
+2026-12-18T23:45:15Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:45:15Z,mem_available_mb,,3716
+2026-12-18T23:45:15Z,swap_used_mb,,4208
+2026-12-18T23:45:32Z,ventus-postgres-1,6.10%,788.5MiB / 7.412GiB
+2026-12-18T23:45:32Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:45:32Z,mem_available_mb,,3709
+2026-12-18T23:45:32Z,swap_used_mb,,4208
+2026-12-18T23:45:49Z,ventus-postgres-1,0.99%,788.5MiB / 7.412GiB
+2026-12-18T23:45:49Z,ventus-load-mosquitto-load-1,0.06%,161.2MiB / 7.412GiB
+2026-12-18T23:45:49Z,mem_available_mb,,3716
+2026-12-18T23:45:49Z,swap_used_mb,,4208
+2026-12-18T23:46:06Z,ventus-postgres-1,0.01%,788.6MiB / 7.412GiB
+2026-12-18T23:46:06Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:46:06Z,mem_available_mb,,3697
+2026-12-18T23:46:06Z,swap_used_mb,,4208
+2026-12-18T23:46:23Z,ventus-postgres-1,4.51%,788.5MiB / 7.412GiB
+2026-12-18T23:46:23Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:46:23Z,mem_available_mb,,3691
+2026-12-18T23:46:23Z,swap_used_mb,,4207
+2026-12-18T23:46:40Z,ventus-postgres-1,0.01%,788.8MiB / 7.412GiB
+2026-12-18T23:46:40Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-18T23:46:40Z,mem_available_mb,,3696
+2026-12-18T23:46:40Z,swap_used_mb,,4207
+2026-12-18T23:46:57Z,ventus-postgres-1,0.01%,788.7MiB / 7.412GiB
+2026-12-18T23:46:57Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:46:57Z,mem_available_mb,,3700
+2026-12-18T23:46:57Z,swap_used_mb,,4207
+2026-12-18T23:47:14Z,ventus-postgres-1,6.49%,788.2MiB / 7.412GiB
+2026-12-18T23:47:14Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:47:14Z,mem_available_mb,,3698
+2026-12-18T23:47:14Z,swap_used_mb,,4207
+2026-12-18T23:47:31Z,ventus-postgres-1,1.69%,788.6MiB / 7.412GiB
+2026-12-18T23:47:31Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:47:31Z,mem_available_mb,,3704
+2026-12-18T23:47:31Z,swap_used_mb,,4207
+2026-12-18T23:47:49Z,ventus-postgres-1,1.01%,788.7MiB / 7.412GiB
+2026-12-18T23:47:49Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-18T23:47:49Z,mem_available_mb,,3705
+2026-12-18T23:47:49Z,swap_used_mb,,4207
+2026-12-18T23:48:06Z,ventus-postgres-1,1.17%,789MiB / 7.412GiB
+2026-12-18T23:48:06Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:48:06Z,mem_available_mb,,3702
+2026-12-18T23:48:06Z,swap_used_mb,,4207
+2026-12-18T23:48:23Z,ventus-postgres-1,0.00%,788.7MiB / 7.412GiB
+2026-12-18T23:48:23Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:48:23Z,mem_available_mb,,3698
+2026-12-18T23:48:23Z,swap_used_mb,,4207
+2026-12-18T23:48:40Z,ventus-postgres-1,6.85%,788.4MiB / 7.412GiB
+2026-12-18T23:48:40Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:48:40Z,mem_available_mb,,3700
+2026-12-18T23:48:40Z,swap_used_mb,,4207
+2026-12-18T23:48:57Z,ventus-postgres-1,0.01%,788.5MiB / 7.412GiB
+2026-12-18T23:48:57Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:48:57Z,mem_available_mb,,3694
+2026-12-18T23:48:57Z,swap_used_mb,,4207
+2026-12-18T23:49:14Z,ventus-postgres-1,1.07%,788.4MiB / 7.412GiB
+2026-12-18T23:49:14Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:49:14Z,mem_available_mb,,3699
+2026-12-18T23:49:14Z,swap_used_mb,,4206
+2026-12-18T23:49:31Z,ventus-postgres-1,1.00%,788.9MiB / 7.412GiB
+2026-12-18T23:49:31Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:49:31Z,mem_available_mb,,3663
+2026-12-18T23:49:31Z,swap_used_mb,,4180
+2026-12-18T23:49:48Z,ventus-postgres-1,1.05%,788.2MiB / 7.412GiB
+2026-12-18T23:49:48Z,ventus-load-mosquitto-load-1,0.06%,161.2MiB / 7.412GiB
+2026-12-18T23:49:48Z,mem_available_mb,,3667
+2026-12-18T23:49:48Z,swap_used_mb,,4180
+2026-12-18T23:50:05Z,ventus-postgres-1,1.03%,788.8MiB / 7.412GiB
+2026-12-18T23:50:05Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:50:05Z,mem_available_mb,,3672
+2026-12-18T23:50:05Z,swap_used_mb,,4180
+2026-12-18T23:50:22Z,ventus-postgres-1,7.02%,789MiB / 7.412GiB
+2026-12-18T23:50:22Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:50:22Z,mem_available_mb,,3655
+2026-12-18T23:50:22Z,swap_used_mb,,4180
+2026-12-18T23:50:39Z,ventus-postgres-1,0.42%,789.9MiB / 7.412GiB
+2026-12-18T23:50:39Z,ventus-load-mosquitto-load-1,0.06%,161.2MiB / 7.412GiB
+2026-12-18T23:50:39Z,mem_available_mb,,3660
+2026-12-18T23:50:39Z,swap_used_mb,,4180
+2026-12-18T23:50:56Z,ventus-postgres-1,1.03%,788.7MiB / 7.412GiB
+2026-12-18T23:50:56Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-18T23:50:56Z,mem_available_mb,,3662
+2026-12-18T23:50:56Z,swap_used_mb,,4180
+2026-12-18T23:51:13Z,ventus-postgres-1,1.02%,788.8MiB / 7.412GiB
+2026-12-18T23:51:13Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:51:13Z,mem_available_mb,,3661
+2026-12-18T23:51:13Z,swap_used_mb,,4180
+2026-12-18T23:51:30Z,ventus-postgres-1,0.00%,788.7MiB / 7.412GiB
+2026-12-18T23:51:30Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-18T23:51:30Z,mem_available_mb,,3669
+2026-12-18T23:51:30Z,swap_used_mb,,4180
+2026-12-18T23:51:47Z,ventus-postgres-1,0.02%,788.5MiB / 7.412GiB
+2026-12-18T23:51:47Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:51:47Z,mem_available_mb,,3672
+2026-12-18T23:51:47Z,swap_used_mb,,4180
+2026-12-18T23:52:04Z,ventus-postgres-1,0.00%,788.3MiB / 7.412GiB
+2026-12-18T23:52:04Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-18T23:52:04Z,mem_available_mb,,3676
+2026-12-18T23:52:04Z,swap_used_mb,,4180
+2026-12-19T00:10:30Z,ventus-postgres-1,0.04%,792.8MiB / 7.412GiB
+2026-12-19T00:10:30Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:10:30Z,mem_available_mb,,3672
+2026-12-19T00:10:30Z,swap_used_mb,,4173
+2026-12-19T00:10:47Z,ventus-postgres-1,6.88%,795.2MiB / 7.412GiB
+2026-12-19T00:10:47Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:10:47Z,mem_available_mb,,3717
+2026-12-19T00:10:47Z,swap_used_mb,,4173
+2026-12-19T00:11:04Z,ventus-postgres-1,0.01%,792.8MiB / 7.412GiB
+2026-12-19T00:11:04Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:11:04Z,mem_available_mb,,3722
+2026-12-19T00:11:04Z,swap_used_mb,,4173
+2026-12-19T00:11:21Z,ventus-postgres-1,0.02%,792.9MiB / 7.412GiB
+2026-12-19T00:11:21Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:11:21Z,mem_available_mb,,3724
+2026-12-19T00:11:21Z,swap_used_mb,,4173
+2026-12-19T00:11:38Z,ventus-postgres-1,0.99%,792.6MiB / 7.412GiB
+2026-12-19T00:11:38Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:11:38Z,mem_available_mb,,3719
+2026-12-19T00:11:38Z,swap_used_mb,,4172
+2026-12-19T00:11:55Z,ventus-postgres-1,1.61%,792.9MiB / 7.412GiB
+2026-12-19T00:11:55Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:11:55Z,mem_available_mb,,3688
+2026-12-19T00:11:55Z,swap_used_mb,,4172
+2026-12-19T00:12:13Z,ventus-postgres-1,0.02%,792.6MiB / 7.412GiB
+2026-12-19T00:12:13Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:12:13Z,mem_available_mb,,3723
+2026-12-19T00:12:13Z,swap_used_mb,,4172
+2026-12-19T00:12:30Z,ventus-postgres-1,6.48%,792.8MiB / 7.412GiB
+2026-12-19T00:12:30Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:12:30Z,mem_available_mb,,3696
+2026-12-19T00:12:30Z,swap_used_mb,,4172
+2026-12-19T00:12:47Z,ventus-postgres-1,1.81%,792.9MiB / 7.412GiB
+2026-12-19T00:12:47Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:12:47Z,mem_available_mb,,3689
+2026-12-19T00:12:47Z,swap_used_mb,,4172
+2026-12-19T00:13:04Z,ventus-postgres-1,0.00%,792.3MiB / 7.412GiB
+2026-12-19T00:13:04Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:13:04Z,mem_available_mb,,3694
+2026-12-19T00:13:04Z,swap_used_mb,,4172
+2026-12-19T00:13:21Z,ventus-postgres-1,1.83%,792.8MiB / 7.412GiB
+2026-12-19T00:13:21Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:13:21Z,mem_available_mb,,3697
+2026-12-19T00:13:21Z,swap_used_mb,,4172
+2026-12-19T00:13:38Z,ventus-postgres-1,0.01%,792.8MiB / 7.412GiB
+2026-12-19T00:13:38Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:13:38Z,mem_available_mb,,3678
+2026-12-19T00:13:38Z,swap_used_mb,,4172
+2026-12-19T00:13:55Z,ventus-postgres-1,5.63%,799.3MiB / 7.412GiB
+2026-12-19T00:13:55Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:13:55Z,mem_available_mb,,3453
+2026-12-19T00:13:55Z,swap_used_mb,,4172
+2026-12-19T00:14:12Z,ventus-postgres-1,7.30%,793.1MiB / 7.412GiB
+2026-12-19T00:14:12Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:14:12Z,mem_available_mb,,3505
+2026-12-19T00:14:12Z,swap_used_mb,,4172
+2026-12-19T00:14:29Z,ventus-postgres-1,1.12%,793MiB / 7.412GiB
+2026-12-19T00:14:29Z,ventus-load-mosquitto-load-1,0.05%,161.2MiB / 7.412GiB
+2026-12-19T00:14:29Z,mem_available_mb,,3509
+2026-12-19T00:14:29Z,swap_used_mb,,4172
+2026-12-19T00:14:46Z,ventus-postgres-1,6.56%,793MiB / 7.412GiB
+2026-12-19T00:14:46Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:14:46Z,mem_available_mb,,3593
+2026-12-19T00:14:46Z,swap_used_mb,,4172
+2026-12-19T00:15:03Z,ventus-postgres-1,1.13%,792.7MiB / 7.412GiB
+2026-12-19T00:15:03Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:15:03Z,mem_available_mb,,3588
+2026-12-19T00:15:03Z,swap_used_mb,,4172
+2026-12-19T00:15:20Z,ventus-postgres-1,0.14%,792.7MiB / 7.412GiB
+2026-12-19T00:15:20Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:15:20Z,mem_available_mb,,3601
+2026-12-19T00:15:20Z,swap_used_mb,,4172
+2026-12-19T00:15:37Z,ventus-postgres-1,7.32%,793MiB / 7.412GiB
+2026-12-19T00:15:37Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:15:37Z,mem_available_mb,,3595
+2026-12-19T00:15:37Z,swap_used_mb,,4172
+2026-12-19T00:15:54Z,ventus-postgres-1,1.13%,793.2MiB / 7.412GiB
+2026-12-19T00:15:54Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:15:54Z,mem_available_mb,,3591
+2026-12-19T00:15:54Z,swap_used_mb,,4172
+2026-12-19T00:16:11Z,ventus-postgres-1,1.21%,792.8MiB / 7.412GiB
+2026-12-19T00:16:11Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:16:11Z,mem_available_mb,,3579
+2026-12-19T00:16:11Z,swap_used_mb,,4172
+2026-12-19T00:16:28Z,ventus-postgres-1,0.11%,793.2MiB / 7.412GiB
+2026-12-19T00:16:28Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:16:28Z,mem_available_mb,,3579
+2026-12-19T00:16:28Z,swap_used_mb,,4172
+2026-12-19T00:16:45Z,ventus-postgres-1,1.11%,792.5MiB / 7.412GiB
+2026-12-19T00:16:45Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:16:45Z,mem_available_mb,,3589
+2026-12-19T00:16:45Z,swap_used_mb,,4172
+2026-12-19T00:17:02Z,ventus-postgres-1,0.12%,792.6MiB / 7.412GiB
+2026-12-19T00:17:02Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:17:02Z,mem_available_mb,,3592
+2026-12-19T00:17:02Z,swap_used_mb,,4172
+2026-12-19T00:17:20Z,ventus-postgres-1,0.89%,793MiB / 7.412GiB
+2026-12-19T00:17:20Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:17:20Z,mem_available_mb,,3590
+2026-12-19T00:17:20Z,swap_used_mb,,4172
+2026-12-19T00:17:37Z,ventus-postgres-1,0.02%,793.1MiB / 7.412GiB
+2026-12-19T00:17:37Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:17:37Z,mem_available_mb,,3583
+2026-12-19T00:17:37Z,swap_used_mb,,4172
+2026-12-19T00:17:54Z,ventus-postgres-1,6.62%,793.5MiB / 7.412GiB
+2026-12-19T00:17:54Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:17:54Z,mem_available_mb,,3587
+2026-12-19T00:17:54Z,swap_used_mb,,4172
+2026-12-19T00:18:11Z,ventus-postgres-1,0.48%,793.4MiB / 7.412GiB
+2026-12-19T00:18:11Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:18:11Z,mem_available_mb,,3594
+2026-12-19T00:18:11Z,swap_used_mb,,4172
+2026-12-19T00:18:28Z,ventus-postgres-1,1.02%,793.2MiB / 7.412GiB
+2026-12-19T00:18:28Z,ventus-load-mosquitto-load-1,0.06%,161.2MiB / 7.412GiB
+2026-12-19T00:18:28Z,mem_available_mb,,3586
+2026-12-19T00:18:28Z,swap_used_mb,,4172
+2026-12-19T00:18:45Z,ventus-postgres-1,7.05%,793.1MiB / 7.412GiB
+2026-12-19T00:18:45Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:18:45Z,mem_available_mb,,3589
+2026-12-19T00:18:45Z,swap_used_mb,,4172
+2026-12-19T00:19:02Z,ventus-postgres-1,0.00%,792.9MiB / 7.412GiB
+2026-12-19T00:19:02Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:19:02Z,mem_available_mb,,3595
+2026-12-19T00:19:02Z,swap_used_mb,,4172
+2026-12-19T00:19:19Z,ventus-postgres-1,1.68%,792.8MiB / 7.412GiB
+2026-12-19T00:19:19Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:19:19Z,mem_available_mb,,3593
+2026-12-19T00:19:19Z,swap_used_mb,,4172
+2026-12-19T00:19:36Z,ventus-postgres-1,6.46%,793.4MiB / 7.412GiB
+2026-12-19T00:19:36Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:19:36Z,mem_available_mb,,3591
+2026-12-19T00:19:36Z,swap_used_mb,,4172
+2026-12-19T00:19:53Z,ventus-postgres-1,1.70%,792.4MiB / 7.412GiB
+2026-12-19T00:19:53Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:19:53Z,mem_available_mb,,3590
+2026-12-19T00:19:53Z,swap_used_mb,,4172
+2026-12-19T00:20:10Z,ventus-postgres-1,0.01%,793MiB / 7.412GiB
+2026-12-19T00:20:10Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:20:10Z,mem_available_mb,,3593
+2026-12-19T00:20:10Z,swap_used_mb,,4172
+2026-12-19T00:20:27Z,ventus-postgres-1,1.01%,793.5MiB / 7.412GiB
+2026-12-19T00:20:27Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:20:27Z,mem_available_mb,,3591
+2026-12-19T00:20:27Z,swap_used_mb,,4172
+2026-12-19T00:20:44Z,ventus-postgres-1,0.02%,792.7MiB / 7.412GiB
+2026-12-19T00:20:44Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:20:44Z,mem_available_mb,,3590
+2026-12-19T00:20:44Z,swap_used_mb,,4172
+2026-12-19T00:21:01Z,ventus-postgres-1,6.95%,793.3MiB / 7.412GiB
+2026-12-19T00:21:01Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:21:01Z,mem_available_mb,,3587
+2026-12-19T00:21:01Z,swap_used_mb,,4172
+2026-12-19T00:21:18Z,ventus-postgres-1,0.01%,793.1MiB / 7.412GiB
+2026-12-19T00:21:18Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:21:18Z,mem_available_mb,,3596
+2026-12-19T00:21:18Z,swap_used_mb,,4172
+2026-12-19T00:21:35Z,ventus-postgres-1,1.07%,793.3MiB / 7.412GiB
+2026-12-19T00:21:35Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:21:35Z,mem_available_mb,,3603
+2026-12-19T00:21:35Z,swap_used_mb,,4171
+2026-12-19T00:21:52Z,ventus-postgres-1,5.93%,793.2MiB / 7.412GiB
+2026-12-19T00:21:52Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:21:52Z,mem_available_mb,,3599
+2026-12-19T00:21:52Z,swap_used_mb,,4171
+2026-12-19T00:22:09Z,ventus-postgres-1,1.62%,793MiB / 7.412GiB
+2026-12-19T00:22:09Z,ventus-load-mosquitto-load-1,0.06%,161.2MiB / 7.412GiB
+2026-12-19T00:22:09Z,mem_available_mb,,3601
+2026-12-19T00:22:09Z,swap_used_mb,,4171
+2026-12-19T00:22:26Z,ventus-postgres-1,0.00%,792.8MiB / 7.412GiB
+2026-12-19T00:22:26Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:22:26Z,mem_available_mb,,3590
+2026-12-19T00:22:26Z,swap_used_mb,,4171
+2026-12-19T00:22:43Z,ventus-postgres-1,1.02%,792.7MiB / 7.412GiB
+2026-12-19T00:22:43Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:22:43Z,mem_available_mb,,3600
+2026-12-19T00:22:43Z,swap_used_mb,,4171
+2026-12-19T00:23:01Z,ventus-postgres-1,0.02%,793MiB / 7.412GiB
+2026-12-19T00:23:01Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:23:01Z,mem_available_mb,,3601
+2026-12-19T00:23:01Z,swap_used_mb,,4171
+2026-12-19T00:23:18Z,ventus-postgres-1,1.02%,792.7MiB / 7.412GiB
+2026-12-19T00:23:18Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:23:18Z,mem_available_mb,,3595
+2026-12-19T00:23:18Z,swap_used_mb,,4171
+2026-12-19T00:23:35Z,ventus-postgres-1,0.01%,792.7MiB / 7.412GiB
+2026-12-19T00:23:35Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:23:35Z,mem_available_mb,,3603
+2026-12-19T00:23:35Z,swap_used_mb,,4171
+2026-12-19T00:23:52Z,ventus-postgres-1,0.01%,793.1MiB / 7.412GiB
+2026-12-19T00:23:52Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:23:52Z,mem_available_mb,,3609
+2026-12-19T00:23:52Z,swap_used_mb,,4171
+2026-12-19T00:24:09Z,ventus-postgres-1,5.95%,793.3MiB / 7.412GiB
+2026-12-19T00:24:09Z,ventus-load-mosquitto-load-1,0.05%,161.2MiB / 7.412GiB
+2026-12-19T00:24:09Z,mem_available_mb,,3612
+2026-12-19T00:24:09Z,swap_used_mb,,4171
+2026-12-19T00:24:26Z,ventus-postgres-1,3.85%,793.6MiB / 7.412GiB
+2026-12-19T00:24:26Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:24:26Z,mem_available_mb,,3609
+2026-12-19T00:24:26Z,swap_used_mb,,4171
+2026-12-19T00:24:43Z,ventus-postgres-1,0.15%,792.8MiB / 7.412GiB
+2026-12-19T00:24:43Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:24:43Z,mem_available_mb,,3608
+2026-12-19T00:24:43Z,swap_used_mb,,4171
+2026-12-19T00:25:00Z,ventus-postgres-1,1.03%,793.6MiB / 7.412GiB
+2026-12-19T00:25:00Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:25:00Z,mem_available_mb,,3610
+2026-12-19T00:25:00Z,swap_used_mb,,4171
+2026-12-19T00:25:17Z,ventus-postgres-1,0.14%,793.8MiB / 7.412GiB
+2026-12-19T00:25:17Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:25:17Z,mem_available_mb,,3612
+2026-12-19T00:25:17Z,swap_used_mb,,4171
+2026-12-19T00:25:34Z,ventus-postgres-1,0.70%,792.5MiB / 7.412GiB
+2026-12-19T00:25:34Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:25:34Z,mem_available_mb,,3604
+2026-12-19T00:25:34Z,swap_used_mb,,4171
+2026-12-19T00:25:51Z,ventus-postgres-1,1.12%,793.8MiB / 7.412GiB
+2026-12-19T00:25:51Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:25:51Z,mem_available_mb,,3611
+2026-12-19T00:25:51Z,swap_used_mb,,4171
+2026-12-19T00:26:08Z,ventus-postgres-1,0.01%,793.2MiB / 7.412GiB
+2026-12-19T00:26:08Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:26:08Z,mem_available_mb,,3614
+2026-12-19T00:26:08Z,swap_used_mb,,4171
+2026-12-19T00:26:25Z,ventus-postgres-1,1.72%,793.2MiB / 7.412GiB
+2026-12-19T00:26:25Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:26:25Z,mem_available_mb,,3594
+2026-12-19T00:26:25Z,swap_used_mb,,4171
+2026-12-19T00:26:42Z,ventus-postgres-1,7.26%,793.2MiB / 7.412GiB
+2026-12-19T00:26:42Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:26:42Z,mem_available_mb,,3600
+2026-12-19T00:26:42Z,swap_used_mb,,4171
+2026-12-19T00:26:59Z,ventus-postgres-1,0.98%,793.3MiB / 7.412GiB
+2026-12-19T00:26:59Z,ventus-load-mosquitto-load-1,0.05%,161.2MiB / 7.412GiB
+2026-12-19T00:26:59Z,mem_available_mb,,3613
+2026-12-19T00:26:59Z,swap_used_mb,,4171
+2026-12-19T00:27:16Z,ventus-postgres-1,6.08%,793.3MiB / 7.412GiB
+2026-12-19T00:27:16Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:27:16Z,mem_available_mb,,3595
+2026-12-19T00:27:16Z,swap_used_mb,,4171
+2026-12-19T00:27:33Z,ventus-postgres-1,1.06%,793.5MiB / 7.412GiB
+2026-12-19T00:27:33Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:27:33Z,mem_available_mb,,3594
+2026-12-19T00:27:33Z,swap_used_mb,,4171
+2026-12-19T00:27:50Z,ventus-postgres-1,0.02%,793.2MiB / 7.412GiB
+2026-12-19T00:27:50Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:27:50Z,mem_available_mb,,3592
+2026-12-19T00:27:50Z,swap_used_mb,,4171
+2026-12-19T00:28:07Z,ventus-postgres-1,6.94%,793.3MiB / 7.412GiB
+2026-12-19T00:28:07Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:28:07Z,mem_available_mb,,3607
+2026-12-19T00:28:07Z,swap_used_mb,,4171
+2026-12-19T00:28:25Z,ventus-postgres-1,0.01%,792.8MiB / 7.412GiB
+2026-12-19T00:28:25Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:28:25Z,mem_available_mb,,3600
+2026-12-19T00:28:25Z,swap_used_mb,,4171
+2026-12-19T00:28:42Z,ventus-postgres-1,1.05%,793.3MiB / 7.412GiB
+2026-12-19T00:28:42Z,ventus-load-mosquitto-load-1,0.05%,161.2MiB / 7.412GiB
+2026-12-19T00:28:42Z,mem_available_mb,,3604
+2026-12-19T00:28:42Z,swap_used_mb,,4171
+2026-12-19T00:28:59Z,ventus-postgres-1,2.71%,799.9MiB / 7.412GiB
+2026-12-19T00:28:59Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:28:59Z,mem_available_mb,,3597
+2026-12-19T00:28:59Z,swap_used_mb,,4171
+2026-12-19T00:29:16Z,ventus-postgres-1,1.18%,793.2MiB / 7.412GiB
+2026-12-19T00:29:16Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:29:16Z,mem_available_mb,,3611
+2026-12-19T00:29:16Z,swap_used_mb,,4171
+2026-12-19T00:29:33Z,ventus-postgres-1,0.00%,793.8MiB / 7.412GiB
+2026-12-19T00:29:33Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:29:33Z,mem_available_mb,,3605
+2026-12-19T00:29:33Z,swap_used_mb,,4171
+2026-12-19T00:29:50Z,ventus-postgres-1,1.05%,793MiB / 7.412GiB
+2026-12-19T00:29:50Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:29:50Z,mem_available_mb,,3598
+2026-12-19T00:29:50Z,swap_used_mb,,4171
+2026-12-19T00:30:07Z,ventus-postgres-1,1.02%,792.9MiB / 7.412GiB
+2026-12-19T00:30:07Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:30:07Z,mem_available_mb,,3594
+2026-12-19T00:30:07Z,swap_used_mb,,4171
+2026-12-19T00:30:24Z,ventus-postgres-1,0.02%,793.1MiB / 7.412GiB
+2026-12-19T00:30:24Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:30:24Z,mem_available_mb,,3599
+2026-12-19T00:30:24Z,swap_used_mb,,4171
+2026-12-19T00:30:41Z,ventus-postgres-1,0.02%,793.2MiB / 7.412GiB
+2026-12-19T00:30:41Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:30:41Z,mem_available_mb,,3607
+2026-12-19T00:30:41Z,swap_used_mb,,4171
+2026-12-19T00:30:58Z,ventus-postgres-1,0.00%,792.9MiB / 7.412GiB
+2026-12-19T00:30:58Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:30:58Z,mem_available_mb,,3603
+2026-12-19T00:30:58Z,swap_used_mb,,4171
+2026-12-19T00:31:15Z,ventus-postgres-1,7.73%,793.9MiB / 7.412GiB
+2026-12-19T00:31:15Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:31:15Z,mem_available_mb,,3604
+2026-12-19T00:31:15Z,swap_used_mb,,4171
+2026-12-19T00:31:32Z,ventus-postgres-1,0.00%,793.5MiB / 7.412GiB
+2026-12-19T00:31:32Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:31:32Z,mem_available_mb,,3590
+2026-12-19T00:31:32Z,swap_used_mb,,4171
+2026-12-19T00:31:49Z,ventus-postgres-1,1.00%,792.7MiB / 7.412GiB
+2026-12-19T00:31:49Z,ventus-load-mosquitto-load-1,0.06%,161.2MiB / 7.412GiB
+2026-12-19T00:31:49Z,mem_available_mb,,3592
+2026-12-19T00:31:49Z,swap_used_mb,,4171
+2026-12-19T00:32:06Z,ventus-postgres-1,6.02%,793.5MiB / 7.412GiB
+2026-12-19T00:32:06Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:32:06Z,mem_available_mb,,3601
+2026-12-19T00:32:06Z,swap_used_mb,,4171
+2026-12-19T00:32:23Z,ventus-postgres-1,0.00%,793.3MiB / 7.412GiB
+2026-12-19T00:32:23Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:32:23Z,mem_available_mb,,3598
+2026-12-19T00:32:23Z,swap_used_mb,,4171
+2026-12-19T00:32:40Z,ventus-postgres-1,0.01%,792.9MiB / 7.412GiB
+2026-12-19T00:32:40Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:32:40Z,mem_available_mb,,3601
+2026-12-19T00:32:40Z,swap_used_mb,,4171
+2026-12-19T00:32:57Z,ventus-postgres-1,1.63%,793.4MiB / 7.412GiB
+2026-12-19T00:32:57Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:32:57Z,mem_available_mb,,3597
+2026-12-19T00:32:57Z,swap_used_mb,,4171
+2026-12-19T00:33:14Z,ventus-postgres-1,1.02%,793.3MiB / 7.412GiB
+2026-12-19T00:33:14Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:33:14Z,mem_available_mb,,3582
+2026-12-19T00:33:14Z,swap_used_mb,,4171
+2026-12-19T00:33:31Z,ventus-postgres-1,1.00%,793MiB / 7.412GiB
+2026-12-19T00:33:31Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:33:31Z,mem_available_mb,,3606
+2026-12-19T00:33:31Z,swap_used_mb,,4171
+2026-12-19T00:33:48Z,ventus-postgres-1,0.01%,793.3MiB / 7.412GiB
+2026-12-19T00:33:48Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:33:48Z,mem_available_mb,,3600
+2026-12-19T00:33:48Z,swap_used_mb,,4171
+2026-12-19T00:34:06Z,ventus-postgres-1,1.17%,792.7MiB / 7.412GiB
+2026-12-19T00:34:06Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:34:06Z,mem_available_mb,,3601
+2026-12-19T00:34:06Z,swap_used_mb,,4171
+2026-12-19T00:34:23Z,ventus-postgres-1,6.06%,793.5MiB / 7.412GiB
+2026-12-19T00:34:23Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:34:23Z,mem_available_mb,,3599
+2026-12-19T00:34:23Z,swap_used_mb,,4171
+2026-12-19T00:34:40Z,ventus-postgres-1,1.00%,793.5MiB / 7.412GiB
+2026-12-19T00:34:40Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:34:40Z,mem_available_mb,,3601
+2026-12-19T00:34:40Z,swap_used_mb,,4171
+2026-12-19T00:34:57Z,ventus-postgres-1,0.01%,792.6MiB / 7.412GiB
+2026-12-19T00:34:57Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:34:57Z,mem_available_mb,,3597
+2026-12-19T00:34:57Z,swap_used_mb,,4171
+2026-12-19T00:35:14Z,ventus-postgres-1,7.10%,793MiB / 7.412GiB
+2026-12-19T00:35:14Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:35:14Z,mem_available_mb,,3605
+2026-12-19T00:35:14Z,swap_used_mb,,4171
+2026-12-19T00:35:31Z,ventus-postgres-1,0.01%,792.8MiB / 7.412GiB
+2026-12-19T00:35:31Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:35:31Z,mem_available_mb,,3607
+2026-12-19T00:35:31Z,swap_used_mb,,4171
+2026-12-19T00:35:48Z,ventus-postgres-1,0.00%,792.7MiB / 7.412GiB
+2026-12-19T00:35:48Z,ventus-load-mosquitto-load-1,0.05%,161.2MiB / 7.412GiB
+2026-12-19T00:35:48Z,mem_available_mb,,3603
+2026-12-19T00:35:48Z,swap_used_mb,,4171
+2026-12-19T00:36:05Z,ventus-postgres-1,0.01%,792.9MiB / 7.412GiB
+2026-12-19T00:36:05Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:36:05Z,mem_available_mb,,3596
+2026-12-19T00:36:05Z,swap_used_mb,,4171
+2026-12-19T00:36:22Z,ventus-postgres-1,1.52%,793.1MiB / 7.412GiB
+2026-12-19T00:36:22Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:36:22Z,mem_available_mb,,3591
+2026-12-19T00:36:22Z,swap_used_mb,,4171
+2026-12-19T00:36:39Z,ventus-postgres-1,0.01%,792.9MiB / 7.412GiB
+2026-12-19T00:36:39Z,ventus-load-mosquitto-load-1,0.05%,161.2MiB / 7.412GiB
+2026-12-19T00:36:39Z,mem_available_mb,,3603
+2026-12-19T00:36:39Z,swap_used_mb,,4171
+2026-12-19T00:36:56Z,ventus-postgres-1,0.82%,793MiB / 7.412GiB
+2026-12-19T00:36:56Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:36:56Z,mem_available_mb,,3605
+2026-12-19T00:36:56Z,swap_used_mb,,4171
+2026-12-19T00:37:13Z,ventus-postgres-1,0.00%,793.8MiB / 7.412GiB
+2026-12-19T00:37:13Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:37:13Z,mem_available_mb,,3602
+2026-12-19T00:37:13Z,swap_used_mb,,4171
+2026-12-19T00:37:30Z,ventus-postgres-1,6.16%,793.4MiB / 7.412GiB
+2026-12-19T00:37:30Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:37:30Z,mem_available_mb,,3605
+2026-12-19T00:37:30Z,swap_used_mb,,4171
+2026-12-19T00:37:47Z,ventus-postgres-1,1.04%,793MiB / 7.412GiB
+2026-12-19T00:37:47Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:37:47Z,mem_available_mb,,3595
+2026-12-19T00:37:47Z,swap_used_mb,,4171
+2026-12-19T00:38:04Z,ventus-postgres-1,0.00%,793.3MiB / 7.412GiB
+2026-12-19T00:38:04Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:38:04Z,mem_available_mb,,3595
+2026-12-19T00:38:04Z,swap_used_mb,,4171
+2026-12-19T00:38:21Z,ventus-postgres-1,7.17%,793.1MiB / 7.412GiB
+2026-12-19T00:38:21Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:38:21Z,mem_available_mb,,3606
+2026-12-19T00:38:21Z,swap_used_mb,,4171
+2026-12-19T00:38:38Z,ventus-postgres-1,1.09%,793.1MiB / 7.412GiB
+2026-12-19T00:38:38Z,ventus-load-mosquitto-load-1,0.05%,161.2MiB / 7.412GiB
+2026-12-19T00:38:38Z,mem_available_mb,,3606
+2026-12-19T00:38:38Z,swap_used_mb,,4171
+2026-12-19T00:38:55Z,ventus-postgres-1,1.09%,793.2MiB / 7.412GiB
+2026-12-19T00:38:55Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:38:55Z,mem_available_mb,,3598
+2026-12-19T00:38:55Z,swap_used_mb,,4171
+2026-12-19T00:39:12Z,ventus-postgres-1,0.02%,793.4MiB / 7.412GiB
+2026-12-19T00:39:12Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:39:12Z,mem_available_mb,,3601
+2026-12-19T00:39:12Z,swap_used_mb,,4171
+2026-12-19T00:39:30Z,ventus-postgres-1,1.00%,792.7MiB / 7.412GiB
+2026-12-19T00:39:30Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:39:30Z,mem_available_mb,,3608
+2026-12-19T00:39:30Z,swap_used_mb,,4171
+2026-12-19T00:39:47Z,ventus-postgres-1,0.01%,792.9MiB / 7.412GiB
+2026-12-19T00:39:47Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:39:47Z,mem_available_mb,,3605
+2026-12-19T00:39:47Z,swap_used_mb,,4171
+2026-12-19T00:40:04Z,ventus-postgres-1,1.07%,793.2MiB / 7.412GiB
+2026-12-19T00:40:04Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:40:04Z,mem_available_mb,,3600
+2026-12-19T00:40:04Z,swap_used_mb,,4171
+2026-12-19T00:40:21Z,ventus-postgres-1,5.77%,793.6MiB / 7.412GiB
+2026-12-19T00:40:21Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:40:21Z,mem_available_mb,,3595
+2026-12-19T00:40:21Z,swap_used_mb,,4171
+2026-12-19T00:40:38Z,ventus-postgres-1,7.24%,793.6MiB / 7.412GiB
+2026-12-19T00:40:38Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:40:38Z,mem_available_mb,,3605
+2026-12-19T00:40:38Z,swap_used_mb,,4171
+2026-12-19T00:40:55Z,ventus-postgres-1,0.01%,793.3MiB / 7.412GiB
+2026-12-19T00:40:55Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:40:55Z,mem_available_mb,,3606
+2026-12-19T00:40:55Z,swap_used_mb,,4171
+2026-12-19T00:41:12Z,ventus-postgres-1,0.77%,793.4MiB / 7.412GiB
+2026-12-19T00:41:12Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:41:12Z,mem_available_mb,,3600
+2026-12-19T00:41:12Z,swap_used_mb,,4171
+2026-12-19T00:41:29Z,ventus-postgres-1,5.94%,793MiB / 7.412GiB
+2026-12-19T00:41:29Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:41:29Z,mem_available_mb,,3593
+2026-12-19T00:41:29Z,swap_used_mb,,4171
+2026-12-19T00:41:46Z,ventus-postgres-1,1.69%,793.1MiB / 7.412GiB
+2026-12-19T00:41:46Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:41:46Z,mem_available_mb,,3600
+2026-12-19T00:41:46Z,swap_used_mb,,4171
+2026-12-19T00:42:03Z,ventus-postgres-1,0.01%,793.7MiB / 7.412GiB
+2026-12-19T00:42:03Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:42:03Z,mem_available_mb,,3610
+2026-12-19T00:42:03Z,swap_used_mb,,4171
+2026-12-19T00:42:20Z,ventus-postgres-1,1.59%,798MiB / 7.412GiB
+2026-12-19T00:42:20Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:42:20Z,mem_available_mb,,3618
+2026-12-19T00:42:20Z,swap_used_mb,,4171
+2026-12-19T00:42:37Z,ventus-postgres-1,0.01%,792.8MiB / 7.412GiB
+2026-12-19T00:42:37Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:42:37Z,mem_available_mb,,3619
+2026-12-19T00:42:37Z,swap_used_mb,,4171
+2026-12-19T00:42:54Z,ventus-postgres-1,1.33%,793.4MiB / 7.412GiB
+2026-12-19T00:42:54Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:42:54Z,mem_available_mb,,3616
+2026-12-19T00:42:54Z,swap_used_mb,,4171
+2026-12-19T00:43:11Z,ventus-postgres-1,1.03%,793MiB / 7.412GiB
+2026-12-19T00:43:11Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:43:11Z,mem_available_mb,,3616
+2026-12-19T00:43:11Z,swap_used_mb,,4171
+2026-12-19T00:43:28Z,ventus-postgres-1,0.01%,792.8MiB / 7.412GiB
+2026-12-19T00:43:28Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:43:28Z,mem_available_mb,,3622
+2026-12-19T00:43:28Z,swap_used_mb,,4171
+2026-12-19T00:43:45Z,ventus-postgres-1,4.53%,798.2MiB / 7.412GiB
+2026-12-19T00:43:45Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:43:45Z,mem_available_mb,,3615
+2026-12-19T00:43:45Z,swap_used_mb,,4171
+2026-12-19T00:44:02Z,ventus-postgres-1,0.00%,793MiB / 7.412GiB
+2026-12-19T00:44:02Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:44:02Z,mem_available_mb,,3623
+2026-12-19T00:44:02Z,swap_used_mb,,4171
+2026-12-19T00:44:19Z,ventus-postgres-1,1.04%,793.1MiB / 7.412GiB
+2026-12-19T00:44:19Z,ventus-load-mosquitto-load-1,0.05%,161.2MiB / 7.412GiB
+2026-12-19T00:44:19Z,mem_available_mb,,3617
+2026-12-19T00:44:19Z,swap_used_mb,,4171
+2026-12-19T00:44:36Z,ventus-postgres-1,1.75%,793.3MiB / 7.412GiB
+2026-12-19T00:44:36Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:44:36Z,mem_available_mb,,3613
+2026-12-19T00:44:36Z,swap_used_mb,,4171
+2026-12-19T00:44:53Z,ventus-postgres-1,1.04%,793.3MiB / 7.412GiB
+2026-12-19T00:44:53Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:44:53Z,mem_available_mb,,3619
+2026-12-19T00:44:53Z,swap_used_mb,,4171
+2026-12-19T00:45:10Z,ventus-postgres-1,0.01%,792.8MiB / 7.412GiB
+2026-12-19T00:45:10Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:45:10Z,mem_available_mb,,3619
+2026-12-19T00:45:10Z,swap_used_mb,,4170
+2026-12-19T00:45:28Z,ventus-postgres-1,7.18%,793.1MiB / 7.412GiB
+2026-12-19T00:45:28Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:45:28Z,mem_available_mb,,3626
+2026-12-19T00:45:28Z,swap_used_mb,,4170
+2026-12-19T00:45:45Z,ventus-postgres-1,0.00%,793.4MiB / 7.412GiB
+2026-12-19T00:45:45Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:45:45Z,mem_available_mb,,3613
+2026-12-19T00:45:45Z,swap_used_mb,,4170
+2026-12-19T00:46:02Z,ventus-postgres-1,1.03%,793MiB / 7.412GiB
+2026-12-19T00:46:02Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:46:02Z,mem_available_mb,,3622
+2026-12-19T00:46:02Z,swap_used_mb,,4170
+2026-12-19T00:46:19Z,ventus-postgres-1,0.00%,793.1MiB / 7.412GiB
+2026-12-19T00:46:19Z,ventus-load-mosquitto-load-1,0.05%,161.2MiB / 7.412GiB
+2026-12-19T00:46:19Z,mem_available_mb,,3618
+2026-12-19T00:46:19Z,swap_used_mb,,4170
+2026-12-19T00:46:36Z,ventus-postgres-1,1.09%,793.2MiB / 7.412GiB
+2026-12-19T00:46:36Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:46:36Z,mem_available_mb,,3618
+2026-12-19T00:46:36Z,swap_used_mb,,4170
+2026-12-19T00:46:53Z,ventus-postgres-1,0.00%,793.3MiB / 7.412GiB
+2026-12-19T00:46:53Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:46:53Z,mem_available_mb,,3614
+2026-12-19T00:46:53Z,swap_used_mb,,4170
+2026-12-19T00:47:10Z,ventus-postgres-1,1.01%,792.9MiB / 7.412GiB
+2026-12-19T00:47:10Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:47:10Z,mem_available_mb,,3617
+2026-12-19T00:47:10Z,swap_used_mb,,4170
+2026-12-19T00:47:27Z,ventus-postgres-1,0.01%,793MiB / 7.412GiB
+2026-12-19T00:47:27Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:47:27Z,mem_available_mb,,3619
+2026-12-19T00:47:27Z,swap_used_mb,,4170
+2026-12-19T00:47:44Z,ventus-postgres-1,7.02%,793.3MiB / 7.412GiB
+2026-12-19T00:47:44Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:47:44Z,mem_available_mb,,3613
+2026-12-19T00:47:44Z,swap_used_mb,,4170
+2026-12-19T00:48:01Z,ventus-postgres-1,0.01%,792.7MiB / 7.412GiB
+2026-12-19T00:48:01Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:48:01Z,mem_available_mb,,3612
+2026-12-19T00:48:01Z,swap_used_mb,,4170
+2026-12-19T00:48:18Z,ventus-postgres-1,1.68%,793.1MiB / 7.412GiB
+2026-12-19T00:48:18Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:48:18Z,mem_available_mb,,3610
+2026-12-19T00:48:18Z,swap_used_mb,,4170
+2026-12-19T00:48:35Z,ventus-postgres-1,6.08%,793.5MiB / 7.412GiB
+2026-12-19T00:48:35Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:48:35Z,mem_available_mb,,3614
+2026-12-19T00:48:35Z,swap_used_mb,,4170
+2026-12-19T00:48:52Z,ventus-postgres-1,0.01%,793.1MiB / 7.412GiB
+2026-12-19T00:48:52Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:48:52Z,mem_available_mb,,3611
+2026-12-19T00:48:52Z,swap_used_mb,,4170
+2026-12-19T00:49:09Z,ventus-postgres-1,1.61%,792.9MiB / 7.412GiB
+2026-12-19T00:49:09Z,ventus-load-mosquitto-load-1,0.05%,161.2MiB / 7.412GiB
+2026-12-19T00:49:09Z,mem_available_mb,,3616
+2026-12-19T00:49:09Z,swap_used_mb,,4170
+2026-12-19T00:49:26Z,ventus-postgres-1,0.56%,793.6MiB / 7.412GiB
+2026-12-19T00:49:26Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:49:26Z,mem_available_mb,,3622
+2026-12-19T00:49:26Z,swap_used_mb,,4170
+2026-12-19T00:49:43Z,ventus-postgres-1,0.65%,794.7MiB / 7.412GiB
+2026-12-19T00:49:43Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:49:43Z,mem_available_mb,,3618
+2026-12-19T00:49:43Z,swap_used_mb,,4170
+2026-12-19T00:50:00Z,ventus-postgres-1,0.01%,792.6MiB / 7.412GiB
+2026-12-19T00:50:00Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:50:00Z,mem_available_mb,,3619
+2026-12-19T00:50:00Z,swap_used_mb,,4170
+2026-12-19T00:50:17Z,ventus-postgres-1,3.41%,795.5MiB / 7.412GiB
+2026-12-19T00:50:17Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:50:17Z,mem_available_mb,,3612
+2026-12-19T00:50:17Z,swap_used_mb,,4170
+2026-12-19T00:50:34Z,ventus-postgres-1,0.01%,793.1MiB / 7.412GiB
+2026-12-19T00:50:34Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:50:34Z,mem_available_mb,,3617
+2026-12-19T00:50:34Z,swap_used_mb,,4170
+2026-12-19T00:50:52Z,ventus-postgres-1,0.03%,792.9MiB / 7.412GiB
+2026-12-19T00:50:52Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:50:52Z,mem_available_mb,,3613
+2026-12-19T00:50:52Z,swap_used_mb,,4170
+2026-12-19T00:51:09Z,ventus-postgres-1,1.00%,793.2MiB / 7.412GiB
+2026-12-19T00:51:09Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:51:09Z,mem_available_mb,,3613
+2026-12-19T00:51:09Z,swap_used_mb,,4170
+2026-12-19T00:51:26Z,ventus-postgres-1,0.93%,793.4MiB / 7.412GiB
+2026-12-19T00:51:26Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:51:26Z,mem_available_mb,,3613
+2026-12-19T00:51:26Z,swap_used_mb,,4170
+2026-12-19T00:51:43Z,ventus-postgres-1,6.15%,793.6MiB / 7.412GiB
+2026-12-19T00:51:43Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:51:43Z,mem_available_mb,,3610
+2026-12-19T00:51:43Z,swap_used_mb,,4170
+2026-12-19T00:52:00Z,ventus-postgres-1,0.87%,792.9MiB / 7.412GiB
+2026-12-19T00:52:00Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:52:00Z,mem_available_mb,,3615
+2026-12-19T00:52:00Z,swap_used_mb,,4170
+2026-12-19T00:52:17Z,ventus-postgres-1,1.08%,793.5MiB / 7.412GiB
+2026-12-19T00:52:17Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:52:17Z,mem_available_mb,,3611
+2026-12-19T00:52:17Z,swap_used_mb,,4170
+2026-12-19T00:52:34Z,ventus-postgres-1,0.98%,793.5MiB / 7.412GiB
+2026-12-19T00:52:34Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:52:34Z,mem_available_mb,,3622
+2026-12-19T00:52:34Z,swap_used_mb,,4170
+2026-12-19T00:52:51Z,ventus-postgres-1,0.61%,792.8MiB / 7.412GiB
+2026-12-19T00:52:51Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:52:51Z,mem_available_mb,,3626
+2026-12-19T00:52:51Z,swap_used_mb,,4170
+2026-12-19T00:53:08Z,ventus-postgres-1,0.01%,793.3MiB / 7.412GiB
+2026-12-19T00:53:08Z,ventus-load-mosquitto-load-1,0.06%,161.2MiB / 7.412GiB
+2026-12-19T00:53:08Z,mem_available_mb,,3614
+2026-12-19T00:53:08Z,swap_used_mb,,4170
+2026-12-19T00:53:25Z,ventus-postgres-1,0.01%,793.2MiB / 7.412GiB
+2026-12-19T00:53:25Z,ventus-load-mosquitto-load-1,0.03%,161.2MiB / 7.412GiB
+2026-12-19T00:53:25Z,mem_available_mb,,3598
+2026-12-19T00:53:25Z,swap_used_mb,,4170
+2026-12-19T00:53:42Z,ventus-postgres-1,2.11%,793.1MiB / 7.412GiB
+2026-12-19T00:53:42Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:53:42Z,mem_available_mb,,3611
+2026-12-19T00:53:42Z,swap_used_mb,,4170
+2026-12-19T00:53:59Z,ventus-postgres-1,6.89%,793.5MiB / 7.412GiB
+2026-12-19T00:53:59Z,ventus-load-mosquitto-load-1,0.04%,161.2MiB / 7.412GiB
+2026-12-19T00:53:59Z,mem_available_mb,,3584
+2026-12-19T00:53:59Z,swap_used_mb,,4170
+2026-12-19T00:54:16Z,ventus-postgres-1,98.51%,826.6MiB / 7.412GiB
+2026-12-19T00:54:16Z,ventus-load-mosquitto-load-1,0.01%,166.7MiB / 7.412GiB
+2026-12-19T00:54:16Z,mem_available_mb,,2815
+2026-12-19T00:54:16Z,swap_used_mb,,4168
+2026-12-19T00:54:33Z,ventus-postgres-1,0.03%,845.8MiB / 7.412GiB
+2026-12-19T00:54:33Z,ventus-load-mosquitto-load-1,13.61%,181.2MiB / 7.412GiB
+2026-12-19T00:54:33Z,mem_available_mb,,2788
+2026-12-19T00:54:33Z,swap_used_mb,,4168
+2026-12-19T00:54:50Z,ventus-postgres-1,6.95%,845.9MiB / 7.412GiB
+2026-12-19T00:54:50Z,ventus-load-mosquitto-load-1,3.23%,182.6MiB / 7.412GiB
+2026-12-19T00:54:50Z,mem_available_mb,,2787
+2026-12-19T00:54:50Z,swap_used_mb,,4168
+2026-12-19T00:55:07Z,ventus-postgres-1,2.68%,846.1MiB / 7.412GiB
+2026-12-19T00:55:07Z,ventus-load-mosquitto-load-1,0.04%,181.9MiB / 7.412GiB
+2026-12-19T00:55:07Z,mem_available_mb,,2782
+2026-12-19T00:55:07Z,swap_used_mb,,4168
+2026-12-19T00:55:24Z,ventus-postgres-1,0.02%,846.1MiB / 7.412GiB
+2026-12-19T00:55:24Z,ventus-load-mosquitto-load-1,0.06%,182MiB / 7.412GiB
+2026-12-19T00:55:24Z,mem_available_mb,,2790
+2026-12-19T00:55:24Z,swap_used_mb,,4168
+2026-12-19T00:55:42Z,ventus-postgres-1,5.08%,846.3MiB / 7.412GiB
+2026-12-19T00:55:42Z,ventus-load-mosquitto-load-1,0.04%,182MiB / 7.412GiB
+2026-12-19T00:55:42Z,mem_available_mb,,2804
+2026-12-19T00:55:42Z,swap_used_mb,,4168
+2026-12-19T00:55:59Z,ventus-postgres-1,0.01%,845.8MiB / 7.412GiB
+2026-12-19T00:55:59Z,ventus-load-mosquitto-load-1,0.08%,182MiB / 7.412GiB
+2026-12-19T00:55:59Z,mem_available_mb,,2801
+2026-12-19T00:55:59Z,swap_used_mb,,4168
+2026-12-19T00:56:16Z,ventus-postgres-1,2.19%,846.3MiB / 7.412GiB
+2026-12-19T00:56:16Z,ventus-load-mosquitto-load-1,0.04%,182.3MiB / 7.412GiB
+2026-12-19T00:56:16Z,mem_available_mb,,2802
+2026-12-19T00:56:16Z,swap_used_mb,,4168
+2026-12-19T00:56:33Z,ventus-postgres-1,0.00%,846.4MiB / 7.412GiB
+2026-12-19T00:56:33Z,ventus-load-mosquitto-load-1,0.03%,185MiB / 7.412GiB
+2026-12-19T00:56:33Z,mem_available_mb,,2786
+2026-12-19T00:56:33Z,swap_used_mb,,4168
+2026-12-19T00:56:50Z,ventus-postgres-1,0.02%,846.3MiB / 7.412GiB
+2026-12-19T00:56:50Z,ventus-load-mosquitto-load-1,0.03%,185MiB / 7.412GiB
+2026-12-19T00:56:50Z,mem_available_mb,,2756
+2026-12-19T00:56:50Z,swap_used_mb,,4168
+2026-12-19T00:57:07Z,ventus-postgres-1,4.98%,851.3MiB / 7.412GiB
+2026-12-19T00:57:07Z,ventus-load-mosquitto-load-1,0.04%,185MiB / 7.412GiB
+2026-12-19T00:57:07Z,mem_available_mb,,2815
+2026-12-19T00:57:07Z,swap_used_mb,,4168
+2026-12-19T00:57:24Z,ventus-postgres-1,9.44%,847.3MiB / 7.412GiB
+2026-12-19T00:57:24Z,ventus-load-mosquitto-load-1,0.03%,185.4MiB / 7.412GiB
+2026-12-19T00:57:24Z,mem_available_mb,,2821
+2026-12-19T00:57:24Z,swap_used_mb,,4168
+2026-12-19T00:57:41Z,ventus-postgres-1,0.01%,846.9MiB / 7.412GiB
+2026-12-19T00:57:41Z,ventus-load-mosquitto-load-1,0.04%,184.9MiB / 7.412GiB
+2026-12-19T00:57:41Z,mem_available_mb,,2823
+2026-12-19T00:57:41Z,swap_used_mb,,4168
+2026-12-19T00:57:58Z,ventus-postgres-1,6.94%,846.8MiB / 7.412GiB
+2026-12-19T00:57:58Z,ventus-load-mosquitto-load-1,0.04%,184.9MiB / 7.412GiB
+2026-12-19T00:57:58Z,mem_available_mb,,2822
+2026-12-19T00:57:58Z,swap_used_mb,,4168
+2026-12-19T00:58:15Z,ventus-postgres-1,0.01%,846.8MiB / 7.412GiB
+2026-12-19T00:58:15Z,ventus-load-mosquitto-load-1,0.04%,185.1MiB / 7.412GiB
+2026-12-19T00:58:15Z,mem_available_mb,,2819
+2026-12-19T00:58:15Z,swap_used_mb,,4168
+2026-12-19T00:58:32Z,ventus-postgres-1,0.96%,847.4MiB / 7.412GiB
+2026-12-19T00:58:32Z,ventus-load-mosquitto-load-1,0.04%,185.1MiB / 7.412GiB
+2026-12-19T00:58:32Z,mem_available_mb,,2821
+2026-12-19T00:58:32Z,swap_used_mb,,4168
+2026-12-19T00:58:49Z,ventus-postgres-1,1.01%,847.3MiB / 7.412GiB
+2026-12-19T00:58:49Z,ventus-load-mosquitto-load-1,0.04%,185.3MiB / 7.412GiB
+2026-12-19T00:58:49Z,mem_available_mb,,2830
+2026-12-19T00:58:49Z,swap_used_mb,,4168
+2026-12-19T00:59:06Z,ventus-postgres-1,1.08%,847.2MiB / 7.412GiB
+2026-12-19T00:59:06Z,ventus-load-mosquitto-load-1,0.04%,185MiB / 7.412GiB
+2026-12-19T00:59:06Z,mem_available_mb,,2821
+2026-12-19T00:59:06Z,swap_used_mb,,4168
+2026-12-19T00:59:23Z,ventus-postgres-1,0.16%,846.9MiB / 7.412GiB
+2026-12-19T00:59:23Z,ventus-load-mosquitto-load-1,0.03%,185.3MiB / 7.412GiB
+2026-12-19T00:59:23Z,mem_available_mb,,2825
+2026-12-19T00:59:23Z,swap_used_mb,,4168
+2026-12-19T00:59:40Z,ventus-postgres-1,0.49%,847.6MiB / 7.412GiB
+2026-12-19T00:59:40Z,ventus-load-mosquitto-load-1,0.04%,185.1MiB / 7.412GiB
+2026-12-19T00:59:40Z,mem_available_mb,,2820
+2026-12-19T00:59:40Z,swap_used_mb,,4168
+2026-12-19T00:59:57Z,ventus-postgres-1,0.17%,847.8MiB / 7.412GiB
+2026-12-19T00:59:57Z,ventus-load-mosquitto-load-1,0.04%,185.1MiB / 7.412GiB
+2026-12-19T00:59:57Z,mem_available_mb,,2818
+2026-12-19T00:59:57Z,swap_used_mb,,4168
+2026-12-19T01:00:14Z,ventus-postgres-1,0.20%,847.7MiB / 7.412GiB
+2026-12-19T01:00:14Z,ventus-load-mosquitto-load-1,0.03%,185.4MiB / 7.412GiB
+2026-12-19T01:00:14Z,mem_available_mb,,2822
+2026-12-19T01:00:14Z,swap_used_mb,,4168
+2026-12-19T01:00:31Z,ventus-postgres-1,0.81%,853.2MiB / 7.412GiB
+2026-12-19T01:00:31Z,ventus-load-mosquitto-load-1,7.87%,188.3MiB / 7.412GiB
+2026-12-19T01:00:31Z,mem_available_mb,,2818
+2026-12-19T01:00:31Z,swap_used_mb,,4168
+2026-12-19T01:00:48Z,ventus-postgres-1,0.87%,853.6MiB / 7.412GiB
+2026-12-19T01:00:48Z,ventus-load-mosquitto-load-1,0.04%,187.5MiB / 7.412GiB
+2026-12-19T01:00:48Z,mem_available_mb,,2824
+2026-12-19T01:00:48Z,swap_used_mb,,4168
+2026-12-19T01:01:06Z,ventus-postgres-1,7.35%,854MiB / 7.412GiB
+2026-12-19T01:01:06Z,ventus-load-mosquitto-load-1,0.03%,187.2MiB / 7.412GiB
+2026-12-19T01:01:06Z,mem_available_mb,,2815
+2026-12-19T01:01:06Z,swap_used_mb,,4168
+2026-12-19T01:01:23Z,ventus-postgres-1,1.26%,853.8MiB / 7.412GiB
+2026-12-19T01:01:23Z,ventus-load-mosquitto-load-1,0.04%,187.2MiB / 7.412GiB
+2026-12-19T01:01:23Z,mem_available_mb,,2820
+2026-12-19T01:01:23Z,swap_used_mb,,4168
+2026-12-19T01:01:40Z,ventus-postgres-1,2.42%,855.9MiB / 7.412GiB
+2026-12-19T01:01:40Z,ventus-load-mosquitto-load-1,6.79%,193.2MiB / 7.412GiB
+2026-12-19T01:01:40Z,mem_available_mb,,2813
+2026-12-19T01:01:40Z,swap_used_mb,,4168
+2026-12-19T01:01:57Z,ventus-postgres-1,6.00%,856.3MiB / 7.412GiB
+2026-12-19T01:01:57Z,ventus-load-mosquitto-load-1,0.04%,192.3MiB / 7.412GiB
+2026-12-19T01:01:57Z,mem_available_mb,,2813
+2026-12-19T01:01:57Z,swap_used_mb,,4168
+2026-12-19T01:02:14Z,ventus-postgres-1,1.17%,856MiB / 7.412GiB
+2026-12-19T01:02:14Z,ventus-load-mosquitto-load-1,0.05%,192.6MiB / 7.412GiB
+2026-12-19T01:02:14Z,mem_available_mb,,2804
+2026-12-19T01:02:14Z,swap_used_mb,,4168
+2026-12-19T01:02:31Z,ventus-postgres-1,0.20%,856MiB / 7.412GiB
+2026-12-19T01:02:31Z,ventus-load-mosquitto-load-1,0.05%,192.6MiB / 7.412GiB
+2026-12-19T01:02:31Z,mem_available_mb,,2795
+2026-12-19T01:02:31Z,swap_used_mb,,4168
+2026-12-19T01:02:48Z,ventus-postgres-1,6.38%,856.6MiB / 7.412GiB
+2026-12-19T01:02:48Z,ventus-load-mosquitto-load-1,0.05%,192.7MiB / 7.412GiB
+2026-12-19T01:02:48Z,mem_available_mb,,2825
+2026-12-19T01:02:48Z,swap_used_mb,,4168
+2026-12-19T01:03:05Z,ventus-postgres-1,0.19%,856.2MiB / 7.412GiB
+2026-12-19T01:03:05Z,ventus-load-mosquitto-load-1,0.04%,193MiB / 7.412GiB
+2026-12-19T01:03:05Z,mem_available_mb,,2801
+2026-12-19T01:03:05Z,swap_used_mb,,4168
+2026-12-19T01:03:22Z,ventus-postgres-1,1.18%,856.1MiB / 7.412GiB
+2026-12-19T01:03:22Z,ventus-load-mosquitto-load-1,0.04%,193MiB / 7.412GiB
+2026-12-19T01:03:22Z,mem_available_mb,,2797
+2026-12-19T01:03:22Z,swap_used_mb,,4168
+2026-12-19T01:03:39Z,ventus-postgres-1,0.02%,854.8MiB / 7.412GiB
+2026-12-19T01:03:39Z,ventus-load-mosquitto-load-1,0.07%,193.6MiB / 7.412GiB
+2026-12-19T01:03:39Z,mem_available_mb,,2788
+2026-12-19T01:03:39Z,swap_used_mb,,4167
+2026-12-19T01:03:56Z,ventus-postgres-1,1.07%,855.3MiB / 7.412GiB
+2026-12-19T01:03:56Z,ventus-load-mosquitto-load-1,0.03%,192.9MiB / 7.412GiB
+2026-12-19T01:03:56Z,mem_available_mb,,2793
+2026-12-19T01:03:56Z,swap_used_mb,,4167
+2026-12-19T01:04:13Z,ventus-postgres-1,6.20%,854.7MiB / 7.412GiB
+2026-12-19T01:04:13Z,ventus-load-mosquitto-load-1,0.04%,192.9MiB / 7.412GiB
+2026-12-19T01:04:13Z,mem_available_mb,,2811
+2026-12-19T01:04:13Z,swap_used_mb,,4165
+2026-12-19T01:04:30Z,ventus-postgres-1,4.84%,855MiB / 7.412GiB
+2026-12-19T01:04:30Z,ventus-load-mosquitto-load-1,0.03%,192.9MiB / 7.412GiB
+2026-12-19T01:04:30Z,mem_available_mb,,2793
+2026-12-19T01:04:30Z,swap_used_mb,,4165
+2026-12-19T01:04:47Z,ventus-postgres-1,0.01%,855.5MiB / 7.412GiB
+2026-12-19T01:04:47Z,ventus-load-mosquitto-load-1,0.04%,193MiB / 7.412GiB
+2026-12-19T01:04:47Z,mem_available_mb,,2784
+2026-12-19T01:04:47Z,swap_used_mb,,4165
+2026-12-19T01:05:04Z,ventus-postgres-1,6.46%,855.5MiB / 7.412GiB
+2026-12-19T01:05:04Z,ventus-load-mosquitto-load-1,0.04%,193.2MiB / 7.412GiB
+2026-12-19T01:05:04Z,mem_available_mb,,2781
+2026-12-19T01:05:04Z,swap_used_mb,,4165
+2026-12-19T01:05:21Z,ventus-postgres-1,0.00%,855.3MiB / 7.412GiB
+2026-12-19T01:05:21Z,ventus-load-mosquitto-load-1,0.04%,193MiB / 7.412GiB
+2026-12-19T01:05:21Z,mem_available_mb,,2781
+2026-12-19T01:05:21Z,swap_used_mb,,4165
+2026-12-19T01:05:38Z,ventus-postgres-1,1.03%,855.5MiB / 7.412GiB
+2026-12-19T01:05:38Z,ventus-load-mosquitto-load-1,7.41%,193.6MiB / 7.412GiB
+2026-12-19T01:05:38Z,mem_available_mb,,2783
+2026-12-19T01:05:38Z,swap_used_mb,,4165
+2026-12-19T01:05:55Z,ventus-postgres-1,0.01%,855.7MiB / 7.412GiB
+2026-12-19T01:05:55Z,ventus-load-mosquitto-load-1,0.04%,193.1MiB / 7.412GiB
+2026-12-19T01:05:55Z,mem_available_mb,,2776
+2026-12-19T01:05:55Z,swap_used_mb,,4165
+2026-12-19T01:06:12Z,ventus-postgres-1,1.03%,855.7MiB / 7.412GiB
+2026-12-19T01:06:12Z,ventus-load-mosquitto-load-1,0.05%,193.3MiB / 7.412GiB
+2026-12-19T01:06:12Z,mem_available_mb,,2777
+2026-12-19T01:06:12Z,swap_used_mb,,4165
+2026-12-19T01:06:29Z,ventus-postgres-1,1.67%,855.7MiB / 7.412GiB
+2026-12-19T01:06:29Z,ventus-load-mosquitto-load-1,0.05%,193.3MiB / 7.412GiB
+2026-12-19T01:06:29Z,mem_available_mb,,2785
+2026-12-19T01:06:29Z,swap_used_mb,,4165
+2026-12-19T01:06:47Z,ventus-postgres-1,1.51%,855.5MiB / 7.412GiB
+2026-12-19T01:06:47Z,ventus-load-mosquitto-load-1,0.04%,193.4MiB / 7.412GiB
+2026-12-19T01:06:47Z,mem_available_mb,,2769
+2026-12-19T01:06:47Z,swap_used_mb,,4165
+2026-12-19T01:07:04Z,ventus-postgres-1,1.02%,855.8MiB / 7.412GiB
+2026-12-19T01:07:04Z,ventus-load-mosquitto-load-1,0.04%,193.2MiB / 7.412GiB
+2026-12-19T01:07:04Z,mem_available_mb,,2774
+2026-12-19T01:07:04Z,swap_used_mb,,4165
+2026-12-19T01:07:21Z,ventus-postgres-1,1.58%,855.6MiB / 7.412GiB
+2026-12-19T01:07:21Z,ventus-load-mosquitto-load-1,0.04%,193.2MiB / 7.412GiB
+2026-12-19T01:07:21Z,mem_available_mb,,2772
+2026-12-19T01:07:21Z,swap_used_mb,,4165
+2026-12-19T01:07:38Z,ventus-postgres-1,0.01%,856MiB / 7.412GiB
+2026-12-19T01:07:38Z,ventus-load-mosquitto-load-1,0.04%,193.2MiB / 7.412GiB
+2026-12-19T01:07:38Z,mem_available_mb,,2775
+2026-12-19T01:07:38Z,swap_used_mb,,4165
+2026-12-19T01:07:55Z,ventus-postgres-1,0.01%,855.7MiB / 7.412GiB
+2026-12-19T01:07:55Z,ventus-load-mosquitto-load-1,0.04%,193.3MiB / 7.412GiB
+2026-12-19T01:07:55Z,mem_available_mb,,2775
+2026-12-19T01:07:55Z,swap_used_mb,,4165
+2026-12-19T01:08:12Z,ventus-postgres-1,6.97%,855.7MiB / 7.412GiB
+2026-12-19T01:08:12Z,ventus-load-mosquitto-load-1,0.04%,193.3MiB / 7.412GiB
+2026-12-19T01:08:12Z,mem_available_mb,,2775
+2026-12-19T01:08:12Z,swap_used_mb,,4165
+2026-12-19T01:08:29Z,ventus-postgres-1,0.01%,856.1MiB / 7.412GiB
+2026-12-19T01:08:29Z,ventus-load-mosquitto-load-1,0.06%,193.3MiB / 7.412GiB
+2026-12-19T01:08:29Z,mem_available_mb,,2786
+2026-12-19T01:08:29Z,swap_used_mb,,4165
+2026-12-19T01:08:46Z,ventus-postgres-1,0.02%,856.1MiB / 7.412GiB
+2026-12-19T01:08:46Z,ventus-load-mosquitto-load-1,0.04%,194.2MiB / 7.412GiB
+2026-12-19T01:08:46Z,mem_available_mb,,2768
+2026-12-19T01:08:46Z,swap_used_mb,,4165
+2026-12-19T01:09:03Z,ventus-postgres-1,0.02%,851MiB / 7.412GiB
+2026-12-19T01:09:03Z,ventus-load-mosquitto-load-1,0.04%,193.4MiB / 7.412GiB
+2026-12-19T01:09:03Z,mem_available_mb,,2768
+2026-12-19T01:09:03Z,swap_used_mb,,4164
+2026-12-19T01:09:20Z,ventus-postgres-1,0.18%,873.8MiB / 7.412GiB
+2026-12-19T01:09:20Z,ventus-load-mosquitto-load-1,12.86%,207.2MiB / 7.412GiB
+2026-12-19T01:09:20Z,mem_available_mb,,2868
+2026-12-19T01:09:20Z,swap_used_mb,,4164
+2026-12-19T01:09:37Z,ventus-postgres-1,0.12%,873.8MiB / 7.412GiB
+2026-12-19T01:09:37Z,ventus-load-mosquitto-load-1,0.03%,203.7MiB / 7.412GiB
+2026-12-19T01:09:37Z,mem_available_mb,,2873
+2026-12-19T01:09:37Z,swap_used_mb,,4164
+2026-12-19T01:09:54Z,ventus-postgres-1,2.47%,874.7MiB / 7.412GiB
+2026-12-19T01:09:54Z,ventus-load-mosquitto-load-1,0.03%,203.7MiB / 7.412GiB
+2026-12-19T01:09:54Z,mem_available_mb,,2854
+2026-12-19T01:09:54Z,swap_used_mb,,4164
+2026-12-19T01:10:11Z,ventus-postgres-1,0.19%,873.8MiB / 7.412GiB
+2026-12-19T01:10:11Z,ventus-load-mosquitto-load-1,0.04%,203.5MiB / 7.412GiB
+2026-12-19T01:10:11Z,mem_available_mb,,2863
+2026-12-19T01:10:11Z,swap_used_mb,,4164
+2026-12-19T01:10:28Z,ventus-postgres-1,7.25%,896.4MiB / 7.412GiB
+2026-12-19T01:10:28Z,ventus-load-mosquitto-load-1,0.04%,203.5MiB / 7.412GiB
+2026-12-19T01:10:28Z,mem_available_mb,,2841
+2026-12-19T01:10:28Z,swap_used_mb,,4155
+2026-12-19T01:10:45Z,ventus-postgres-1,0.20%,901.6MiB / 7.412GiB
+2026-12-19T01:10:45Z,ventus-load-mosquitto-load-1,0.04%,203.8MiB / 7.412GiB
+2026-12-19T01:10:45Z,mem_available_mb,,2835
+2026-12-19T01:10:45Z,swap_used_mb,,4155
+2026-12-19T01:11:02Z,ventus-postgres-1,0.17%,901.5MiB / 7.412GiB
+2026-12-19T01:11:02Z,ventus-load-mosquitto-load-1,0.04%,203.8MiB / 7.412GiB
+2026-12-19T01:11:02Z,mem_available_mb,,2837
+2026-12-19T01:11:02Z,swap_used_mb,,4155
+2026-12-19T01:11:19Z,ventus-postgres-1,6.46%,902.4MiB / 7.412GiB
+2026-12-19T01:11:19Z,ventus-load-mosquitto-load-1,0.06%,203.8MiB / 7.412GiB
+2026-12-19T01:11:19Z,mem_available_mb,,2842
+2026-12-19T01:11:19Z,swap_used_mb,,4155
+2026-12-19T01:11:36Z,ventus-postgres-1,1.16%,901.5MiB / 7.412GiB
+2026-12-19T01:11:36Z,ventus-load-mosquitto-load-1,0.04%,203.5MiB / 7.412GiB
+2026-12-19T01:11:36Z,mem_available_mb,,2843
+2026-12-19T01:11:36Z,swap_used_mb,,4155
+2026-12-19T01:11:54Z,ventus-postgres-1,0.17%,901.2MiB / 7.412GiB
+2026-12-19T01:11:54Z,ventus-load-mosquitto-load-1,0.03%,204.1MiB / 7.412GiB
+2026-12-19T01:11:54Z,mem_available_mb,,2842
+2026-12-19T01:11:54Z,swap_used_mb,,4154
+2026-12-19T01:12:11Z,ventus-postgres-1,7.38%,902.3MiB / 7.412GiB
+2026-12-19T01:12:11Z,ventus-load-mosquitto-load-1,0.04%,203.8MiB / 7.412GiB
+2026-12-19T01:12:11Z,mem_available_mb,,2844
+2026-12-19T01:12:11Z,swap_used_mb,,4154
+2026-12-19T01:12:28Z,ventus-postgres-1,0.15%,902.1MiB / 7.412GiB
+2026-12-19T01:12:28Z,ventus-load-mosquitto-load-1,0.04%,203.5MiB / 7.412GiB
+2026-12-19T01:12:28Z,mem_available_mb,,2849
+2026-12-19T01:12:28Z,swap_used_mb,,4154
+2026-12-19T01:12:45Z,ventus-postgres-1,0.18%,901.9MiB / 7.412GiB
+2026-12-19T01:12:45Z,ventus-load-mosquitto-load-1,0.04%,203.8MiB / 7.412GiB
+2026-12-19T01:12:45Z,mem_available_mb,,2851
+2026-12-19T01:12:45Z,swap_used_mb,,4154
+2026-12-19T01:13:02Z,ventus-postgres-1,0.64%,902.2MiB / 7.412GiB
+2026-12-19T01:13:02Z,ventus-load-mosquitto-load-1,0.04%,203.7MiB / 7.412GiB
+2026-12-19T01:13:02Z,mem_available_mb,,2850
+2026-12-19T01:13:02Z,swap_used_mb,,4154
+2026-12-19T01:13:19Z,ventus-postgres-1,1.17%,902.6MiB / 7.412GiB
+2026-12-19T01:13:19Z,ventus-load-mosquitto-load-1,0.06%,203.8MiB / 7.412GiB
+2026-12-19T01:13:19Z,mem_available_mb,,2851
+2026-12-19T01:13:19Z,swap_used_mb,,4154
+2026-12-19T01:13:36Z,ventus-postgres-1,6.44%,902.7MiB / 7.412GiB
+2026-12-19T01:13:36Z,ventus-load-mosquitto-load-1,0.04%,203.5MiB / 7.412GiB
+2026-12-19T01:13:36Z,mem_available_mb,,2858
+2026-12-19T01:13:36Z,swap_used_mb,,4154
+2026-12-19T15:50:03Z,ventus-postgres-1,0.01%,989MiB / 7.412GiB
+2026-12-19T15:50:03Z,ventus-load-mosquitto-load-1,9.51%,202.6MiB / 7.412GiB
+2026-12-19T15:50:03Z,mem_available_mb,,2782
+2026-12-19T15:50:03Z,swap_used_mb,,4079
+2026-12-19T15:50:20Z,ventus-postgres-1,97.16%,1GiB / 7.412GiB
+2026-12-19T15:50:20Z,ventus-load-mosquitto-load-1,0.01%,201.3MiB / 7.412GiB
+2026-12-19T15:50:20Z,mem_available_mb,,2758
+2026-12-19T15:50:20Z,swap_used_mb,,4050
+2026-12-19T15:50:37Z,ventus-postgres-1,120.09%,1.043GiB / 7.412GiB
+2026-12-19T15:50:37Z,ventus-load-mosquitto-load-1,0.06%,201.4MiB / 7.412GiB
+2026-12-19T15:50:37Z,mem_available_mb,,2718
+2026-12-19T15:50:37Z,swap_used_mb,,4019
+2026-12-19T15:50:54Z,ventus-postgres-1,85.89%,1.104GiB / 7.412GiB
+2026-12-19T15:50:54Z,ventus-load-mosquitto-load-1,0.02%,202.7MiB / 7.412GiB
+2026-12-19T15:50:54Z,mem_available_mb,,2621
+2026-12-19T15:50:54Z,swap_used_mb,,3979
+2026-12-19T15:51:11Z,ventus-postgres-1,84.81%,1.171GiB / 7.412GiB
+2026-12-19T15:51:11Z,ventus-load-mosquitto-load-1,0.01%,203MiB / 7.412GiB
+2026-12-19T15:51:11Z,mem_available_mb,,2517
+2026-12-19T15:51:11Z,swap_used_mb,,3919
+2026-12-19T15:51:28Z,ventus-postgres-1,8.51%,1.186GiB / 7.412GiB
+2026-12-19T15:51:28Z,ventus-load-mosquitto-load-1,0.04%,201.4MiB / 7.412GiB
+2026-12-19T15:51:28Z,mem_available_mb,,2530
+2026-12-19T15:51:28Z,swap_used_mb,,3901
+2026-12-19T15:51:45Z,ventus-postgres-1,2.02%,1.186GiB / 7.412GiB
+2026-12-19T15:51:45Z,ventus-load-mosquitto-load-1,0.03%,201.2MiB / 7.412GiB
+2026-12-19T15:51:45Z,mem_available_mb,,2569
+2026-12-19T15:51:45Z,swap_used_mb,,3901
+2026-12-19T15:52:02Z,ventus-postgres-1,1.30%,1.186GiB / 7.412GiB
+2026-12-19T15:52:02Z,ventus-load-mosquitto-load-1,0.04%,201.2MiB / 7.412GiB
+2026-12-19T15:52:02Z,mem_available_mb,,2541
+2026-12-19T15:52:02Z,swap_used_mb,,3901
+2026-12-19T15:52:19Z,ventus-postgres-1,12.49%,1.186GiB / 7.412GiB
+2026-12-19T15:52:19Z,ventus-load-mosquitto-load-1,0.04%,202.2MiB / 7.412GiB
+2026-12-19T15:52:19Z,mem_available_mb,,2543
+2026-12-19T15:52:19Z,swap_used_mb,,3901
+2026-12-19T15:52:36Z,ventus-postgres-1,0.44%,1.185GiB / 7.412GiB
+2026-12-19T15:52:36Z,ventus-load-mosquitto-load-1,0.04%,201.2MiB / 7.412GiB
+2026-12-19T15:52:36Z,mem_available_mb,,2583
+2026-12-19T15:52:36Z,swap_used_mb,,3901
+2026-12-19T15:52:53Z,ventus-postgres-1,2.17%,1.185GiB / 7.412GiB
+2026-12-19T15:52:53Z,ventus-load-mosquitto-load-1,0.06%,201.4MiB / 7.412GiB
+2026-12-19T15:52:53Z,mem_available_mb,,2576
+2026-12-19T15:52:53Z,swap_used_mb,,3901
+2026-12-19T15:53:10Z,ventus-postgres-1,6.89%,1.185GiB / 7.412GiB
+2026-12-19T15:53:10Z,ventus-load-mosquitto-load-1,0.04%,201.2MiB / 7.412GiB
+2026-12-19T15:53:10Z,mem_available_mb,,2557
+2026-12-19T15:53:10Z,swap_used_mb,,3901
+2026-12-19T15:53:27Z,ventus-postgres-1,1.44%,1.186GiB / 7.412GiB
+2026-12-19T15:53:27Z,ventus-load-mosquitto-load-1,0.03%,201.1MiB / 7.412GiB
+2026-12-19T15:53:27Z,mem_available_mb,,2579
+2026-12-19T15:53:27Z,swap_used_mb,,3900
+2026-12-19T15:53:44Z,ventus-postgres-1,2.38%,1.193GiB / 7.412GiB
+2026-12-19T15:53:44Z,ventus-load-mosquitto-load-1,0.03%,201.1MiB / 7.412GiB
+2026-12-19T15:53:44Z,mem_available_mb,,2577
+2026-12-19T15:53:44Z,swap_used_mb,,3900
+2026-12-19T15:54:01Z,ventus-postgres-1,1.80%,1.186GiB / 7.412GiB
+2026-12-19T15:54:01Z,ventus-load-mosquitto-load-1,0.03%,201.1MiB / 7.412GiB
+2026-12-19T15:54:01Z,mem_available_mb,,2574
+2026-12-19T15:54:01Z,swap_used_mb,,3900
+2026-12-19T15:54:18Z,ventus-postgres-1,0.08%,1.186GiB / 7.412GiB
+2026-12-19T15:54:18Z,ventus-load-mosquitto-load-1,0.04%,201.1MiB / 7.412GiB
+2026-12-19T15:54:18Z,mem_available_mb,,2569
+2026-12-19T15:54:18Z,swap_used_mb,,3900
+2026-12-19T15:54:35Z,ventus-postgres-1,8.40%,1.187GiB / 7.412GiB
+2026-12-19T15:54:35Z,ventus-load-mosquitto-load-1,0.04%,201.3MiB / 7.412GiB
+2026-12-19T15:54:35Z,mem_available_mb,,2574
+2026-12-19T15:54:35Z,swap_used_mb,,3900
+2026-12-19T15:54:52Z,ventus-postgres-1,3.35%,1.187GiB / 7.412GiB
+2026-12-19T15:54:52Z,ventus-load-mosquitto-load-1,0.06%,201.4MiB / 7.412GiB
+2026-12-19T15:54:52Z,mem_available_mb,,2544
+2026-12-19T15:54:52Z,swap_used_mb,,3900
+2026-12-19T15:55:09Z,ventus-postgres-1,0.32%,1.186GiB / 7.412GiB
+2026-12-19T15:55:09Z,ventus-load-mosquitto-load-1,0.04%,201.1MiB / 7.412GiB
+2026-12-19T15:55:09Z,mem_available_mb,,2526
+2026-12-19T15:55:09Z,swap_used_mb,,3900
+2026-12-19T15:55:26Z,ventus-postgres-1,6.54%,1.187GiB / 7.412GiB
+2026-12-19T15:55:26Z,ventus-load-mosquitto-load-1,7.67%,201.7MiB / 7.412GiB
+2026-12-19T15:55:26Z,mem_available_mb,,2538
+2026-12-19T15:55:26Z,swap_used_mb,,3900
+2026-12-19T15:55:44Z,ventus-postgres-1,0.28%,1.187GiB / 7.412GiB
+2026-12-19T15:55:44Z,ventus-load-mosquitto-load-1,0.04%,201.1MiB / 7.412GiB
+2026-12-19T15:55:44Z,mem_available_mb,,2534
+2026-12-19T15:55:44Z,swap_used_mb,,3900
+2026-12-19T15:56:01Z,ventus-postgres-1,0.00%,1.187GiB / 7.412GiB
+2026-12-19T15:56:01Z,ventus-load-mosquitto-load-1,0.04%,201.1MiB / 7.412GiB
+2026-12-19T15:56:01Z,mem_available_mb,,2537
+2026-12-19T15:56:01Z,swap_used_mb,,3900
+2026-12-19T15:56:18Z,ventus-postgres-1,0.99%,1.187GiB / 7.412GiB
+2026-12-19T15:56:18Z,ventus-load-mosquitto-load-1,0.04%,201.1MiB / 7.412GiB
+2026-12-19T15:56:18Z,mem_available_mb,,2566
+2026-12-19T15:56:18Z,swap_used_mb,,3900
+2026-12-19T15:56:35Z,ventus-postgres-1,0.53%,1.187GiB / 7.412GiB
+2026-12-19T15:56:35Z,ventus-load-mosquitto-load-1,0.03%,201.1MiB / 7.412GiB
+2026-12-19T15:56:35Z,mem_available_mb,,2278
+2026-12-19T15:56:35Z,swap_used_mb,,3900
+2026-12-19T15:56:52Z,ventus-postgres-1,0.64%,1.188GiB / 7.412GiB
+2026-12-19T15:56:52Z,ventus-load-mosquitto-load-1,0.04%,201.1MiB / 7.412GiB
+2026-12-19T15:56:52Z,mem_available_mb,,2316
+2026-12-19T15:56:52Z,swap_used_mb,,3899
+2026-12-19T15:57:09Z,ventus-postgres-1,0.03%,1.187GiB / 7.412GiB
+2026-12-19T15:57:09Z,ventus-load-mosquitto-load-1,0.05%,201.1MiB / 7.412GiB
+2026-12-19T15:57:09Z,mem_available_mb,,2330
+2026-12-19T15:57:09Z,swap_used_mb,,3899
+2026-12-19T15:57:26Z,ventus-postgres-1,0.00%,1.187GiB / 7.412GiB
+2026-12-19T15:57:26Z,ventus-load-mosquitto-load-1,0.04%,201.4MiB / 7.412GiB
+2026-12-19T15:57:26Z,mem_available_mb,,2347
+2026-12-19T15:57:26Z,swap_used_mb,,3899
+2026-12-19T15:57:43Z,ventus-postgres-1,5.88%,1.188GiB / 7.412GiB
+2026-12-19T15:57:43Z,ventus-load-mosquitto-load-1,0.03%,201.1MiB / 7.412GiB
+2026-12-19T15:57:43Z,mem_available_mb,,2366
+2026-12-19T15:57:43Z,swap_used_mb,,3899
+2026-12-19T15:58:00Z,ventus-postgres-1,0.03%,1.187GiB / 7.412GiB
+2026-12-19T15:58:00Z,ventus-load-mosquitto-load-1,0.04%,201.1MiB / 7.412GiB
+2026-12-19T15:58:00Z,mem_available_mb,,2372
+2026-12-19T15:58:00Z,swap_used_mb,,3898
+2026-12-19T15:58:17Z,ventus-postgres-1,1.02%,1.187GiB / 7.412GiB
+2026-12-19T15:58:17Z,ventus-load-mosquitto-load-1,0.03%,201.1MiB / 7.412GiB
+2026-12-19T15:58:17Z,mem_available_mb,,2366
+2026-12-19T15:58:17Z,swap_used_mb,,3898
+2026-12-19T15:58:34Z,ventus-postgres-1,1.16%,1.188GiB / 7.412GiB
+2026-12-19T15:58:34Z,ventus-load-mosquitto-load-1,6.64%,201.8MiB / 7.412GiB
+2026-12-19T15:58:34Z,mem_available_mb,,2376
+2026-12-19T15:58:34Z,swap_used_mb,,3898
+2026-12-19T15:58:51Z,ventus-postgres-1,1.67%,1.188GiB / 7.412GiB
+2026-12-19T15:58:51Z,ventus-load-mosquitto-load-1,0.04%,201.1MiB / 7.412GiB
+2026-12-19T15:58:51Z,mem_available_mb,,2361
+2026-12-19T15:58:51Z,swap_used_mb,,3897
+2026-12-19T15:59:08Z,ventus-postgres-1,0.00%,1.187GiB / 7.412GiB
+2026-12-19T15:59:08Z,ventus-load-mosquitto-load-1,0.04%,201.1MiB / 7.412GiB
+2026-12-19T15:59:08Z,mem_available_mb,,2373
+2026-12-19T15:59:08Z,swap_used_mb,,3897
+2026-12-19T15:59:25Z,ventus-postgres-1,6.61%,1.188GiB / 7.412GiB
+2026-12-19T15:59:25Z,ventus-load-mosquitto-load-1,0.03%,201.4MiB / 7.412GiB
+2026-12-19T15:59:25Z,mem_available_mb,,2379
+2026-12-19T15:59:25Z,swap_used_mb,,3897
+2026-12-19T15:59:42Z,ventus-postgres-1,0.02%,1.188GiB / 7.412GiB
+2026-12-19T15:59:42Z,ventus-load-mosquitto-load-1,0.04%,201.5MiB / 7.412GiB
+2026-12-19T15:59:42Z,mem_available_mb,,2384
+2026-12-19T15:59:42Z,swap_used_mb,,3897
+2026-12-19T15:59:59Z,ventus-postgres-1,1.06%,1.244GiB / 7.412GiB
+2026-12-19T15:59:59Z,ventus-load-mosquitto-load-1,0.06%,201.1MiB / 7.412GiB
+2026-12-19T15:59:59Z,mem_available_mb,,2302
+2026-12-19T15:59:59Z,swap_used_mb,,3842
+2026-12-19T16:00:16Z,ventus-postgres-1,0.03%,1.243GiB / 7.412GiB
+2026-12-19T16:00:16Z,ventus-load-mosquitto-load-1,0.03%,201.1MiB / 7.412GiB
+2026-12-19T16:00:16Z,mem_available_mb,,2318
+2026-12-19T16:00:16Z,swap_used_mb,,3842
+2026-12-19T16:00:33Z,ventus-postgres-1,1.21%,1.237GiB / 7.412GiB
+2026-12-19T16:00:33Z,ventus-load-mosquitto-load-1,0.03%,201.1MiB / 7.412GiB
+2026-12-19T16:00:33Z,mem_available_mb,,2339
+2026-12-19T16:00:33Z,swap_used_mb,,3842
+2026-12-19T16:00:50Z,ventus-postgres-1,1.12%,1.234GiB / 7.412GiB
+2026-12-19T16:00:50Z,ventus-load-mosquitto-load-1,0.04%,201.3MiB / 7.412GiB
+2026-12-19T16:00:50Z,mem_available_mb,,2317
+2026-12-19T16:00:50Z,swap_used_mb,,3841
+2026-12-19T16:01:07Z,ventus-postgres-1,0.03%,1.234GiB / 7.412GiB
+2026-12-19T16:01:07Z,ventus-load-mosquitto-load-1,0.04%,201.2MiB / 7.412GiB
+2026-12-19T16:01:07Z,mem_available_mb,,2329
+2026-12-19T16:01:07Z,swap_used_mb,,3841
+2026-12-19T16:01:24Z,ventus-postgres-1,0.22%,1.234GiB / 7.412GiB
+2026-12-19T16:01:24Z,ventus-load-mosquitto-load-1,0.03%,201.4MiB / 7.412GiB
+2026-12-19T16:01:24Z,mem_available_mb,,2338
+2026-12-19T16:01:24Z,swap_used_mb,,3841
+2026-12-19T16:01:41Z,ventus-postgres-1,0.24%,1.234GiB / 7.412GiB
+2026-12-19T16:01:41Z,ventus-load-mosquitto-load-1,0.04%,201.2MiB / 7.412GiB
+2026-12-19T16:01:41Z,mem_available_mb,,2340
+2026-12-19T16:01:41Z,swap_used_mb,,3841
+2026-12-19T16:01:58Z,ventus-postgres-1,1.99%,1.235GiB / 7.412GiB
+2026-12-19T16:01:58Z,ventus-load-mosquitto-load-1,0.03%,201.2MiB / 7.412GiB
+2026-12-19T16:01:58Z,mem_available_mb,,2180
+2026-12-19T16:01:58Z,swap_used_mb,,3840
+2026-12-19T16:02:15Z,ventus-postgres-1,2.21%,1.235GiB / 7.412GiB
+2026-12-19T16:02:15Z,ventus-load-mosquitto-load-1,0.05%,201.2MiB / 7.412GiB
+2026-12-19T16:02:15Z,mem_available_mb,,2193
+2026-12-19T16:02:15Z,swap_used_mb,,3840
+2026-12-19T16:02:32Z,ventus-postgres-1,7.58%,1.236GiB / 7.412GiB
+2026-12-19T16:02:32Z,ventus-load-mosquitto-load-1,0.05%,201.2MiB / 7.412GiB
+2026-12-19T16:02:32Z,mem_available_mb,,2199
+2026-12-19T16:02:32Z,swap_used_mb,,3840
+2026-12-19T16:02:49Z,ventus-postgres-1,1.32%,1.236GiB / 7.412GiB
+2026-12-19T16:02:49Z,ventus-load-mosquitto-load-1,0.07%,201.3MiB / 7.412GiB
+2026-12-19T16:02:49Z,mem_available_mb,,2196
+2026-12-19T16:02:49Z,swap_used_mb,,3840
+2026-12-19T16:03:06Z,ventus-postgres-1,0.25%,1.235GiB / 7.412GiB
+2026-12-19T16:03:06Z,ventus-load-mosquitto-load-1,0.04%,201.2MiB / 7.412GiB
+2026-12-19T16:03:06Z,mem_available_mb,,2226
+2026-12-19T16:03:06Z,swap_used_mb,,3840
+2026-12-19T16:03:23Z,ventus-postgres-1,0.57%,1.236GiB / 7.412GiB
+2026-12-19T16:03:23Z,ventus-load-mosquitto-load-1,0.04%,201.5MiB / 7.412GiB
+2026-12-19T16:03:23Z,mem_available_mb,,2234
+2026-12-19T16:03:23Z,swap_used_mb,,3840
+2026-12-19T16:03:40Z,ventus-postgres-1,0.29%,1.236GiB / 7.412GiB
+2026-12-19T16:03:40Z,ventus-load-mosquitto-load-1,0.04%,201.2MiB / 7.412GiB
+2026-12-19T16:03:40Z,mem_available_mb,,2232
+2026-12-19T16:03:40Z,swap_used_mb,,3840
+2026-12-19T16:03:57Z,ventus-postgres-1,2.54%,1.236GiB / 7.412GiB
+2026-12-19T16:03:57Z,ventus-load-mosquitto-load-1,0.05%,201.5MiB / 7.412GiB
+2026-12-19T16:03:57Z,mem_available_mb,,2217
+2026-12-19T16:03:57Z,swap_used_mb,,3840
+2026-12-19T16:04:14Z,ventus-postgres-1,7.74%,1.236GiB / 7.412GiB
+2026-12-19T16:04:14Z,ventus-load-mosquitto-load-1,0.06%,201.2MiB / 7.412GiB
+2026-12-19T16:04:14Z,mem_available_mb,,2222
+2026-12-19T16:04:14Z,swap_used_mb,,3840
+2026-12-19T16:04:31Z,ventus-postgres-1,3.21%,1.237GiB / 7.412GiB
+2026-12-19T16:04:31Z,ventus-load-mosquitto-load-1,0.05%,201.5MiB / 7.412GiB
+2026-12-19T16:04:31Z,mem_available_mb,,2229
+2026-12-19T16:04:31Z,swap_used_mb,,3840
+2026-12-19T16:04:48Z,ventus-postgres-1,0.25%,1.236GiB / 7.412GiB
+2026-12-19T16:04:48Z,ventus-load-mosquitto-load-1,4.99%,201.7MiB / 7.412GiB
+2026-12-19T16:04:48Z,mem_available_mb,,2210
+2026-12-19T16:04:48Z,swap_used_mb,,3839
+2026-12-19T16:05:06Z,ventus-postgres-1,2.19%,1.237GiB / 7.412GiB
+2026-12-19T16:05:06Z,ventus-load-mosquitto-load-1,0.04%,201.2MiB / 7.412GiB
+2026-12-19T16:05:06Z,mem_available_mb,,2220
+2026-12-19T16:05:06Z,swap_used_mb,,3839
+2026-12-19T16:05:23Z,ventus-postgres-1,0.23%,1.236GiB / 7.412GiB
+2026-12-19T16:05:23Z,ventus-load-mosquitto-load-1,0.03%,201.2MiB / 7.412GiB
+2026-12-19T16:05:23Z,mem_available_mb,,2212
+2026-12-19T16:05:23Z,swap_used_mb,,3839
+2026-12-19T16:05:40Z,ventus-postgres-1,1.14%,1.235GiB / 7.412GiB
+2026-12-19T16:05:40Z,ventus-load-mosquitto-load-1,0.04%,201.2MiB / 7.412GiB
+2026-12-19T16:05:40Z,mem_available_mb,,2226
+2026-12-19T16:05:40Z,swap_used_mb,,3839
+2026-12-19T16:05:57Z,ventus-postgres-1,6.53%,1.236GiB / 7.412GiB
+2026-12-19T16:05:57Z,ventus-load-mosquitto-load-1,0.03%,201.2MiB / 7.412GiB
+2026-12-19T16:05:57Z,mem_available_mb,,2209
+2026-12-19T16:05:57Z,swap_used_mb,,3839
+2026-12-19T16:06:14Z,ventus-postgres-1,2.50%,1.236GiB / 7.412GiB
+2026-12-19T16:06:14Z,ventus-load-mosquitto-load-1,0.03%,201.2MiB / 7.412GiB
+2026-12-19T16:06:14Z,mem_available_mb,,2234
+2026-12-19T16:06:14Z,swap_used_mb,,3839
+2026-12-19T16:06:31Z,ventus-postgres-1,8.05%,1.236GiB / 7.412GiB
+2026-12-19T16:06:31Z,ventus-load-mosquitto-load-1,0.04%,201.2MiB / 7.412GiB
+2026-12-19T16:06:31Z,mem_available_mb,,2238
+2026-12-19T16:06:31Z,swap_used_mb,,3839
+2026-12-19T16:06:48Z,ventus-postgres-1,0.63%,1.231GiB / 7.412GiB
+2026-12-19T16:06:48Z,ventus-load-mosquitto-load-1,0.03%,201.2MiB / 7.412GiB
+2026-12-19T16:06:48Z,mem_available_mb,,2229
+2026-12-19T16:06:48Z,swap_used_mb,,3838
+2026-12-19T16:07:05Z,ventus-postgres-1,1.08%,1.231GiB / 7.412GiB
+2026-12-19T16:07:05Z,ventus-load-mosquitto-load-1,0.03%,201.2MiB / 7.412GiB
+2026-12-19T16:07:05Z,mem_available_mb,,2219
+2026-12-19T16:07:05Z,swap_used_mb,,3838
+2026-12-19T16:07:22Z,ventus-postgres-1,6.38%,1.231GiB / 7.412GiB
+2026-12-19T16:07:22Z,ventus-load-mosquitto-load-1,0.04%,201.2MiB / 7.412GiB
+2026-12-19T16:07:22Z,mem_available_mb,,2207
+2026-12-19T16:07:22Z,swap_used_mb,,3838
+2026-12-19T16:07:39Z,ventus-postgres-1,0.76%,1.231GiB / 7.412GiB
+2026-12-19T16:07:39Z,ventus-load-mosquitto-load-1,0.07%,201.2MiB / 7.412GiB
+2026-12-19T16:07:39Z,mem_available_mb,,2084
+2026-12-19T16:07:39Z,swap_used_mb,,3838
+2026-12-19T16:07:56Z,ventus-postgres-1,0.13%,1.236GiB / 7.412GiB
+2026-12-19T16:07:56Z,ventus-load-mosquitto-load-1,2.13%,207.3MiB / 7.412GiB
+2026-12-19T16:07:56Z,mem_available_mb,,2170
+2026-12-19T16:07:56Z,swap_used_mb,,3835
+2026-12-19T16:08:13Z,ventus-postgres-1,0.65%,1.235GiB / 7.412GiB
+2026-12-19T16:08:13Z,ventus-load-mosquitto-load-1,1.69%,207.1MiB / 7.412GiB
+2026-12-19T16:08:13Z,mem_available_mb,,2860
+2026-12-19T16:08:13Z,swap_used_mb,,3835
+2026-12-19T16:08:30Z,ventus-postgres-1,100.15%,1.253GiB / 7.412GiB
+2026-12-19T16:08:30Z,ventus-load-mosquitto-load-1,0.01%,206.1MiB / 7.412GiB
+2026-12-19T16:08:30Z,mem_available_mb,,2677
+2026-12-19T16:08:30Z,swap_used_mb,,3834
+2026-12-19T16:08:47Z,ventus-postgres-1,5.97%,1.245GiB / 7.412GiB
+2026-12-19T16:08:47Z,ventus-load-mosquitto-load-1,0.02%,206.1MiB / 7.412GiB
+2026-12-19T16:08:47Z,mem_available_mb,,2216
+2026-12-19T16:08:47Z,swap_used_mb,,3834
+2026-12-19T16:09:04Z,ventus-postgres-1,0.11%,1.254GiB / 7.412GiB
+2026-12-19T16:09:04Z,ventus-load-mosquitto-load-1,17.09%,215.9MiB / 7.412GiB
+2026-12-19T16:09:04Z,mem_available_mb,,2147
+2026-12-19T16:09:04Z,swap_used_mb,,3828
+2026-12-19T16:09:21Z,ventus-postgres-1,2.08%,1.254GiB / 7.412GiB
+2026-12-19T16:09:21Z,ventus-load-mosquitto-load-1,12.11%,243.6MiB / 7.412GiB
+2026-12-19T16:09:21Z,mem_available_mb,,2117
+2026-12-19T16:09:21Z,swap_used_mb,,3828
+2026-12-19T16:09:38Z,ventus-postgres-1,0.71%,1.254GiB / 7.412GiB
+2026-12-19T16:09:38Z,ventus-load-mosquitto-load-1,6.51%,255.6MiB / 7.412GiB
+2026-12-19T16:09:38Z,mem_available_mb,,2115
+2026-12-19T16:09:38Z,swap_used_mb,,3828
+2026-12-19T16:09:56Z,ventus-postgres-1,2.12%,1.253GiB / 7.412GiB
+2026-12-19T16:09:56Z,ventus-load-mosquitto-load-1,0.05%,255.2MiB / 7.412GiB
+2026-12-19T16:09:56Z,mem_available_mb,,2145
+2026-12-19T16:09:56Z,swap_used_mb,,3827
+2026-12-19T16:10:13Z,ventus-postgres-1,11.44%,1.254GiB / 7.412GiB
+2026-12-19T16:10:13Z,ventus-load-mosquitto-load-1,0.06%,255.6MiB / 7.412GiB
+2026-12-19T16:10:13Z,mem_available_mb,,2134
+2026-12-19T16:10:13Z,swap_used_mb,,3827
+2026-12-19T16:10:30Z,ventus-postgres-1,8.59%,1.254GiB / 7.412GiB
+2026-12-19T16:10:30Z,ventus-load-mosquitto-load-1,0.04%,255.3MiB / 7.412GiB
+2026-12-19T16:10:30Z,mem_available_mb,,2177
+2026-12-19T16:10:30Z,swap_used_mb,,3827
+2026-12-19T16:10:47Z,ventus-postgres-1,0.04%,1.254GiB / 7.412GiB
+2026-12-19T16:10:47Z,ventus-load-mosquitto-load-1,0.04%,255.6MiB / 7.412GiB
+2026-12-19T16:10:47Z,mem_available_mb,,2129
+2026-12-19T16:10:47Z,swap_used_mb,,3827
+2026-12-19T16:11:04Z,ventus-postgres-1,10.15%,1.254GiB / 7.412GiB
+2026-12-19T16:11:04Z,ventus-load-mosquitto-load-1,1.66%,256.3MiB / 7.412GiB
+2026-12-19T16:11:04Z,mem_available_mb,,2122
+2026-12-19T16:11:04Z,swap_used_mb,,3826
+2026-12-19T16:11:21Z,ventus-postgres-1,2.25%,1.255GiB / 7.412GiB
+2026-12-19T16:11:21Z,ventus-load-mosquitto-load-1,0.03%,255.5MiB / 7.412GiB
+2026-12-19T16:11:21Z,mem_available_mb,,2122
+2026-12-19T16:11:21Z,swap_used_mb,,3826
+2026-12-19T16:11:38Z,ventus-postgres-1,0.20%,1.255GiB / 7.412GiB
+2026-12-19T16:11:38Z,ventus-load-mosquitto-load-1,0.02%,255.8MiB / 7.412GiB
+2026-12-19T16:11:38Z,mem_available_mb,,2133
+2026-12-19T16:11:38Z,swap_used_mb,,3826
+2026-12-19T16:11:55Z,ventus-postgres-1,1.59%,1.255GiB / 7.412GiB
+2026-12-19T16:11:55Z,ventus-load-mosquitto-load-1,0.05%,255.5MiB / 7.412GiB
+2026-12-19T16:11:55Z,mem_available_mb,,2107
+2026-12-19T16:11:55Z,swap_used_mb,,3826
+2026-12-19T16:12:12Z,ventus-postgres-1,8.21%,1.255GiB / 7.412GiB
+2026-12-19T16:12:12Z,ventus-load-mosquitto-load-1,0.06%,255.9MiB / 7.412GiB
+2026-12-19T16:12:12Z,mem_available_mb,,2116
+2026-12-19T16:12:12Z,swap_used_mb,,3826
+2026-12-19T16:12:29Z,ventus-postgres-1,2.41%,1.254GiB / 7.412GiB
+2026-12-19T16:12:29Z,ventus-load-mosquitto-load-1,0.06%,255.7MiB / 7.412GiB
+2026-12-19T16:12:29Z,mem_available_mb,,2117
+2026-12-19T16:12:29Z,swap_used_mb,,3826
+2026-12-19T16:12:46Z,ventus-postgres-1,7.65%,1.256GiB / 7.412GiB
+2026-12-19T16:12:46Z,ventus-load-mosquitto-load-1,0.05%,255.9MiB / 7.412GiB
+2026-12-19T16:12:46Z,mem_available_mb,,2146
+2026-12-19T16:12:46Z,swap_used_mb,,3826
+2026-12-19T16:13:03Z,ventus-postgres-1,7.09%,1.255GiB / 7.412GiB
+2026-12-19T16:13:03Z,ventus-load-mosquitto-load-1,0.05%,255.9MiB / 7.412GiB
+2026-12-19T16:13:03Z,mem_available_mb,,2110
+2026-12-19T16:13:03Z,swap_used_mb,,3826
+2026-12-19T16:13:20Z,ventus-postgres-1,2.24%,1.256GiB / 7.412GiB
+2026-12-19T16:13:20Z,ventus-load-mosquitto-load-1,0.05%,255.8MiB / 7.412GiB
+2026-12-19T16:13:20Z,mem_available_mb,,2124
+2026-12-19T16:13:20Z,swap_used_mb,,3825
+2026-12-19T16:13:38Z,ventus-postgres-1,8.33%,1.256GiB / 7.412GiB
+2026-12-19T16:13:38Z,ventus-load-mosquitto-load-1,0.04%,256MiB / 7.412GiB
+2026-12-19T16:13:38Z,mem_available_mb,,2103
+2026-12-19T16:13:38Z,swap_used_mb,,3813
+2026-12-19T16:13:55Z,ventus-postgres-1,1.68%,1.253GiB / 7.412GiB
+2026-12-19T16:13:55Z,ventus-load-mosquitto-load-1,0.04%,255.8MiB / 7.412GiB
+2026-12-19T16:13:55Z,mem_available_mb,,2016
+2026-12-19T16:13:55Z,swap_used_mb,,3815
+2026-12-19T16:14:12Z,ventus-postgres-1,3.80%,1.254GiB / 7.412GiB
+2026-12-19T16:14:12Z,ventus-load-mosquitto-load-1,0.04%,256.4MiB / 7.412GiB
+2026-12-19T16:14:12Z,mem_available_mb,,2010
+2026-12-19T16:14:12Z,swap_used_mb,,3815
+2026-12-19T16:14:29Z,ventus-postgres-1,11.43%,1.254GiB / 7.412GiB
+2026-12-19T16:14:29Z,ventus-load-mosquitto-load-1,0.07%,255.9MiB / 7.412GiB
+2026-12-19T16:14:29Z,mem_available_mb,,2006
+2026-12-19T16:14:29Z,swap_used_mb,,3815
+2026-12-19T16:14:46Z,ventus-postgres-1,0.71%,1.253GiB / 7.412GiB
+2026-12-19T16:14:46Z,ventus-load-mosquitto-load-1,0.05%,256.1MiB / 7.412GiB
+2026-12-19T16:14:46Z,mem_available_mb,,2117
+2026-12-19T16:14:46Z,swap_used_mb,,3814
+2026-12-19T16:15:03Z,ventus-postgres-1,2.19%,1.253GiB / 7.412GiB
+2026-12-19T16:15:03Z,ventus-load-mosquitto-load-1,0.04%,255.9MiB / 7.412GiB
+2026-12-19T16:15:03Z,mem_available_mb,,2120
+2026-12-19T16:15:03Z,swap_used_mb,,3814
+2026-12-19T16:15:20Z,ventus-postgres-1,0.27%,1.253GiB / 7.412GiB
+2026-12-19T16:15:20Z,ventus-load-mosquitto-load-1,0.03%,256MiB / 7.412GiB
+2026-12-19T16:15:20Z,mem_available_mb,,2124
+2026-12-19T16:15:20Z,swap_used_mb,,3814
+2026-12-19T16:15:37Z,ventus-postgres-1,2.36%,1.254GiB / 7.412GiB
+2026-12-19T16:15:37Z,ventus-load-mosquitto-load-1,0.04%,256MiB / 7.412GiB
+2026-12-19T16:15:37Z,mem_available_mb,,2126
+2026-12-19T16:15:37Z,swap_used_mb,,3814
+2026-12-19T16:15:54Z,ventus-postgres-1,0.02%,1.254GiB / 7.412GiB
+2026-12-19T16:15:54Z,ventus-load-mosquitto-load-1,0.04%,256MiB / 7.412GiB
+2026-12-19T16:15:54Z,mem_available_mb,,2151
+2026-12-19T16:15:54Z,swap_used_mb,,3814
+2026-12-19T16:16:11Z,ventus-postgres-1,2.50%,1.254GiB / 7.412GiB
+2026-12-19T16:16:11Z,ventus-load-mosquitto-load-1,0.05%,256MiB / 7.412GiB
+2026-12-19T16:16:11Z,mem_available_mb,,2166
+2026-12-19T16:16:11Z,swap_used_mb,,3814
+2026-12-19T16:16:28Z,ventus-postgres-1,0.21%,1.254GiB / 7.412GiB
+2026-12-19T16:16:28Z,ventus-load-mosquitto-load-1,0.05%,256.2MiB / 7.412GiB
+2026-12-19T16:16:28Z,mem_available_mb,,2152
+2026-12-19T16:16:28Z,swap_used_mb,,3814
+2026-12-19T16:16:45Z,ventus-postgres-1,9.07%,1.254GiB / 7.412GiB
+2026-12-19T16:16:45Z,ventus-load-mosquitto-load-1,0.04%,256.2MiB / 7.412GiB
+2026-12-19T16:16:45Z,mem_available_mb,,2153
+2026-12-19T16:16:45Z,swap_used_mb,,3814
+2026-12-19T16:17:02Z,ventus-postgres-1,2.17%,1.254GiB / 7.412GiB
+2026-12-19T16:17:02Z,ventus-load-mosquitto-load-1,0.05%,256.2MiB / 7.412GiB
+2026-12-19T16:17:02Z,mem_available_mb,,2159
+2026-12-19T16:17:02Z,swap_used_mb,,3814
+2026-12-19T16:17:20Z,ventus-postgres-1,2.33%,1.254GiB / 7.412GiB
+2026-12-19T16:17:20Z,ventus-load-mosquitto-load-1,0.05%,256.8MiB / 7.412GiB
+2026-12-19T16:17:20Z,mem_available_mb,,2149
+2026-12-19T16:17:20Z,swap_used_mb,,3814
+2026-12-19T16:17:37Z,ventus-postgres-1,6.55%,1.254GiB / 7.412GiB
+2026-12-19T16:17:37Z,ventus-load-mosquitto-load-1,0.04%,256.3MiB / 7.412GiB
+2026-12-19T16:17:37Z,mem_available_mb,,2160
+2026-12-19T16:17:37Z,swap_used_mb,,3814
+2026-12-19T16:17:54Z,ventus-postgres-1,2.39%,1.254GiB / 7.412GiB
+2026-12-19T16:17:54Z,ventus-load-mosquitto-load-1,0.04%,256.3MiB / 7.412GiB
+2026-12-19T16:17:54Z,mem_available_mb,,2158
+2026-12-19T16:17:54Z,swap_used_mb,,3814
+2026-12-19T16:18:11Z,ventus-postgres-1,0.02%,1.254GiB / 7.412GiB
+2026-12-19T16:18:11Z,ventus-load-mosquitto-load-1,0.04%,256.3MiB / 7.412GiB
+2026-12-19T16:18:11Z,mem_available_mb,,2157
+2026-12-19T16:18:11Z,swap_used_mb,,3813
+2026-12-19T16:18:28Z,ventus-postgres-1,1.62%,1.255GiB / 7.412GiB
+2026-12-19T16:18:28Z,ventus-load-mosquitto-load-1,0.05%,256.4MiB / 7.412GiB
+2026-12-19T16:18:28Z,mem_available_mb,,2158
+2026-12-19T16:18:28Z,swap_used_mb,,3813
+2026-12-19T16:18:45Z,ventus-postgres-1,0.77%,1.256GiB / 7.412GiB
+2026-12-19T16:18:45Z,ventus-load-mosquitto-load-1,0.04%,256.4MiB / 7.412GiB
+2026-12-19T16:18:45Z,mem_available_mb,,2161
+2026-12-19T16:18:45Z,swap_used_mb,,3813
+2026-12-19T16:19:02Z,ventus-postgres-1,3.13%,1.255GiB / 7.412GiB
+2026-12-19T16:19:02Z,ventus-load-mosquitto-load-1,0.06%,256.7MiB / 7.412GiB
+2026-12-19T16:19:02Z,mem_available_mb,,2159
+2026-12-19T16:19:02Z,swap_used_mb,,3813
+2026-12-19T16:19:19Z,ventus-postgres-1,15.06%,1.255GiB / 7.412GiB
+2026-12-19T16:19:19Z,ventus-load-mosquitto-load-1,0.07%,256.4MiB / 7.412GiB
+2026-12-19T16:19:19Z,mem_available_mb,,2155
+2026-12-19T16:19:19Z,swap_used_mb,,3813
+2026-12-19T16:19:36Z,ventus-postgres-1,0.00%,1.255GiB / 7.412GiB
+2026-12-19T16:19:36Z,ventus-load-mosquitto-load-1,0.07%,256.8MiB / 7.412GiB
+2026-12-19T16:19:36Z,mem_available_mb,,2155
+2026-12-19T16:19:36Z,swap_used_mb,,3813
+2026-12-19T16:19:53Z,ventus-postgres-1,8.34%,1.256GiB / 7.412GiB
+2026-12-19T16:19:53Z,ventus-load-mosquitto-load-1,0.04%,256.5MiB / 7.412GiB
+2026-12-19T16:19:53Z,mem_available_mb,,2154
+2026-12-19T16:19:53Z,swap_used_mb,,3812
+2026-12-19T16:20:10Z,ventus-postgres-1,0.01%,1.255GiB / 7.412GiB
+2026-12-19T16:20:10Z,ventus-load-mosquitto-load-1,0.04%,256.5MiB / 7.412GiB
+2026-12-19T16:20:10Z,mem_available_mb,,2163
+2026-12-19T16:20:10Z,swap_used_mb,,3812
+2026-12-19T16:20:27Z,ventus-postgres-1,2.60%,1.256GiB / 7.412GiB
+2026-12-19T16:20:27Z,ventus-load-mosquitto-load-1,0.04%,256.6MiB / 7.412GiB
+2026-12-19T16:20:27Z,mem_available_mb,,2158
+2026-12-19T16:20:27Z,swap_used_mb,,3812
+2026-12-19T16:20:45Z,ventus-postgres-1,7.94%,1.256GiB / 7.412GiB
+2026-12-19T16:20:45Z,ventus-load-mosquitto-load-1,0.05%,256.9MiB / 7.412GiB
+2026-12-19T16:20:45Z,mem_available_mb,,2141
+2026-12-19T16:20:45Z,swap_used_mb,,3812
+2026-12-19T16:21:02Z,ventus-postgres-1,0.00%,1.255GiB / 7.412GiB
+2026-12-19T16:21:02Z,ventus-load-mosquitto-load-1,0.06%,256.6MiB / 7.412GiB
+2026-12-19T16:21:02Z,mem_available_mb,,2158
+2026-12-19T16:21:02Z,swap_used_mb,,3812
+2026-12-19T16:21:18Z,ventus-postgres-1,2.44%,1.255GiB / 7.412GiB
+2026-12-19T16:21:18Z,ventus-load-mosquitto-load-1,0.06%,256.9MiB / 7.412GiB
+2026-12-19T16:21:18Z,mem_available_mb,,2159
+2026-12-19T16:21:18Z,swap_used_mb,,3812
+2026-12-19T16:21:35Z,ventus-postgres-1,0.33%,1.255GiB / 7.412GiB
+2026-12-19T16:21:35Z,ventus-load-mosquitto-load-1,0.03%,256.8MiB / 7.412GiB
+2026-12-19T16:21:35Z,mem_available_mb,,2114
+2026-12-19T16:21:35Z,swap_used_mb,,3812
+2026-12-19T16:21:52Z,ventus-postgres-1,3.38%,1.256GiB / 7.412GiB
+2026-12-19T16:21:52Z,ventus-load-mosquitto-load-1,0.04%,256.8MiB / 7.412GiB
+2026-12-19T16:21:52Z,mem_available_mb,,2142
+2026-12-19T16:21:52Z,swap_used_mb,,3812
+2026-12-19T16:22:09Z,ventus-postgres-1,0.23%,1.256GiB / 7.412GiB
+2026-12-19T16:22:09Z,ventus-load-mosquitto-load-1,0.07%,256.8MiB / 7.412GiB
+2026-12-19T16:22:09Z,mem_available_mb,,2147
+2026-12-19T16:22:09Z,swap_used_mb,,3812
+2026-12-19T16:22:26Z,ventus-postgres-1,6.95%,1.256GiB / 7.412GiB
+2026-12-19T16:22:26Z,ventus-load-mosquitto-load-1,1.52%,257.7MiB / 7.412GiB
+2026-12-19T16:22:26Z,mem_available_mb,,2149
+2026-12-19T16:22:26Z,swap_used_mb,,3811
+2026-12-19T16:22:43Z,ventus-postgres-1,16.13%,1.257GiB / 7.412GiB
+2026-12-19T16:22:43Z,ventus-load-mosquitto-load-1,0.06%,257.1MiB / 7.412GiB
+2026-12-19T16:22:43Z,mem_available_mb,,2145
+2026-12-19T16:22:43Z,swap_used_mb,,3811
+2026-12-19T16:22:59Z,ventus-postgres-1,1.21%,1.256GiB / 7.412GiB
+2026-12-19T16:22:59Z,ventus-load-mosquitto-load-1,0.10%,256.9MiB / 7.412GiB
+2026-12-19T16:22:59Z,mem_available_mb,,2144
+2026-12-19T16:22:59Z,swap_used_mb,,3811

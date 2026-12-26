@@ -1,0 +1,33 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "SELECT coalesce(sum(samples) FILTER (WHERE bucket >= $2), 0)::int8 AS \"first!\",\n                      coalesce(sum(samples) FILTER (WHERE bucket >= $3), 0)::int8 AS \"second!\"\n               FROM observation_1h\n               WHERE station_id = $1 AND bucket >= least($2, $3) AND bucket < $4",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "first!",
+        "type_info": "Int8",
+        "origin": "Expression"
+      },
+      {
+        "ordinal": 1,
+        "name": "second!",
+        "type_info": "Int8",
+        "origin": "Expression"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Text",
+        "Timestamptz",
+        "Timestamptz",
+        "Timestamptz"
+      ]
+    },
+    "nullable": [
+      null,
+      null
+    ]
+  },
+  "hash": "b8a50c52ca03521a4d19c14104afcd51d98a02fea7fbf6a69b24037f033f1135"
+}

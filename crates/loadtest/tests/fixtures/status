@@ -1,0 +1,12 @@
+Name:	weatherd
+Umask:	0022
+State:	S (sleeping)
+Tgid:	4242
+Pid:	4242
+VmPeak:	 1234567 kB
+VmSize:	 1200000 kB
+VmHWM:	  234567 kB
+VmRSS:	  123456 kB
+RssAnon:	  100000 kB
+Threads:	17
+SigQ:	0/62823

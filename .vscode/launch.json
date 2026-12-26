@@ -1,0 +1,65 @@
+{
+  // Needs the CodeLLDB extension (vadimcn.vscode-lldb), see .vscode/extensions.json.
+  // The `cargo` block builds the binary itself and fills in the path to it.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "weatherd: run",
+      "cargo": {
+        "args": ["build", "--package=weatherd", "--bin=weatherd"],
+        "filter": { "name": "weatherd", "kind": "bin" }
+      },
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        // Must match deploy/docker-compose.yml.
+        "DATABASE_URL": "postgres://weatherd:weatherd@localhost:5432/weatherd",
+        "RUST_LOG": "info,weatherd=debug,ventus_collector=debug,ventus_processor=debug",
+        "RUST_BACKTRACE": "1"
+      },
+      "sourceLanguages": ["rust"]
+    },
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Tests of a crate (choose the crate)",
+      "cargo": {
+        "args": ["test", "--no-run", "--lib", "--package=${input:crate}"],
+        "filter": { "kind": "lib" }
+      },
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "env": { "RUST_BACKTRACE": "1", "RUST_LOG": "debug" },
+      "sourceLanguages": ["rust"]
+    },
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "One test by name",
+      "cargo": {
+        "args": ["test", "--no-run", "--lib", "--package=${input:crate}"],
+        "filter": { "kind": "lib" }
+      },
+      "args": ["${input:testFilter}", "--nocapture", "--test-threads=1"],
+      "cwd": "${workspaceFolder}",
+      "env": { "RUST_BACKTRACE": "1", "RUST_LOG": "debug" },
+      "sourceLanguages": ["rust"]
+    }
+  ],
+  "inputs": [
+    {
+      "id": "crate",
+      "type": "pickString",
+      "description": "Crate",
+      "options": ["ventus-core", "ventus-collector", "ventus-processor", "ventus-storage", "ventus-events", "ventus-api"],
+      "default": "ventus-core"
+    },
+    {
+      "id": "testFilter",
+      "type": "promptString",
+      "description": "Part of the test name (for example, hysteresis)"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n        SELECT count(*) FILTER (WHERE owner IS NULL) AS \"system!\",\n               count(*) FILTER (WHERE owner IS NOT NULL AND EXISTS (\n                   SELECT FROM api_key k\n                   WHERE k.user_name = rule.owner AND k.revoked_at IS NULL\n                     AND k.expires_at > now()\n               )) AS \"user!\"\n        FROM rule\n        WHERE enabled AND deleted_at IS NULL\n        ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "system!",
+        "type_info": "Int8",
+        "origin": "Expression"
+      },
+      {
+        "ordinal": 1,
+        "name": "user!",
+        "type_info": "Int8",
+        "origin": "Expression"
+      }
+    ],
+    "parameters": {
+      "Left": []
+    },
+    "nullable": [
+      null,
+      null
+    ]
+  },
+  "hash": "5664de1c53df65c74bdc4880387bc26609b87a1df00d6a25659f2536aedcc75e"
+}

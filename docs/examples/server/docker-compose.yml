@@ -1,0 +1,55 @@
+# Database and MQTT broker for a server. Passwords come from .env in the same folder.
+name: ventus
+
+services:
+  postgres:
+    # A fixed version: a newer one may need a step by hand, see docs/operate/back-up-and-upgrade.md.
+    image: timescale/timescaledb:2.32.2-pg17
+    environment:
+      POSTGRES_USER: weatherd
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set it in .env}
+      POSTGRES_DB: weatherd
+    # Only this server can connect.
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U weatherd -d weatherd"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  mosquitto:
+    image: eclipse-mosquitto:2
+    environment:
+      WEATHERD_MQTT_PASSWORD: ${WEATHERD_MQTT_PASSWORD:?set it in .env}
+    # Passwords of users are kept in the volume. The password of the service itself is written on
+    # every start, so that it matches .env.
+    command:
+      - sh
+      - -c
+      - |
+        set -e
+        umask 077
+        touch /mosquitto/data/passwd
+        chown root:root /mosquitto/data/passwd
+        mosquitto_passwd -b /mosquitto/data/passwd weatherd "$$WEATHERD_MQTT_PASSWORD"
+        chown mosquitto:mosquitto /mosquitto/data/passwd
+        exec mosquitto -c /mosquitto/config/mosquitto.conf
+    ports:
+      # Without encryption, only for this server.
+      - "127.0.0.1:1883:1883"
+      # With TLS, for everybody.
+      - "8883:8883"
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./mosquitto.acl:/mosquitto/config/mosquitto.acl:ro
+      - ./certs:/mosquitto/certs:ro
+      - mosquitto-data:/mosquitto/data
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  mosquitto-data:

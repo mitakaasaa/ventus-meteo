@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "numberMatched": 13,
+  "numberReturned": 13,
+  "links": [
+    {"rel": "next", "type": "application/geo+json", "href": "https://api.weather.gc.ca/collections/swob-realtime/items?offset=9&limit=9"}
+  ],
+  "features": [
+    {
+      "id": "ok-values-and-drops",
+      "geometry": {"type": "Point", "coordinates": [-75.0, 45.0, 100.0]},
+      "properties": {
+        "msc_id-value": "1000001", "stn_nam-value": "VALUES AND DROPS", "date_tm-value": "2026-12-06T18:10:00.000Z",
+        "air_temp": -20.4, "air_temp-uom": "°C", "air_temp-qa": 100,
+        "rel_hum": 82, "rel_hum-uom": "%",
+        "avg_wnd_spd_10m_pst2mts": 0.0, "avg_wnd_spd_10m_pst2mts-uom": "km/h", "avg_wnd_spd_10m_pst2mts-qa": -10,
+        "avg_wnd_dir_10m_pst2mts": 300, "avg_wnd_dir_10m_pst2mts-uom": "mph-ish",
+        "stn_pres": 988.4,
+        "mslp": "MSNG", "mslp-uom": "hPa",
+        "vis": "2.5", "vis-uom": "km",
+        "dwpt_temp": 99.0, "dwpt_temp-uom": "°C"
+      }
+    },
+    {
+      "id": "numeric-ids-and-kpa",
+      "geometry": {"type": "Point", "coordinates": [-80.0, 50.0]},
+      "properties": {
+        "msc_id-value": 1000002, "wmo_synop_id-value": 71000, "date_tm-value": "2026-12-06T18:10:00Z",
+        "mslp": 101.3, "mslp-uom": "kPa", "mslp-qa": 100
+      }
+    },
+    {
+      "id": "future-time",
+      "geometry": {"type": "Point", "coordinates": [-75.0, 45.0]},
+      "properties": {"msc_id-value": "1000003", "date_tm-value": "2027-12-31T00:00:00Z", "air_temp": 1.0, "air_temp-uom": "°C"}
+    },
+    {
+      "id": "no-time",
+      "geometry": {"type": "Point", "coordinates": [-75.0, 45.0]},
+      "properties": {"msc_id-value": "1000004", "air_temp": 1.0, "air_temp-uom": "°C"}
+    },
+    {
+      "id": "unsafe-id",
+      "geometry": {"type": "Point", "coordinates": [-75.0, 45.0]},
+      "properties": {"msc_id-value": "ON/MTO#1", "date_tm-value": "2026-12-06T18:10:00Z", "air_temp": 1.0, "air_temp-uom": "°C"}
+    },
+    {
+      "id": "no-geometry",
+      "geometry": null,
+      "properties": {"msc_id-value": "1000006", "date_tm-value": "2026-12-06T18:10:00Z", "air_temp": 1.0, "air_temp-uom": "°C"}
+    },
+    {
+      "id": "no-valid-metrics",
+      "geometry": {"type": "Point", "coordinates": [-75.0, 45.0]},
+      "properties": {"msc_id-value": "1000007", "date_tm-value": "2026-12-06T18:10:00Z", "air_temp": 1.0, "air_temp-uom": "°C", "air_temp-qa": 0}
+    },
+    {
+      "id": "no-station-id",
+      "geometry": {"type": "Point", "coordinates": [-75.0, 45.0]},
+      "properties": {"date_tm-value": "2026-12-06T18:10:00Z", "air_temp": 1.0, "air_temp-uom": "°C"}
+    },
+    {
+      "id": "unknown-extra-fields-are-ignored",
+      "geometry": {"type": "Point", "coordinates": [-75.0, 45.0]},
+      "properties": {
+        "msc_id-value": "ON-MNRF-AFFES_OGI", "stn_nam-value": "  Ogoki Camp  ", "date_tm-value": "2026-12-06T18:10:00Z",
+        "air_temp": 0.8, "air_temp-uom": "°C", "air_temp-qa": 100,
+        "some_new_field": {"nested": true}, "_is-minutely_obs-value": false
+      }
+    },
+    {
+      "id": "data-flag-incomplete-minute-a",
+      "geometry": {"type": "Point", "coordinates": [-75.0, 45.0]},
+      "properties": {
+        "msc_id-value": "1000010", "date_tm-value": "2026-12-06T18:10:00Z",
+        "air_temp": 1.5, "air_temp-uom": "°C", "air_temp-qa": 100.7,
+        "pcpn_amt_pst1hr": 1.2, "pcpn_amt_pst1hr-uom": "mm", "pcpn_amt_pst1hr-data_flag-value": 4,
+        "avg_wnd_spd_10m_pst2mts": 36.0, "avg_wnd_spd_10m_pst2mts-uom": "km/h", "avg_wnd_spd_10m_pst2mts-data_flag-value": 4
+      }
+    },
+    {
+      "id": "data-flag-trace-minute-b",
+      "geometry": {"type": "Point", "coordinates": [-75.0, 45.0]},
+      "properties": {
+        "msc_id-value": "1000011", "date_tm-value": "2026-12-06T18:10:00Z",
+        "pcpn_amt_pst1hr": 0.0, "pcpn_amt_pst1hr-uom": "mm", "pcpn_amt_pst1hr-data_flag-value": "1,5"
+      }
+    },
+    {
+      "id": "data-flag-list-minute-c",
+      "geometry": {"type": "Point", "coordinates": [-75.0, 45.0]},
+      "properties": {
+        "msc_id-value": "1000012", "date_tm-value": "2026-12-06T18:10:00Z",
+        "air_temp": 2.0, "air_temp-uom": "°C",
+        "pcpn_amt_pst1hr": 0.4, "pcpn_amt_pst1hr-uom": "mm", "pcpn_amt_pst1hr-data_flag-value": "1, 4"
+      }
+    },
+    {
+      "id": "data-flag-derived-minute-d",
+      "geometry": {"type": "Point", "coordinates": [-75.0, 45.0]},
+      "properties": {
+        "msc_id-value": "1000013", "date_tm-value": "2026-12-06T18:10:00Z",
+        "pcpn_amt_pst1hr": 0.6, "pcpn_amt_pst1hr-uom": "mm", "pcpn_amt_pst1hr-data_flag-value": 1
+      }
+    }
+  ]
+}

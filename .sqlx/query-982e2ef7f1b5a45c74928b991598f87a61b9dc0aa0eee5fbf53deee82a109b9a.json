@@ -1,0 +1,26 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "SELECT alive_at FROM monitor_state",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "alive_at",
+        "type_info": "Timestamptz",
+        "origin": {
+          "Table": {
+            "table": "monitor_state",
+            "name": "alive_at"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": []
+    },
+    "nullable": [
+      false
+    ]
+  },
+  "hash": "982e2ef7f1b5a45c74928b991598f87a61b9dc0aa0eee5fbf53deee82a109b9a"
+}

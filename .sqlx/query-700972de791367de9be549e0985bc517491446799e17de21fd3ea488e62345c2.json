@@ -1,0 +1,20 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "INSERT INTO sensor_fault (id, station_id, metric, kind, started_at, ended_at, value)\n         SELECT * FROM UNNEST($1::uuid[], $2::text[], $3::text[], $4::text[],\n                              $5::timestamptz[], $6::timestamptz[], $7::real[])\n         ON CONFLICT (id) DO UPDATE SET ended_at = EXCLUDED.ended_at",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "UuidArray",
+        "TextArray",
+        "TextArray",
+        "TextArray",
+        "TimestamptzArray",
+        "TimestamptzArray",
+        "Float4Array"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "700972de791367de9be549e0985bc517491446799e17de21fd3ea488e62345c2"
+}

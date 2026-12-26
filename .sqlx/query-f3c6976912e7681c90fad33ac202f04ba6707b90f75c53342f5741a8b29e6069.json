@@ -1,0 +1,26 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n        INSERT INTO observation (\n            station_id, observed_at, source, fetched_at,\n            temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n            pressure_station, pressure_msl, visibility, precipitation_1h\n        )\n        SELECT * FROM UNNEST(\n            $1::text[], $2::timestamptz[], $3::text[], $4::timestamptz[],\n            $5::real[], $6::real[], $7::real[], $8::real[], $9::real[],\n            $10::real[], $11::real[], $12::real[], $13::real[]\n        )\n        ON CONFLICT (station_id, observed_at, source) DO UPDATE SET\n            fetched_at = GREATEST(observation.fetched_at, EXCLUDED.fetched_at),\n            temperature = COALESCE(EXCLUDED.temperature, observation.temperature),\n            dew_point = COALESCE(EXCLUDED.dew_point, observation.dew_point),\n            relative_humidity = COALESCE(EXCLUDED.relative_humidity, observation.relative_humidity),\n            wind_speed = COALESCE(EXCLUDED.wind_speed, observation.wind_speed),\n            wind_direction = COALESCE(EXCLUDED.wind_direction, observation.wind_direction),\n            pressure_station = COALESCE(EXCLUDED.pressure_station, observation.pressure_station),\n            pressure_msl = COALESCE(EXCLUDED.pressure_msl, observation.pressure_msl),\n            visibility = COALESCE(EXCLUDED.visibility, observation.visibility),\n            precipitation_1h = COALESCE(EXCLUDED.precipitation_1h, observation.precipitation_1h)\n        ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "TextArray",
+        "TimestamptzArray",
+        "TextArray",
+        "TimestamptzArray",
+        "Float4Array",
+        "Float4Array",
+        "Float4Array",
+        "Float4Array",
+        "Float4Array",
+        "Float4Array",
+        "Float4Array",
+        "Float4Array",
+        "Float4Array"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "f3c6976912e7681c90fad33ac202f04ba6707b90f75c53342f5741a8b29e6069"
+}

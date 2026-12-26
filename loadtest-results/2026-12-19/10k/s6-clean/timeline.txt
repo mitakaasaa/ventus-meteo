@@ -1,0 +1,14 @@
+2026-12-19T16:23:24.102Z === s6-clean 10k
+2026-12-19T16:23:24.233Z weatherd started: pid 1393527
+2026-12-19T17:05:06.354Z rules50 start
+2026-12-19T17:10:06.364Z perf rules50 enable
+2026-12-19T17:12:06.431Z perf rules50 disable
+2026-12-19T17:25:06.663Z rules50 end
+2026-12-19T17:25:06.816Z rules 0: users: 0, rules created: 0, enabled again: 0, disabled: 50; checked by the engine: 3 system and 0 user rules; keys: /home/mitakaasaa/Projects/ventus-meteo/loadtest-results/10k/s6-clean/keys-0.txt
+2026-12-19T17:30:07.105Z rules0 start
+2026-12-19T17:35:07.119Z perf rules0 enable
+2026-12-19T17:37:07.156Z perf rules0 disable
+2026-12-19T17:50:07.404Z rules0 end
+2026-12-19T17:50:07.600Z rules 50: users: 3, rules created: 0, enabled again: 50, disabled: 0; checked by the engine: 3 system and 50 user rules; keys: /home/mitakaasaa/Projects/ventus-meteo/loadtest-results/10k/s6-clean/keys-50.txt
+2026-12-19T17:50:07.602Z weatherd stop
+2026-12-19T17:50:07.735Z === s6-clean done

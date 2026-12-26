@@ -1,0 +1,61 @@
+{
+  // --- rust-analyzer ---
+  // Highlight in the editor the same things that `cargo clippy --workspace --all-targets` checks.
+  "rust-analyzer.check.command": "clippy",
+  "rust-analyzer.check.allTargets": true,
+  "rust-analyzer.check.workspace": true,
+  "rust-analyzer.cargo.allTargets": true,
+  // A separate target directory for rust-analyzer: it does not block `cargo build` in the terminal
+  // and does not reset its cache (at the price of extra disk space).
+  "rust-analyzer.cargo.targetDir": true,
+  // Expand proc macros (sqlx::query!, utoipa, thiserror, tokio::main).
+  "rust-analyzer.procMacro.enable": true,
+  "rust-analyzer.imports.granularity.group": "module",
+  "rust-analyzer.imports.prefix": "crate",
+  "rust-analyzer.inlayHints.chainingHints.enable": true,
+  "rust-analyzer.inlayHints.closureReturnTypeHints.enable": "with_block",
+  "rust-analyzer.lens.enable": true,
+  "rust-analyzer.lens.run.enable": true,
+  "rust-analyzer.lens.debug.enable": true,
+
+  // --- formatting ---
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+    "editor.formatOnSave": true,
+    "editor.rulers": [100]
+  },
+  "[toml]": {
+    "editor.defaultFormatter": "tamasfe.even-better-toml",
+    "editor.formatOnSave": true
+  },
+  "[sql]": {
+    "editor.tabSize": 2
+  },
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "files.trimFinalNewlines": true,
+  "files.eol": "\n",
+
+  // --- do not index build artifacts ---
+  "files.watcherExclude": {
+    "**/target/**": true,
+    "**/.codegraph/**": true
+  },
+  "search.exclude": {
+    "**/target": true,
+    "**/Cargo.lock": true,
+    "**/.codegraph": true
+  },
+  "files.exclude": {
+    "**/target": true
+  },
+
+  "files.associations": {
+    "mosquitto.conf": "properties",
+    "*.sql": "sql"
+  },
+
+  "terminal.integrated.env.linux": {
+    "RUST_BACKTRACE": "1"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "INSERT INTO monitor_state (alive_at) VALUES ($1)\n                 ON CONFLICT (only_row) DO UPDATE SET alive_at = EXCLUDED.alive_at",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Timestamptz"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "454232c2393450a659aaf07ee991ca175667d415f0b9e9074f13f995534d71b7"
+}

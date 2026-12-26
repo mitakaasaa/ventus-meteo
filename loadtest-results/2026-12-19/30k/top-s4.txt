@@ -1,0 +1,46 @@
+samples 142888887460
+
+## threads
+100.00% tokio-rt-worker
+
+## self
+ 41.51% [libc.so.6]
+ 13.64% serde_json::ser::format_escaped_str_contents::<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>, serde_json::ser::CompactFormatter>
+  4.09% cfree
+  2.74% set_len
+  2.03% <<&mut serde_json::ser::Serializer<_, _> as serde_core::ser::Serializer>::collect_str::Adapter<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>, serde_json::ser::CompactFormatter> as core::fmt::Write>::write_char
+  1.41% <serde_json::ser::Compound<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>, serde_json::ser::CompactFormatter> as serde_core::ser::SerializeMap>::serialize_key::<str>
+  1.28% write_str<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>, serde_json::ser::CompactFormatter>
+  0.93% write_all<bytes::bytes_mut::BytesMut>
+  0.91% <serde_json::ser::Compound<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>, serde_json::ser::CompactFormatter> as serde_core::ser::SerializeStruct>::serialize_field::<core::option::Option<f32>>
+  0.89% add<u8>
+  0.75% copy_nonoverlapping<u8>
+  0.69% branch<ventus_processor::state::Latest>
+  0.64% <ventus_api::measurements::model::CurrentObservation as serde_core::ser::Serialize>::serialize::<&mut serde_json::ser::Serializer<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>>>
+  0.64% core::fmt::write
+  0.63% to_decimal<f32, u32>
+  0.62% reserve
+  0.62% _mm_srli_epi16<3>
+  0.56% write_hundreds<core::fmt::Formatter>
+  0.56% _mm_sub_epi16
+  0.54% <f32 as serde_core::ser::Serialize>::serialize::<&mut serde_json::ser::Serializer<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>>>
+  0.50% write_rfc3339<core::fmt::Formatter>
+  0.50% malloc
+  0.49% write<f32>
+  0.40% capacity
+  0.38% spare_capacity_mut
+  0.36% as_u16x8
+  0.35% <ventus_api::measurements::model::CurrentObservation as core::convert::From<ventus_processor::state::Current>>::from
+  0.33% tcache_get_n
+  0.33% <core::fmt::Formatter as core::fmt::Write>::write_char
+  0.32% stable_partition<ventus_processor::state::Current, alloc::slice::{impl#0}::sort_by::{closure_env#0}<ventus_processor::state::Current, ventus_processor::state::{impl#2}::all::{closure_env#0}>>
+  0.31% current_memory<alloc::alloc::Global>
+  0.31% compare<u8>
+  0.28% format_escaped_str<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>, serde_json::ser::CompactFormatter>
+  0.28% count_trailing_nonzeros
+  0.28% <alloc::string::String as core::clone::Clone>::clone
+  0.27% <sqlx_postgres::row::PgRow as sqlx_core::row::Row>::try_get_unchecked::<core::option::Option<f32>, usize>
+  0.27% {closure#0}<(ventus_core::station::StationId, ventus_processor::state::Entry), alloc::alloc::Global, hashbrown::map::equivalent_key::{closure_env#0}<ventus_core::station::StationId, ventus_core::station::StationId, ventus_processor::state::Entry>>
+  0.25% _mm_movemask_epi8
+  0.24%  core::option::Option<ventus_processor::state::Current>>, core::ops::control_flow::ControlFlow<ventus_processor::state::Current, _[i]
+  0.24% branch<(), core::fmt::Error>

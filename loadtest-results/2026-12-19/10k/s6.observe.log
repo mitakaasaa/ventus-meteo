@@ -1,0 +1,47 @@
+[2m2026-12-19T01:10:32.318811Z[0m [32m INFO[0m [2mloadtest::observe[0m[2m:[0m weatherd status [3mstatus[0m[2m=[0m"status/weatherd-load online"
+[2m2026-12-19T15:49:53.420406Z[0m [33m WARN[0m [2mloadtest::observe[0m[2m:[0m mqtt connection lost, reconnecting [3merror[0m[2m=[0mMqtt state: Connection closed by peer abruptly
+[2m2026-12-19T15:49:54.449174Z[0m [32m INFO[0m [2mloadtest::observe[0m[2m:[0m weatherd status [3mstatus[0m[2m=[0m"status/weatherd-load offline"
+[2m2026-12-19T15:49:54.449228Z[0m [32m INFO[0m [2mloadtest::observe[0m[2m:[0m weatherd status [3mstatus[0m[2m=[0m"status/weatherd-load offline"
+[2m2026-12-19T15:49:54.489815Z[0m [32m INFO[0m [2mloadtest::observe[0m[2m:[0m weatherd status [3mstatus[0m[2m=[0m"status/weatherd-load online"
+[2m2026-12-19T15:49:54.490521Z[0m [32m INFO[0m [2mloadtest::observe[0m[2m:[0m weatherd status [3mstatus[0m[2m=[0m"status/weatherd-load online"
+# loadtest observe: pid 1330823
+
+Прогон 1202 с, снимков 241 (раз в 5 с), станций в сети 10000, наблюдаемых 200.
+
+| Что | Значение |
+|---|---|
+| CPU, % одного ядра: среднее за прогон / p50 / p99 / макс по снимкам | 0.8 / 0.0 / 11.0 / 13.0 |
+| CPU самого observe, % ядра | 0.1 |
+| RSS макс, МБ | 808.2 |
+| Пик RSS (VmHWM), МБ | 807.5 |
+| Потоков, макс | 10 |
+| `/healthz` не 200 (и без ответа), снимков | 4 из 241 |
+| `/healthz` с `catching_up`, снимков | 12 |
+| `/healthz`, мс (и неудачные): p50 / p99 / макс | 1.8 / 2.6 / 4.0 |
+| Размер БД, МБ: начало → конец | 728.0 → 1071.3 |
+| Свежесть БД (сейчас − последний `observed_at`), с: p50 / p99 / макс | 73.5 / 112.3 / 112.3 |
+| Снимков, когда в БД нет наблюдений за 15 мин | 9 |
+| Опросы, пришедшие по MQTT и не найденные в БД через минуту | 0 |
+| События по MQTT: уникальных / повторов | 4712 / 0 |
+| События, созданные с первой подписки до конца (без последних 15 с): MQTT / БД / только в MQTT / только в БД | 4712 / 5297 / 0 / 585 |
+| `weather/.../temperature`: новых значений / повторов (снимок) | 737 / 0 |
+
+Задержки, мс: по MQTT — от `fetched_at` до прихода; запись — от прихода опроса по MQTT до появления в БД строк всех его наблюдаемых станций (точность 10 с, без свежих значений догона):
+
+| Что | Сколько | p50 | p99 | макс |
+|---|---|---|---|---|
+| weather/.../temperature | 737 | 1571 | 20608 | 21154 |
+| events (с измерением) | 4712 | 294 | 380 | 391 |
+| запись опроса в БД | 19 | 7179 | 71510 | 71510 |
+
+`status/+`:
+
+- 2026-12-19T01:10:32.318Z status/weatherd-load online
+- 2026-12-19T15:49:54.449Z status/weatherd-load offline
+- 2026-12-19T15:49:54.449Z status/weatherd-load offline
+- 2026-12-19T15:49:54.489Z status/weatherd-load online
+- 2026-12-19T15:49:54.490Z status/weatherd-load online
+
+Наблюдатель терял связь с брокером (1 раз): за это время сообщения могли не дойти до него, а не до consumers:
+
+- 2026-12-19T15:49:53.433Z Mqtt state: Connection closed by peer abruptly

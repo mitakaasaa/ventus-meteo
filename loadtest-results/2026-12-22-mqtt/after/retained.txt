@@ -1,0 +1,3 @@
+retained weather/#: 30000, payload 41.1 MB
+retained alerts/#: 27671, payload 7.6 MB
+broker memory 519.1MiB / 7.412GiB

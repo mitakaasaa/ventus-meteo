@@ -1,0 +1,35 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n        SELECT station_id, max(fetched_at) AS \"fetched!\"\n        FROM observation\n        WHERE station_id = ANY($1) AND observed_at > now() - INTERVAL '15 minutes'\n        GROUP BY station_id\n        ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "station_id",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "station_id"
+          }
+        }
+      },
+      {
+        "ordinal": 1,
+        "name": "fetched!",
+        "type_info": "Timestamptz",
+        "origin": "Expression"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "TextArray"
+      ]
+    },
+    "nullable": [
+      false,
+      null
+    ]
+  },
+  "hash": "de8385cc2df90d1faffbc01144f826c4a186d484f7841f342f897073b5ea91a0"
+}

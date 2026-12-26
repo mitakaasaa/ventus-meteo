@@ -1,0 +1,104 @@
+# SHMU stations: index;name;latitude;longitude;height, m;where the coordinates come from. The data does not have them.
+# map: the SHMU station map (https://www.shmu.sk/sk/?page=838, 22 Dec 2026);
+# oscar: the WMO registry OSCAR/Surface; heights are from it too if the station is the same (within 0.5 km);
+# ms2001: the SHMU station list for 2001 (https://www.shmu.sk/File/metaklin/ms.pdf): the height
+#   (410 m) agrees with the height by pressure in the data of 22 Dec 2026 (408 m).
+# 11919 is in the data (temperature, humidity, wind), but none of them has its coordinates.
+11800;Holíč;48.818783;17.176128;;map
+11803;Trenčín;48.866389;17.999444;;map
+11805;Senica - Kunov;48.68915;17.403094;;map
+11806;Myjava;48.753333;17.560278;;map
+11810;Bratislava - Mlynská Dolina;48.152222;17.067778;;map
+11812;Malý Javorník;48.255743;17.152589;581;map
+11813;Bratislava - Koliba;48.167778;17.105833;287;map
+11815;Pezinok - Grinava;48.272478;17.245635;;map
+11816;Bratislava - letisko;48.170278;17.2075;133;map
+11817;Kráľová pri Senci;48.198091;17.513692;;map
+11818;Gabčíkovo;47.897736;17.566213;;map
+11819;Jaslovské Bohunice;48.486111;17.663889;174;map
+11820;Žihárec;48.070327;17.881963;;map
+11826;Piešťany;48.613056;17.831667;163;map
+11833;Modra - Piesok;48.372778;17.273889;;map
+11835;Moravský Svätý Ján;48.581667;16.994167;;map
+11838;Kamanová;48.470278;18.102778;;map
+11839;Uhrovec;48.741415;18.341417;;map
+11841;Dolný Hričov;49.2325;18.614167;309;map
+11849;Žikava;48.458319;18.388436;;map
+11855;Nitra - Janíkovce;48.280278;18.133889;134.5;map
+11856;Mochovce;48.288889;18.455;260;map
+11857;Turzovka;49.401564;18.626783;;map
+11858;Hurbanovo;47.8725;18.193056;112.1;map
+11862;Beluša;49.065833;18.316389;;map
+11865;Žilina-Vlčince;49.211439;18.771139;;map
+11866;Čadca-Horelica;49.430769;18.809131;;map
+11867;Prievidza;48.767594;18.592987;260;map
+11868;Oravská Lesná;49.367867;19.182453;;map
+11869;Rabča;49.478717;19.483603;;map
+11872;Štiavnička (Ružomberok);49.071728;19.34087;;map
+11874;Liptovský Hrádok;49.04033;19.717285;;map
+11876;Podbanské;49.140056;19.909004;;map
+11878;Liptovský Mikuláš-Lipt. Ondrašová;49.09739;19.590288;;map
+11879;Kremnické Bane;48.734789;18.908094;;map
+11880;Dudince;48.169722;18.876944;139;map
+11881;Želiezovce;48.045833;18.641111;;map
+11883;Veľké Lovce;48.056087;18.335425;;map
+11884;Mužla;47.800456;18.595672;;map
+11890;Oravské Veselé;49.471175;19.383519;;map
+11892;Oravský Podzámok;49.262162;19.369081;;map
+11893;Žabokreky (pri Martine);49.026686;18.922836;;map
+11894;Donovaly;48.875067;19.223514;;map
+11897;Turčianske Teplice;48.859067;18.854947;;map
+11898;Banská Bystrica;48.733419;19.115097;;map
+11900;Žiar nad Hronom;48.585719;18.850353;;map
+11901;Banská Štiavnica;48.449061;18.919689;;map
+11902;Bzovík;48.318611;19.0925;;map
+11903;Sliač - letisko;48.641667;19.140278;313;map
+11904;Vígľaš - Pstruša;48.543744;19.320137;;map
+11905;Dolné Plachtince;48.203056;19.311667;;map
+11908;Liptovská Osada;48.950556;19.272222;;map
+11910;Lom nad Rimavicou;48.643889;19.649167;;map
+11916;Chopok;48.943333;19.588889;1995;oscar
+11917;Brezno;48.800347;19.636517;;map
+11918;Liesek;49.369523;19.678204;692;map
+11926;Málinec;48.518275;19.661455;;map
+11927;Lučenec - Boľkovce;48.339365;19.733876;214;map
+11930;Lomnický štít;49.195278;20.213056;2635;oscar
+11931;Tatranská Lomnica - Skalnaté Pleso;49.189444;20.234167;;map
+11933;Štrbské Pleso;49.117785;20.062418;1319;map
+11934;Poprad;49.068056;20.249444;694;map
+11935;Tatranská Lomnica;49.166389;20.285278;;map
+11936;Tatranská Javorina;49.263889;20.139444;;map
+11938;Telgárt;48.848362;20.187658;906;map
+11941;Ratková;48.5925;20.091667;;map
+11942;Rimavská Sobota;48.373611;20.008611;;map
+11944;Rožňava;48.652227;20.535501;;map
+11945;Švedlár;48.813205;20.709754;;map
+11946;Štós - Kúpele;48.718147;20.795397;;map
+11947;Moldava nad Bodvou;48.615076;21.005117;;map
+11949;Spišské Vlachy;48.944197;20.80201;;map
+11950;Podolínec;49.262067;20.542689;;map
+11951;Červený Kláštor;49.387222;20.4225;;map
+11952;Gánovce;49.034741;20.323284;703;map
+11953;Revúca;48.692943;20.115013;;map
+11955;Prešov - Vojsko;49.03;21.304444;308;map
+11957;Stará Lesná;49.15139;20.289443;;map
+11958;Kojšovská hoľa;48.782907;20.987029;1245;map
+11959;Tatranská Polianka;49.121659;20.185763;;map
+11961;Plaveč;49.260129;20.842235;;map
+11962;Bardejov;49.285045;21.270903;;map
+11963;Jakubovany;49.108889;21.140833;410;ms2001
+11966;Čaklov;48.902778;21.631389;;map
+11967;Zlatá Baňa;48.949924;21.420369;;map
+11968;Košice - letisko;48.670761;21.238661;230;map
+11969;Košice - Podhradová;48.753191;21.245308;;map
+11970;Silica;48.554924;20.522989;;map
+11974;Roztoky;49.396428;21.492196;;map
+11976;Stropkov - Tisinec;49.214722;21.646389;216;map
+11977;Medzilaborce;49.301648;21.884013;;map
+11978;Trebišov - Milhostov;48.663056;21.721944;103;map
+11979;Somotor;48.390741;21.806333;;map
+11982;Michalovce;48.732222;21.886111;;map
+11984;Orechová;48.708594;22.224087;;map
+11992;Osadné;49.142222;22.153333;;map
+11993;Kamenica nad Cirochou;48.934722;21.994444;175;map
+11995;Vysoká nad Uhom;48.63304;22.1003;;map

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Hrvatska>
+<DatumTermin>
+<Datum>23.12.2026</Datum>
+<Termin>16</Termin>
+</DatumTermin>
+<Grad autom="1">
+<GradIme>Bosiljevo</GradIme>
+<Lat>45.419</Lat>
+<Lon>15.287 </Lon>
+<Podatci>
+<Temp> 5.4</Temp>
+<Vlaga>0</Vlaga>
+<Tlak>1024.3</Tlak>
+<TlakTend>+0.4</TlakTend>
+<VjetarSmjer>W</VjetarSmjer>
+<VjetarBrzina> 0.8</VjetarBrzina>
+<Vrijeme>lahor</Vrijeme>
+<VrijemeZnak>-</VrijemeZnak>
+</Podatci>
+</Grad>
+<Grad autom="1">
+<GradIme>Dubrovnik</GradIme>
+<Lat>42.645</Lat>
+<Lon>18.085 </Lon>
+<Podatci>
+<Temp> 14.2</Temp>
+<Vlaga>66</Vlaga>
+<Tlak>1017.3</Tlak>
+<TlakTend>-0.2</TlakTend>
+<VjetarSmjer>-</VjetarSmjer>
+<VjetarBrzina> 1.6</VjetarBrzina>
+<Vrijeme>povjetarac</Vrijeme>
+<VrijemeZnak>-</VrijemeZnak>
+</Podatci>
+</Grad>
+<Grad autom="1">
+<GradIme>Gospić</GradIme>
+<Lat>44.551</Lat>
+<Lon> 15.373 </Lon>
+<Podatci>
+<Temp>  5.9</Temp>
+<Vlaga>96</Vlaga>
+<Tlak>1022.8</Tlak>
+<TlakTend>+0.5</TlakTend>
+<VjetarSmjer>N</VjetarSmjer>
+<VjetarBrzina> 3.1</VjetarBrzina>
+<Vrijeme>povjetarac</Vrijeme>
+<VrijemeZnak>-</VrijemeZnak>
+</Podatci>
+</Grad>
+<Grad autom="1">
+<GradIme>Otočac</GradIme>
+<Lat>44.868</Lat>
+<Lon> 15.227 </Lon>
+<Podatci>
+<Temp> 5.5</Temp>
+<Vlaga>94</Vlaga>
+<Tlak>-</Tlak>
+<TlakTend>-</TlakTend>
+<VjetarSmjer>-</VjetarSmjer>
+<VjetarBrzina>-</VjetarBrzina>
+<Vrijeme>-</Vrijeme>
+<VrijemeZnak>-</VrijemeZnak>
+</Podatci>
+</Grad>
+<Grad autom="1">
+<GradIme>Zavižan</GradIme>
+<Lat>44.815</Lat>
+<Lon> 14.975 </Lon>
+<Podatci>
+<Temp>  5.1</Temp>
+<Vlaga>43</Vlaga>
+<Tlak> 830.0*</Tlak>
+<TlakTend>-</TlakTend>
+<VjetarSmjer>W</VjetarSmjer>
+<VjetarBrzina> 5.8</VjetarBrzina>
+<Vrijeme>umjeren vjetar</Vrijeme>
+<VrijemeZnak>-</VrijemeZnak>
+</Podatci>
+</Grad>
+</Hrvatska>

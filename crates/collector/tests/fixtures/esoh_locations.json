@@ -1,0 +1,119 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.06631,
+     58.92096
+    ]
+   },
+   "properties": {
+    "name": "GUIGLO",
+    "detail": "https://oscar.wmo.int/surface/rest/api/search/station?wigosId=0-0-0-115",
+    "parameter-name": [
+     "air_temperature:2.0:point:PT0S"
+    ],
+    "timeseries-link": "https://api.meteogate.eu/eu-eumetnet-surface-observations/collections/observations/items?platform=0-0-0-115"
+   },
+   "id": "0-0-0-115"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2075,
+     48.17028
+    ]
+   },
+   "properties": {
+    "name": "BRATISLAVA_LETISKO",
+    "detail": "https://oscar.wmo.int/surface/rest/api/search/station?wigosId=0-20000-0-11816",
+    "parameter-name": [
+     "air_pressure:0.0:point:PT0S"
+    ],
+    "timeseries-link": "https://api.meteogate.eu/eu-eumetnet-surface-observations/collections/observations/items?platform=0-20000-0-11816"
+   },
+   "id": "0-20000-0-11816"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5492,
+     60.3037
+    ]
+   },
+   "properties": {
+    "name": "Porvoo Kilpilahti harbour",
+    "detail": "https://oscar.wmo.int/surface/rest/api/search/station?wigosId=0-246-0-100683",
+    "parameter-name": [
+     "air_temperature:2.0:maximum:PT1H"
+    ],
+    "timeseries-link": "https://api.meteogate.eu/eu-eumetnet-surface-observations/collections/observations/items?platform=0-246-0-100683"
+   },
+   "id": "0-246-0-100683"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.52867,
+     -20.89217
+    ]
+   },
+   "properties": {
+    "name": "SAINT_DENIS/GILLOT_(REUNION)",
+    "detail": "https://oscar.wmo.int/surface/rest/api/search/station?wigosId=0-250-0-61980",
+    "parameter-name": [
+     "air_pressure:0.0:point:PT0S"
+    ],
+    "timeseries-link": "https://api.meteogate.eu/eu-eumetnet-surface-observations/collections/observations/items?platform=0-250-0-61980"
+   },
+   "id": "0-250-0-61980"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.28283,
+     -12.8055
+    ]
+   },
+   "properties": {
+    "name": "PAMANDZI_(MAYOTTE)",
+    "detail": "https://oscar.wmo.int/surface/rest/api/search/station?wigosId=0-250-0-67005",
+    "parameter-name": [
+     "air_pressure:0.0:point:PT0S"
+    ],
+    "timeseries-link": "https://api.meteogate.eu/eu-eumetnet-surface-observations/collections/observations/items?platform=0-250-0-67005"
+   },
+   "id": "0-250-0-67005"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.548,
+     59.02833
+    ]
+   },
+   "properties": {
+    "name": "RV9 HEKNI",
+    "detail": "https://oscar.wmo.int/surface/rest/api/search/station?wigosId=0-578-0-40005",
+    "parameter-name": [
+     "air_temperature:2.0:maximum:PT10M"
+    ],
+    "timeseries-link": "https://api.meteogate.eu/eu-eumetnet-surface-observations/collections/observations/items?platform=0-578-0-40005"
+   },
+   "id": "0-578-0-40005"
+  }
+ ]
+}

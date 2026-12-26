@@ -1,0 +1,174 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "station_id",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "station_id"
+          }
+        }
+      },
+      {
+        "ordinal": 1,
+        "name": "observed_at",
+        "type_info": "Timestamptz",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "observed_at"
+          }
+        }
+      },
+      {
+        "ordinal": 2,
+        "name": "source",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "source"
+          }
+        }
+      },
+      {
+        "ordinal": 3,
+        "name": "fetched_at",
+        "type_info": "Timestamptz",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "fetched_at"
+          }
+        }
+      },
+      {
+        "ordinal": 4,
+        "name": "temperature",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "temperature"
+          }
+        }
+      },
+      {
+        "ordinal": 5,
+        "name": "dew_point",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "dew_point"
+          }
+        }
+      },
+      {
+        "ordinal": 6,
+        "name": "relative_humidity",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "relative_humidity"
+          }
+        }
+      },
+      {
+        "ordinal": 7,
+        "name": "wind_speed",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "wind_speed"
+          }
+        }
+      },
+      {
+        "ordinal": 8,
+        "name": "wind_direction",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "wind_direction"
+          }
+        }
+      },
+      {
+        "ordinal": 9,
+        "name": "pressure_station",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "pressure_station"
+          }
+        }
+      },
+      {
+        "ordinal": 10,
+        "name": "pressure_msl",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "pressure_msl"
+          }
+        }
+      },
+      {
+        "ordinal": 11,
+        "name": "visibility",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "visibility"
+          }
+        }
+      },
+      {
+        "ordinal": 12,
+        "name": "precipitation_1h",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "precipitation_1h"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Text",
+        "Text",
+        "Timestamptz"
+      ]
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "hash": "22bf1a6a0661fbde0f75a29117a97e0a01e9d5abf3dbea21f271e50a1ba1aa9f"
+}

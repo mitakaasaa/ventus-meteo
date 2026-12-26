@@ -1,0 +1,70 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n                    WITH o AS (\n                        SELECT bucket, samples FROM observation_1d\n                        WHERE station_id = $1 AND bucket >= $2 AND bucket < $3\n                    ), h AS (\n                        SELECT day AS bucket, interval_s, steady_hours = hours AS steady,\n                            max_delay_s,\n                            ARRAY[delay_1, delay_2, delay_3, delay_5, delay_10, delay_15, delay_20,\n                                delay_30, delay_45, delay_60, delay_120, delay_more]::int8[] AS delays\n                        FROM station_health_1d\n                        WHERE station_id = $1 AND day >= $2 AND day < $3\n                    )\n                    SELECT coalesce(o.bucket, h.bucket) AS \"bucket!\",\n                        coalesce(o.samples, 0) AS \"samples!\",\n                        h.interval_s, h.steady AS \"steady?\", h.max_delay_s AS \"max_delay_s?\",\n                        h.delays AS \"delays?\"\n                    FROM o FULL JOIN h ON h.bucket = o.bucket\n                    ORDER BY 1\n                    ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "bucket!",
+        "type_info": "Timestamptz",
+        "origin": "Expression"
+      },
+      {
+        "ordinal": 1,
+        "name": "samples!",
+        "type_info": "Int8",
+        "origin": "Expression"
+      },
+      {
+        "ordinal": 2,
+        "name": "interval_s",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "station_health_1d",
+            "name": "interval_s"
+          }
+        }
+      },
+      {
+        "ordinal": 3,
+        "name": "steady?",
+        "type_info": "Bool",
+        "origin": "Expression"
+      },
+      {
+        "ordinal": 4,
+        "name": "max_delay_s?",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "station_health_1d",
+            "name": "max_delay_s"
+          }
+        }
+      },
+      {
+        "ordinal": 5,
+        "name": "delays?",
+        "type_info": "Int8Array",
+        "origin": "Expression"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Text",
+        "Timestamptz",
+        "Timestamptz"
+      ]
+    },
+    "nullable": [
+      null,
+      null,
+      true,
+      null,
+      true,
+      null
+    ]
+  },
+  "hash": "a21cf350d98470dfa88c5f3722c5639f72ebb906c20e002d65c94454987959c6"
+}

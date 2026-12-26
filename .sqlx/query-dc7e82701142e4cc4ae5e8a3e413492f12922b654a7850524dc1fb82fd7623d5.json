@@ -1,0 +1,69 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n            SELECT id AS \"id!\", cause AS \"cause!\", station_id, source,\n                started_at AS \"started_at!\", ended_at, late\n            FROM (\n                SELECT * FROM station_outage\n                WHERE station_id = $1\n                  AND started_at < $4 AND (ended_at IS NULL OR ended_at > $3)\n                UNION ALL\n                SELECT * FROM station_outage\n                WHERE station_id IS NULL AND (source IS NULL OR source = $2)\n                  AND started_at < $4 AND (ended_at IS NULL OR ended_at > $3)\n            ) AS o\n            ORDER BY started_at DESC, id DESC\n            LIMIT $5\n            ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "id!",
+        "type_info": "Uuid",
+        "origin": "Expression"
+      },
+      {
+        "ordinal": 1,
+        "name": "cause!",
+        "type_info": "Text",
+        "origin": "Expression"
+      },
+      {
+        "ordinal": 2,
+        "name": "station_id",
+        "type_info": "Text",
+        "origin": "Expression"
+      },
+      {
+        "ordinal": 3,
+        "name": "source",
+        "type_info": "Text",
+        "origin": "Expression"
+      },
+      {
+        "ordinal": 4,
+        "name": "started_at!",
+        "type_info": "Timestamptz",
+        "origin": "Expression"
+      },
+      {
+        "ordinal": 5,
+        "name": "ended_at",
+        "type_info": "Timestamptz",
+        "origin": "Expression"
+      },
+      {
+        "ordinal": 6,
+        "name": "late",
+        "type_info": "Bool",
+        "origin": "Expression"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Text",
+        "Text",
+        "Timestamptz",
+        "Timestamptz",
+        "Int8"
+      ]
+    },
+    "nullable": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "hash": "dc7e82701142e4cc4ae5e8a3e413492f12922b654a7850524dc1fb82fd7623d5"
+}

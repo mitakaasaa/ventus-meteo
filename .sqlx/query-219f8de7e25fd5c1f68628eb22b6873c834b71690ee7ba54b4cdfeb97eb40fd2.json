@@ -1,0 +1,20 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "INSERT INTO station_outage (id, cause, station_id, source, started_at, ended_at, late)\n         SELECT * FROM UNNEST($1::uuid[], $2::text[], $3::text[], $4::text[],\n                              $5::timestamptz[], $6::timestamptz[], $7::bool[])\n         ON CONFLICT (id) DO UPDATE SET ended_at = EXCLUDED.ended_at, late = EXCLUDED.late",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "UuidArray",
+        "TextArray",
+        "TextArray",
+        "TextArray",
+        "TimestamptzArray",
+        "TimestamptzArray",
+        "BoolArray"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "219f8de7e25fd5c1f68628eb22b6873c834b71690ee7ba54b4cdfeb97eb40fd2"
+}

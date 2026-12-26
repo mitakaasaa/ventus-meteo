@@ -1,0 +1,23 @@
+# Who may read and publish what. Whatever is not here is forbidden.
+# After an edit recreate the container:
+#   docker compose -f deploy/docker-compose.yml up -d --force-recreate mosquitto
+# HUP is not enough: git and many editors replace the whole file, and the container sees the old one.
+
+# Without a login, only reading what is public. `users/...` is not included, so a subscription to `#`
+# does not show the rules of others.
+topic read weather/#
+topic read events/#
+topic read alerts/#
+topic read status/#
+
+# Any user with a login has the same plus a branch of their own: events and states of their rules.
+# `%u` is the user name; Mosquitto substitutes it only as a whole topic level.
+pattern read weather/#
+pattern read events/#
+pattern read alerts/#
+pattern read status/#
+pattern read users/%u/#
+
+# The service publishes everything. Ordinary users cannot have the name `weatherd` (table api_user).
+user weatherd
+topic readwrite #

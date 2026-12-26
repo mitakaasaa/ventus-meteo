@@ -1,0 +1,46 @@
+samples 1070707060
+
+## threads
+100.00% tokio-rt-worker
+
+## self
+ 21.70% [libc.so.6]
+  7.55% serde_json::ser::format_escaped_str_contents::<&mut alloc::vec::Vec<u8>, serde_json::ser::CompactFormatter>
+  4.72% <ventus_processor::rules::RuleEngine>::refresh
+  3.77% min
+  3.77% map<ventus_processor::state::Latest, chrono::datetime::DateTime<chrono::offset::utc::Utc>, ventus_processor::state::{impl#2}::summary::{closure#1}::{closure_env#0}>
+  2.83% <rumqttc::state::MqttState>::handle_outgoing_packet
+  2.83% recv<rumqttc::Request, flume::async::AsyncSignal, core::task::poll::Poll<core::result::Result<rumqttc::Request, flume::TryRecvTimeoutError>>, flume::async::{impl#16}::poll_inner::{closure_env#0}<rumqttc::Request>, flume::async::{impl#16}::poll_inner::{closure_env#1}<rumqttc::Request>>
+  2.83% max
+  2.83% lock
+  1.89% __vdso_clock_gettime
+  1.89% offset<f32>
+  1.89% needs_to_grow<alloc::alloc::Global>
+  1.89% <<&mut serde_json::ser::Serializer<_, _> as serde_core::ser::Serializer>::collect_str::Adapter<&mut alloc::vec::Vec<u8>, serde_json::ser::CompactFormatter> as core::fmt::Write>::write_char
+  1.89% <chrono::format::OffsetFormat>::format::<core::fmt::Formatter>
+  1.89% {async_fn#0}
+  1.89% <alloc::raw_vec::RawVecInner>::finish_grow
+  0.94% write_str<&mut alloc::vec::Vec<u8, alloc::alloc::Global>, serde_json::ser::CompactFormatter>
+  0.94% <ventus_processor::window::Scan>::of
+  0.94% ventus_events::publisher::drive::{closure#0}
+  0.94% <tokio::time::sleep::Sleep as core::future::future::Future>::poll
+  0.94% <tokio::sync::task::atomic_waker::AtomicWaker>::register_by_ref
+  0.94% tokio::runtime::task::raw::poll::<ventus_events::publisher::drive::{closure#0}, alloc::sync::Arc<tokio::runtime::scheduler::multi_thread::handle::Handle>>
+  0.94% tcache_get_n
+  0.94% signed_duration_since
+  0.94% reset_lifo_enabled
+  0.94% release_shared
+  0.94% realloc
+  0.94% read<u32>
+  0.94% poll_write_buf<alloc::boxed::Box<dyn rumqttc::framed::AsyncReadWrite, alloc::alloc::Global>, bytes::bytes_mut::BytesMut>
+  0.94% max<chrono::datetime::DateTime<chrono::offset::utc::Utc>>
+  0.94% is_some<ventus_processor::state::Latest>
+  0.94% into_iter<ventus_core::event::Event>
+  0.94% internal_syscall_cancel
+  0.94% hash
+  0.94% from
+  0.94% filter<chrono::datetime::DateTime<chrono::offset::utc::Utc>, ventus_processor::cadence::{impl#0}::stale_since::{closure_env#0}>
+  0.94% <f32 as zmij::private::Sealed>::write_to_zmij_buffer
+  0.94% done
+  0.94% div_euclid
+  0.94% c_rounds

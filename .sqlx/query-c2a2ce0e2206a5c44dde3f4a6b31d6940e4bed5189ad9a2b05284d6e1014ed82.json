@@ -1,0 +1,77 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n            SELECT p.station AS \"station_id!\", p.metric AS \"metric!\", o.observed_at,\n                   o.fetched_at, o.source, o.value AS \"value!\"\n            FROM UNNEST($1::text[], $2::text[], $3::timestamptz[], $4::timestamptz[],\n                        $5::bigint[]) AS p(station, metric, since, before, lim)\n            CROSS JOIN LATERAL (\n                SELECT v.observed_at, v.fetched_at, v.source, v.value\n                FROM (\n                    SELECT observed_at, fetched_at, source,\n                           CASE p.metric\n                               WHEN 'temperature' THEN temperature\n                               WHEN 'dew_point' THEN dew_point\n                               WHEN 'relative_humidity' THEN relative_humidity\n                               WHEN 'wind_speed' THEN wind_speed\n                               WHEN 'wind_direction' THEN wind_direction\n                               WHEN 'pressure_station' THEN pressure_station\n                               WHEN 'pressure_msl' THEN pressure_msl\n                               WHEN 'visibility' THEN visibility\n                               WHEN 'precipitation_1h' THEN precipitation_1h\n                           END AS value\n                    FROM observation\n                    WHERE station_id = p.station\n                      AND observed_at >= p.since AND observed_at < p.before\n                ) v\n                WHERE v.value IS NOT NULL\n                ORDER BY v.observed_at DESC\n                LIMIT p.lim\n            ) o\n            ORDER BY p.station, p.metric, o.observed_at\n            ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "station_id!",
+        "type_info": "Text",
+        "origin": "Expression"
+      },
+      {
+        "ordinal": 1,
+        "name": "metric!",
+        "type_info": "Text",
+        "origin": "Expression"
+      },
+      {
+        "ordinal": 2,
+        "name": "observed_at",
+        "type_info": "Timestamptz",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "observed_at"
+          }
+        }
+      },
+      {
+        "ordinal": 3,
+        "name": "fetched_at",
+        "type_info": "Timestamptz",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "fetched_at"
+          }
+        }
+      },
+      {
+        "ordinal": 4,
+        "name": "source",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "source"
+          }
+        }
+      },
+      {
+        "ordinal": 5,
+        "name": "value!",
+        "type_info": "Float4",
+        "origin": "Expression"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "TextArray",
+        "TextArray",
+        "TimestamptzArray",
+        "TimestamptzArray",
+        "Int8Array"
+      ]
+    },
+    "nullable": [
+      null,
+      null,
+      false,
+      false,
+      false,
+      null
+    ]
+  },
+  "hash": "c2a2ce0e2206a5c44dde3f4a6b31d6940e4bed5189ad9a2b05284d6e1014ed82"
+}

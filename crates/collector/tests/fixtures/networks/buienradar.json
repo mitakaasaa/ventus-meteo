@@ -1,0 +1,50 @@
+{
+ "$id": "1",
+ "buienradar": {
+  "$id": "2",
+  "note": "Invented values in the format of the source"
+ },
+ "actual": {
+  "$id": "3",
+  "stationmeasurements": [
+   {
+    "$id": "4",
+    "stationid": 6901,
+    "stationname": "Meetstation Voorbeeld",
+    "lat": 52.1,
+    "lon": 5.5,
+    "regio": "Voorbeeld",
+    "timestamp": "2026-12-22T22:20:00",
+    "winddirection": "ZW",
+    "airpressure": 1008.5,
+    "temperature": 7.5,
+    "groundtemperature": 6.0,
+    "feeltemperature": 5.5,
+    "visibility": 9000.0,
+    "windgusts": 6.5,
+    "windspeed": 4.5,
+    "windspeedBft": 3,
+    "humidity": 81.0,
+    "precipitation": 0.0,
+    "sunpower": 0.0,
+    "rainFallLast24Hour": 2.5,
+    "rainFallLastHour": 0.3,
+    "winddirectiondegrees": 225
+   },
+   {
+    "$id": "20",
+    "stationid": 6902,
+    "stationname": "Meetstation Proefdijk",
+    "lat": 52.7,
+    "lon": 5.2,
+    "regio": "Proefdijk",
+    "timestamp": "2026-12-22T22:20:00",
+    "winddirection": "W",
+    "windgusts": 9.5,
+    "windspeed": 7.0,
+    "windspeedBft": 4,
+    "winddirectiondegrees": 270
+   }
+  ]
+ }
+}

@@ -1,0 +1,163 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n            SELECT observed_at, source, fetched_at,\n                   temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                   pressure_station, pressure_msl, visibility, precipitation_1h\n            FROM observation\n            WHERE station_id = $1 AND observed_at >= $2 AND observed_at < $3\n            ORDER BY observed_at\n            LIMIT $4\n            ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "observed_at",
+        "type_info": "Timestamptz",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "observed_at"
+          }
+        }
+      },
+      {
+        "ordinal": 1,
+        "name": "source",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "source"
+          }
+        }
+      },
+      {
+        "ordinal": 2,
+        "name": "fetched_at",
+        "type_info": "Timestamptz",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "fetched_at"
+          }
+        }
+      },
+      {
+        "ordinal": 3,
+        "name": "temperature",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "temperature"
+          }
+        }
+      },
+      {
+        "ordinal": 4,
+        "name": "dew_point",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "dew_point"
+          }
+        }
+      },
+      {
+        "ordinal": 5,
+        "name": "relative_humidity",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "relative_humidity"
+          }
+        }
+      },
+      {
+        "ordinal": 6,
+        "name": "wind_speed",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "wind_speed"
+          }
+        }
+      },
+      {
+        "ordinal": 7,
+        "name": "wind_direction",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "wind_direction"
+          }
+        }
+      },
+      {
+        "ordinal": 8,
+        "name": "pressure_station",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "pressure_station"
+          }
+        }
+      },
+      {
+        "ordinal": 9,
+        "name": "pressure_msl",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "pressure_msl"
+          }
+        }
+      },
+      {
+        "ordinal": 10,
+        "name": "visibility",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "visibility"
+          }
+        }
+      },
+      {
+        "ordinal": 11,
+        "name": "precipitation_1h",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "observation",
+            "name": "precipitation_1h"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Text",
+        "Timestamptz",
+        "Timestamptz",
+        "Int8"
+      ]
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "hash": "b4962a0130a12bc7361fcb62f9e437a5fa4c2888bf9c21bb8c11b4ae9802bb46"
+}

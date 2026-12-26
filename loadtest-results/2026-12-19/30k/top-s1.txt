@@ -1,0 +1,46 @@
+samples 3838383800
+
+## threads
+100.00% tokio-rt-worker
+
+## self
+ 26.58% [libc.so.6]
+  4.21% <ventus_processor::rules::RuleEngine>::refresh
+  3.16% <ventus_processor::window::StationWindows>::insert
+  2.63% {closure#0}<(ventus_core::station::StationId, ventus_processor::state::Entry), alloc::alloc::Global, hashbrown::map::equivalent_key::{closure_env#0}<ventus_core::station::StationId, ventus_core::station::StationId, ventus_processor::state::Entry>>
+  2.37% div_euclid
+  2.37% cfree
+  2.11% <core::hash::sip::Hasher<core::hash::sip::Sip13Rounds> as core::hash::Hasher>::write
+  1.84% _mm_movemask_epi8
+  1.84% get_or_insert_with<ventus_processor::window::Minutes, ventus_processor::window::{impl#3}::insert::{closure_env#0}>
+  1.58% <ventus_collector::synthetic::Synthetic>::noise
+  1.58% splitmix64
+  1.58% capacity<alloc::alloc::Global>
+  1.32% wrapping_mul
+  1.32% serde_json::ser::format_escaped_str_contents::<&mut alloc::vec::Vec<u8>, serde_json::ser::CompactFormatter>
+  1.05% wrapping_add
+  1.05% [libm.so.6]
+  1.05% is_some_and<chrono::datetime::DateTime<chrono::offset::utc::Utc>, ventus_events::outbox::{impl#2}::record::{closure_env#0}>
+  0.79% <tokio::net::tcp::stream::TcpStream as tokio::io::async_write::AsyncWrite>::is_write_vectored
+  0.79% <sqlx_postgres::arguments::PgArgumentBuffer>::encode::<&core::option::Option<f32>>
+  0.79% rotate_left<u64>
+  0.79% record
+  0.79% realloc
+  0.79% is_none_or<chrono::datetime::DateTime<chrono::offset::utc::Utc>, ventus_processor::rules::{impl#4}::observe::{closure_env#0}>
+  0.79% internal_syscall_cancel
+  0.79% hash
+  0.79% {closure#0}<(ventus_core::station::StationId, ventus_processor::rules::StationState), alloc::alloc::Global, hashbrown::map::equivalent_key::{closure_env#0}<ventus_core::station::StationId, ventus_core::station::StationId, ventus_processor::rules::StationState>>
+  0.79% {closure#0}<(ventus_core::station::StationId, ventus_events::outbox::StationSlots), alloc::alloc::Global, hashbrown::map::equivalent_key::{closure_env#0}<ventus_core::station::StationId, ventus_core::station::StationId, ventus_events::outbox::StationSlots>>
+  0.79% {async_fn#0}
+  0.53% <ventus_processor::cadence::Cadence>::is_stale
+  0.53% ventus_events::publisher::drive::{closure#0}
+  0.53% <ventus_collector::synthetic::Synthetic>::metrics
+  0.53% __vdso_clock_gettime
+  0.53% <tokio::runtime::time::entry::TimerEntry as core::ops::drop::Drop>::drop
+  0.53% tokio::runtime::task::waker::wake_by_val
+  0.53% to_decimal<f32, u32>
+  0.53% <rumqttc::eventloop::EventLoop>::poll::{closure#0}
+  0.53% poll_write_buf<alloc::boxed::Box<dyn rumqttc::framed::AsyncReadWrite, alloc::alloc::Global>, bytes::bytes_mut::BytesMut>
+  0.53% offset<f32>
+  0.53% min
+  0.53% malloc

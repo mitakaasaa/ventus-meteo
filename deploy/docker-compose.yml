@@ -1,0 +1,56 @@
+# Local infrastructure for development. Not for production: simple passwords, MQTT without TLS.
+name: ventus
+
+services:
+  postgres:
+    image: timescale/timescaledb:latest-pg17
+    environment:
+      POSTGRES_USER: weatherd
+      POSTGRES_PASSWORD: weatherd
+      POSTGRES_DB: weatherd
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U weatherd -d weatherd"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  mosquitto:
+    image: eclipse-mosquitto:2
+    environment:
+      WEATHERD_MQTT_PASSWORD: ${WEATHERD_MQTT_PASSWORD:-weatherd}
+    # Passwords are in the volume next to the broker's data: users are added on the go. The password of
+    # weatherd itself is written on every start, so that it matches the variable.
+    command:
+      - sh
+      - -c
+      - |
+        set -e
+        umask 077
+        touch /mosquitto/data/passwd
+        # The file from the previous start belongs to mosquitto, while mosquitto_passwd runs as root and
+        # warns that future versions will not open a file owned by someone else.
+        chown root:root /mosquitto/data/passwd
+        mosquitto_passwd -b /mosquitto/data/passwd weatherd "$$WEATHERD_MQTT_PASSWORD"
+        # For the integration tests (crates/events/tests/mqtt.rs).
+        for user in test_alice test_bob; do
+          mosquitto_passwd -b /mosquitto/data/passwd "$$user" "$$user"
+        done
+        chown mosquitto:mosquitto /mosquitto/data/passwd
+        chmod 600 /mosquitto/data/passwd
+        exec mosquitto -c /mosquitto/config/mosquitto.conf
+    ports:
+      - "127.0.0.1:1883:1883"
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./mosquitto.acl:/mosquitto/config/mosquitto.acl:ro
+      - mosquitto-data:/mosquitto/data
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  mosquitto-data:

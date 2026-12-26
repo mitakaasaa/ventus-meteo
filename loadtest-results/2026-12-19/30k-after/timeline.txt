@@ -1,0 +1,14 @@
+2026-12-19T21:11:42.672Z === after 30k: 30000 stations
+2026-12-19T21:11:42.847Z setup: users: 3, rules created: 0, enabled again: 0, disabled: 0; checked by the engine: 3 system and 50 user rules; keys: /home/mitakaasaa/Projects/ventus-meteo/.claude/worktrees/stage5-loadtest/loadtest-results/2026-12-19/30k-after/keys.txt
+2026-12-19T21:11:42.848Z weatherd started: pid 1909743
+2026-12-19T21:11:42.850Z S3 start
+2026-12-19T21:26:43.158Z S3 end
+2026-12-19T21:26:43.160Z S2 start
+2026-12-19T22:26:43.901Z S2 end
+2026-12-19T22:26:43.903Z S5 start
+2026-12-19T22:28:43.914Z broker restart
+2026-12-19T22:28:45.835Z broker restarted
+2026-12-19T22:36:44.109Z S5 end
+2026-12-19T22:36:44.110Z weatherd stop: pid 1909743
+2026-12-19T22:36:44.690Z weatherd stopped
+2026-12-19T22:36:44.691Z === after 30k done

@@ -1,0 +1,148 @@
+2026-12-20T11:32:05.012194Z  INFO weatherd: weatherd starting version="0.1.0"
+2026-12-20T11:32:05.012254Z  WARN weatherd: synthetic provider: data for load tests only stations=30000 mix=Mix { minute: 10, ten_minutes: 40, hourly: 50 } seed=1
+2026-12-20T11:32:05.056359Z  INFO weatherd: database migrations applied
+2026-12-20T11:32:05.097100Z  INFO weatherd: collected periods loaded depth_hours=26 covered_minutes=988 last=2026-12-20 02:00:00 UTC earlier=2026-12-19 09:32:00 UTC elapsed_ms=40
+2026-12-20T11:32:05.778095Z DEBUG weatherd::restore: stations read rule_states=9845 rows=234574 deep_pairs=0 transitions_ms=66 scan_ms=538 elapsed_ms=611
+2026-12-20T11:32:06.520604Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=203678 rows_returned=203678 elapsed=1.243270231s elapsed_secs=1.243270231 slow_threshold=1s
+2026-12-20T11:32:06.543581Z DEBUG weatherd::restore: stations read from=syn-12528 rule_states=9722 rows=203678 deep_pairs=0 transitions_ms=110 scan_ms=1243 elapsed_ms=1376
+2026-12-20T11:32:06.562986Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=215683 rows_returned=215683 elapsed=1.316789988s elapsed_secs=1.316789988 slow_threshold=1s
+2026-12-20T11:32:06.567877Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=193929 rows_returned=193929 elapsed=1.31306855s elapsed_secs=1.3130685500000001 slow_threshold=1s
+2026-12-20T11:32:06.576681Z DEBUG weatherd::restore: stations read from=syn-13371 rule_states=9902 rows=215683 deep_pairs=0 transitions_ms=78 scan_ms=1318 elapsed_ms=1409
+2026-12-20T11:32:06.580236Z DEBUG weatherd::restore: stations read from=syn-15058 rule_states=10183 rows=193929 deep_pairs=0 transitions_ms=87 scan_ms=1314 elapsed_ms=1413
+2026-12-20T11:32:06.654332Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=206374 rows_returned=206374 elapsed=1.397746338s elapsed_secs=1.397746338 slow_threshold=1s
+2026-12-20T11:32:06.666308Z DEBUG weatherd::restore: stations read from=syn-10841 rule_states=9831 rows=206374 deep_pairs=0 transitions_ms=89 scan_ms=1398 elapsed_ms=1499
+2026-12-20T11:32:06.744567Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=198298 rows_returned=198298 elapsed=1.492815424s elapsed_secs=1.492815424 slow_threshold=1s
+2026-12-20T11:32:06.756561Z DEBUG weatherd::restore: stations read from=syn-14214 rule_states=9903 rows=198298 deep_pairs=0 transitions_ms=81 scan_ms=1496 elapsed_ms=1589
+2026-12-20T11:32:06.768814Z DEBUG weatherd::restore: stations read from=syn-16745 rule_states=9995 rows=202184 deep_pairs=0 transitions_ms=61 scan_ms=915 elapsed_ms=990
+2026-12-20T11:32:06.809397Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=219431 rows_returned=219431 elapsed=1.554655178s elapsed_secs=1.554655178 slow_threshold=1s
+2026-12-20T11:32:06.822028Z DEBUG weatherd::restore: stations read from=syn-11685 rule_states=10090 rows=219431 deep_pairs=0 transitions_ms=87 scan_ms=1555 elapsed_ms=1655
+2026-12-20T11:32:07.021161Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=220442 rows_returned=220442 elapsed=1.758882749s elapsed_secs=1.758882749 slow_threshold=1s
+2026-12-20T11:32:07.054686Z DEBUG weatherd::restore: stations read from=syn-15901 rule_states=9947 rows=220442 deep_pairs=0 transitions_ms=94 scan_ms=1760 elapsed_ms=1887
+2026-12-20T11:32:07.617542Z DEBUG weatherd::restore: stations read from=syn-17589 rule_states=9893 rows=217806 deep_pairs=0 transitions_ms=77 scan_ms=971 elapsed_ms=1072
+2026-12-20T11:32:07.819021Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=202478 rows_returned=202478 elapsed=1.0112813s elapsed_secs=1.0112813 slow_threshold=1s
+2026-12-20T11:32:07.835629Z DEBUG weatherd::restore: stations read from=syn-20117 rule_states=9732 rows=202478 deep_pairs=0 transitions_ms=133 scan_ms=1019 elapsed_ms=1168
+2026-12-20T11:32:07.972378Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=202676 rows_returned=202676 elapsed=1.013568424s elapsed_secs=1.013568424 slow_threshold=1s
+2026-12-20T11:32:07.983553Z DEBUG weatherd::restore: stations read from=syn-22648 rule_states=9893 rows=202676 deep_pairs=0 transitions_ms=131 scan_ms=1019 elapsed_ms=1161
+2026-12-20T11:32:08.086323Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=201929 rows_returned=201929 elapsed=1.420146614s elapsed_secs=1.420146614 slow_threshold=1s
+2026-12-20T11:32:08.094170Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=217395 rows_returned=217395 elapsed=1.232253088s elapsed_secs=1.232253088 slow_threshold=1s
+2026-12-20T11:32:08.106985Z DEBUG weatherd::restore: stations read from=syn-21804 rule_states=9896 rows=217395 deep_pairs=0 transitions_ms=87 scan_ms=1238 elapsed_ms=1337
+2026-12-20T11:32:08.115314Z DEBUG weatherd::restore: stations read from=syn-18431 rule_states=9979 rows=201929 deep_pairs=0 transitions_ms=87 scan_ms=1422 elapsed_ms=1538
+2026-12-20T11:32:08.160032Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=208335 rows_returned=208335 elapsed=1.29125802s elapsed_secs=1.29125802 slow_threshold=1s
+2026-12-20T11:32:08.174205Z DEBUG weatherd::restore: stations read from=syn-20961 rule_states=10003 rows=208335 deep_pairs=0 transitions_ms=107 scan_ms=1296 elapsed_ms=1417
+2026-12-20T11:32:08.186870Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=217891 rows_returned=217891 elapsed=1.523574482s elapsed_secs=1.523574482 slow_threshold=1s
+2026-12-20T11:32:08.195461Z DEBUG weatherd::restore: stations read from=syn-19275 rule_states=9986 rows=217891 deep_pairs=0 transitions_ms=82 scan_ms=1524 elapsed_ms=1614
+2026-12-20T11:32:08.308070Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=218346 rows_returned=218346 elapsed=1.076087392s elapsed_secs=1.076087392 slow_threshold=1s
+2026-12-20T11:32:08.337256Z DEBUG weatherd::restore: stations read from=syn-23491 rule_states=9812 rows=218346 deep_pairs=0 transitions_ms=162 scan_ms=1085 elapsed_ms=1276
+2026-12-20T11:32:08.521912Z DEBUG weatherd::restore: stations read from=syn-24335 rule_states=9859 rows=202321 deep_pairs=0 transitions_ms=101 scan_ms=790 elapsed_ms=903
+2026-12-20T11:32:09.078978Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=204997 rows_returned=204997 elapsed=1.169016754s elapsed_secs=1.169016754 slow_threshold=1s
+2026-12-20T11:32:09.082937Z DEBUG weatherd::restore: stations read from=syn-26023 rule_states=10056 rows=201841 deep_pairs=0 transitions_ms=98 scan_ms=988 elapsed_ms=1098
+2026-12-20T11:32:09.106503Z DEBUG weatherd::restore: stations read from=syn-2518 rule_states=9914 rows=204997 deep_pairs=0 transitions_ms=69 scan_ms=1173 elapsed_ms=1270
+2026-12-20T11:32:09.271525Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=206294 rows_returned=206294 elapsed=1.011944519s elapsed_secs=1.011944519 slow_threshold=1s
+2026-12-20T11:32:09.279891Z DEBUG weatherd::restore: stations read from=syn-27712 rule_states=10083 rows=206294 deep_pairs=0 transitions_ms=126 scan_ms=1029 elapsed_ms=1164
+2026-12-20T11:32:09.409893Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=200166 rows_returned=200166 elapsed=1.058150287s elapsed_secs=1.058150287 slow_threshold=1s
+2026-12-20T11:32:09.421302Z DEBUG weatherd::restore: stations read from=syn-28557 rule_states=10019 rows=200166 deep_pairs=0 transitions_ms=152 scan_ms=1083 elapsed_ms=1246
+2026-12-20T11:32:09.467601Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=220044 rows_returned=220044 elapsed=1.168375614s elapsed_secs=1.168375614 slow_threshold=1s
+2026-12-20T11:32:09.481878Z DEBUG weatherd::restore: stations read from=syn-29400 rule_states=9764 rows=220044 deep_pairs=0 transitions_ms=96 scan_ms=1172 elapsed_ms=1282
+2026-12-20T11:32:09.503959Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=199976 rows_returned=199976 elapsed=1.055418824s elapsed_secs=1.055418824 slow_threshold=1s
+2026-12-20T11:32:09.510695Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=216303 rows_returned=216303 elapsed=1.232878024s elapsed_secs=1.232878024 slow_threshold=1s
+2026-12-20T11:32:09.519140Z DEBUG weatherd::restore: stations read from=syn-3244 rule_states=9778 rows=199976 deep_pairs=0 transitions_ms=98 scan_ms=1062 elapsed_ms=1175
+2026-12-20T11:32:09.522990Z DEBUG weatherd::restore: stations read from=syn-26869 rule_states=10070 rows=216303 deep_pairs=0 transitions_ms=151 scan_ms=1251 elapsed_ms=1415
+2026-12-20T11:32:09.910613Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=208164 rows_returned=208164 elapsed=1.104914993s elapsed_secs=1.104914993 slow_threshold=1s
+2026-12-20T11:32:09.928993Z DEBUG weatherd::restore: stations read from=syn-4089 rule_states=9694 rows=208164 deep_pairs=0 transitions_ms=255 scan_ms=1133 elapsed_ms=1406
+2026-12-20T11:32:10.109586Z DEBUG weatherd::restore: stations read from=syn-5778 rule_states=9968 rows=218816 deep_pairs=0 transitions_ms=108 scan_ms=882 elapsed_ms=1002
+2026-12-20T11:32:10.232498Z DEBUG weatherd::restore: stations read from=syn-6621 rule_states=9744 rows=206055 deep_pairs=0 transitions_ms=180 scan_ms=764 elapsed_ms=952
+2026-12-20T11:32:10.274561Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="SELECT station_id, observed_at, source, …" db.statement="\n\n\n                SELECT station_id, observed_at, source, fetched_at,\n                       temperature, dew_point, relative_humidity, wind_speed, wind_direction,\n                       pressure_station, pressure_msl, visibility, precipitation_1h\n                FROM observation\n                WHERE station_id >= $1 AND station_id < $2 AND observed_at >= $3\n                \n" rows_affected=205174 rows_returned=205174 elapsed=1.056044359s elapsed_secs=1.056044359 slow_threshold=1s
+2026-12-20T11:32:10.282561Z DEBUG weatherd::restore: stations read from=syn-4933 rule_states=10006 rows=205174 deep_pairs=0 transitions_ms=99 scan_ms=1092 elapsed_ms=1199
+2026-12-20T11:32:10.367344Z DEBUG weatherd::restore: stations read from=syn-7466 rule_states=10055 rows=214085 deep_pairs=0 transitions_ms=119 scan_ms=819 elapsed_ms=945
+2026-12-20T11:32:10.432979Z DEBUG weatherd::restore: stations read from=syn-9154 rule_states=9473 rows=185949 deep_pairs=0 transitions_ms=75 scan_ms=831 elapsed_ms=913
+2026-12-20T11:32:10.464617Z DEBUG weatherd::restore: stations read from=syn-831 rule_states=9865 rows=207402 deep_pairs=0 transitions_ms=84 scan_ms=892 elapsed_ms=982
+2026-12-20T11:32:10.552047Z  INFO weatherd::restore: state restored from database stations=30000 rule_states=316960 rows=6679036 current=30000 recent_measurements=2136000 deep_pairs=0 ranges=32 connections=8 elapsed_ms=5428
+2026-12-20T11:32:11.201612Z  INFO weatherd: rules loaded rules=53 broken=0 rule_states=316960 closed_rule_states=0 retired_rule_states=0 stale_rule_states=316960
+2026-12-20T11:32:11.206255Z  INFO weatherd: http api listening addr=127.0.0.1:8090
+2026-12-20T11:32:11.278754Z  INFO ventus_collector::runner: catching up before live data provider="synthetic" from=2026-12-20 01:50:00 UTC minutes=570
+2026-12-20T11:32:11.881500Z  WARN ventus_events::publisher: mqtt connection failed error=I/O: Connection refused (os error 111) host=localhost port=1884 failures=1 retry_in_ms=1000
+2026-12-20T11:32:12.882919Z  WARN ventus_events::publisher: mqtt connection failed error=I/O: Connection refused (os error 111) host=localhost port=1884 failures=2 retry_in_ms=2000
+2026-12-20T11:32:13.683458Z ERROR ventus_events::outbox: event queue full, oldest events dropped dropped=9699 dropped_total=9699 queued=10000
+2026-12-20T11:32:14.885387Z  WARN ventus_events::publisher: mqtt connection failed error=I/O: Connection refused (os error 111) host=localhost port=1884 failures=3 retry_in_ms=4000
+2026-12-20T11:32:15.882051Z ERROR ventus_events::outbox: event queue full, oldest events dropped dropped=5325 dropped_total=15024 queued=10000
+2026-12-20T11:32:18.886510Z  WARN ventus_events::publisher: mqtt connection failed error=I/O: Connection refused (os error 111) host=localhost port=1884 failures=4 retry_in_ms=8000
+2026-12-20T11:32:26.888026Z  WARN ventus_events::publisher: mqtt connection failed error=I/O: Connection refused (os error 111) host=localhost port=1884 failures=5 retry_in_ms=16000
+2026-12-20T11:32:27.283462Z ERROR ventus_events::outbox: event queue full, oldest events dropped dropped=5297 dropped_total=20321 queued=10000
+2026-12-20T11:32:27.412398Z ERROR ventus_events::outbox: event queue full, oldest events dropped dropped=21099 dropped_total=41420 queued=10000
+2026-12-20T11:32:27.559441Z ERROR ventus_events::outbox: event queue full, oldest events dropped dropped=5270 dropped_total=46690 queued=10000
+2026-12-20T11:32:27.653937Z ERROR ventus_events::outbox: event queue full, oldest events dropped dropped=5188 dropped_total=51878 queued=10000
+2026-12-20T11:32:27.784432Z ERROR ventus_events::outbox: event queue full, oldest events dropped dropped=20845 dropped_total=72723 queued=10000
+2026-12-20T11:32:31.252048Z  INFO weatherd: shutdown signal received, stopping
+2026-12-20T11:32:31.252126Z  INFO ventus_collector::runner: shutdown, collector stops provider="synthetic"
+2026-12-20T11:32:31.252176Z  INFO ventus_processor::reload: rule reloader stops
+2026-12-20T11:32:31.254760Z  INFO ventus_processor: processor stats period_ms=20043 batches=8 observations=678334 events=82723 batch_us=15266051 batch_max_us=2330711 refreshes=8 refresh_us=415325 refresh_max_us=75238 queries=0 query_us=0 query_max_us=0
+2026-12-20T11:32:31.254770Z  INFO ventus_processor: processor stops
+2026-12-20T11:32:31.315023Z  INFO ventus_events::publisher: mqtt publisher stats period_ms=19451 sent=0 stations=30000 alerts=343703 queued_values=267000 queued_alerts=660663 queued_events=10000 connected=false
+2026-12-20T11:32:34.316405Z  WARN ventus_events::publisher: mqtt disconnect did not complete in time
+2026-12-20T11:32:34.316425Z  WARN ventus_events::publisher: publisher stops with unsent messages states=267000 alerts=660663 events=10000
+2026-12-20T11:32:34.316429Z  INFO ventus_events::publisher: publisher stops
+2026-12-20T11:32:40.253544Z ERROR weatherd: tasks did not stop in time, aborting them timeout_s=9
+2026-12-20T11:32:40.255323Z  INFO weatherd: stopped
+Error: tasks did not stop in time
+
+Stack backtrace:
+   0: msg<&str>
+             at <cargo-registry>/anyhow-1.0.105/src/backtrace.rs:10:14
+   1: format_err
+             at <cargo-registry>/anyhow-1.0.105/src/lib.rs:687:13
+   2: {async_fn#0}<ventus_collector::synthetic::Synthetic>
+             at ~/.claude/jobs/ae7a06dd/tmp/wt-master/crates/weatherd/src/main.rs:277:31
+   3: {async_fn#0}
+             at ~/.claude/jobs/ae7a06dd/tmp/wt-master/crates/weatherd/src/main.rs:92:43
+   4: {async_block#0}
+             at ~/.claude/jobs/ae7a06dd/tmp/wt-master/crates/weatherd/src/main.rs:62:84
+   5: {closure#0}<weatherd::main::{async_block_env#0}>
+             at <cargo-registry>/tokio-1.54.1/src/runtime/park.rs:376:71
+   6: with_budget<core::task::poll::Poll<core::result::Result<(), anyhow::Error>>, tokio::runtime::park::{impl#4}::block_on::{closure_env#0}<weatherd::main::{async_block_env#0}>>
+             at <cargo-registry>/tokio-1.54.1/src/task/coop/mod.rs:167:5
+   7: budget<core::task::poll::Poll<core::result::Result<(), anyhow::Error>>, tokio::runtime::park::{impl#4}::block_on::{closure_env#0}<weatherd::main::{async_block_env#0}>>
+             at <cargo-registry>/tokio-1.54.1/src/task/coop/mod.rs:133:5
+   8: block_on<weatherd::main::{async_block_env#0}>
+             at <cargo-registry>/tokio-1.54.1/src/runtime/park.rs:376:31
+   9: block_on<weatherd::main::{async_block_env#0}>
+             at <cargo-registry>/tokio-1.54.1/src/runtime/context/blocking.rs:66:14
+  10: {closure#0}<weatherd::main::{async_block_env#0}>
+             at <cargo-registry>/tokio-1.54.1/src/runtime/scheduler/multi_thread/mod.rs:90:22
+  11: enter_runtime<tokio::runtime::scheduler::multi_thread::{impl#0}::block_on::{closure_env#0}<weatherd::main::{async_block_env#0}>, core::result::Result<(), anyhow::Error>>
+             at <cargo-registry>/tokio-1.54.1/src/runtime/context/runtime.rs:65:16
+  12: block_on<weatherd::main::{async_block_env#0}>
+             at <cargo-registry>/tokio-1.54.1/src/runtime/scheduler/multi_thread/mod.rs:89:9
+  13: block_on_inner<weatherd::main::{async_block_env#0}>
+             at <cargo-registry>/tokio-1.54.1/src/runtime/runtime.rs:381:50
+  14: block_on<weatherd::main::{async_block_env#0}>
+             at <cargo-registry>/tokio-1.54.1/src/runtime/runtime.rs:348:18
+  15: main
+             at ~/.claude/jobs/ae7a06dd/tmp/wt-master/crates/weatherd/src/main.rs:61:53
+  16: call_once<fn() -> core::result::Result<(), anyhow::Error>, ()>
+             at <rust-src>/library/core/src/ops/function.rs:250:5
+  17: __rust_begin_short_backtrace<fn() -> core::result::Result<(), anyhow::Error>, core::result::Result<(), anyhow::Error>>
+             at <rust-src>/library/std/src/sys/backtrace.rs:166:18
+  18: {closure#0}<core::result::Result<(), anyhow::Error>>
+             at <rust-src>/library/std/src/rt.rs:206:18
+  19: <&dyn core::ops::function::Fn<(), Output = i32> + core::marker::Sync + core::panic::unwind_safe::RefUnwindSafe as core::ops::function::FnOnce<()>>::call_once
+             at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core/src/ops/function.rs:287:21
+  20: std::panicking::catch_unwind::do_call::<&dyn core::ops::function::Fn<(), Output = i32> + core::marker::Sync + core::panic::unwind_safe::RefUnwindSafe, i32>
+             at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std/src/panicking.rs:573:43
+  21: std::panicking::catch_unwind::<i32, &dyn core::ops::function::Fn<(), Output = i32> + core::marker::Sync + core::panic::unwind_safe::RefUnwindSafe>
+             at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std/src/panicking.rs:541:19
+  22: std::panic::catch_unwind::<&dyn core::ops::function::Fn<(), Output = i32> + core::marker::Sync + core::panic::unwind_safe::RefUnwindSafe, i32>
+             at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std/src/panic.rs:359:14
+  23: std::rt::lang_start_internal::{closure#0}
+             at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std/src/rt.rs:175:24
+  24: std::panicking::catch_unwind::do_call::<std::rt::lang_start_internal::{closure#0}, isize>
+             at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std/src/panicking.rs:573:43
+  25: std::panicking::catch_unwind::<isize, std::rt::lang_start_internal::{closure#0}>
+             at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std/src/panicking.rs:541:19
+  26: std::panic::catch_unwind::<std::rt::lang_start_internal::{closure#0}, isize>
+             at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std/src/panic.rs:359:14
+  27: std::rt::lang_start_internal
+             at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std/src/rt.rs:171:5
+  28: main
+  29: <unknown>
+  30: __libc_start_main
+  31: _start

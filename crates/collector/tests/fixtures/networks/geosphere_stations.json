@@ -1,0 +1,71 @@
+{
+ "title": "TAWES",
+ "parameters": [],
+ "frequency": "10min",
+ "type": "station",
+ "mode": "current",
+ "response_formats": [
+  "geojson",
+  "csv"
+ ],
+ "time": "2026-12-24T13:10+00:00",
+ "stations": [
+  {
+   "type": "INDIVIDUAL",
+   "id": "11343",
+   "name": "SONNBLICK - AUTOM.",
+   "state": "Salzburg",
+   "lat": 47.05416666666667,
+   "lon": 12.9575,
+   "altitude": 3109.0,
+   "valid_from": "1997-08-31T00:00:00",
+   "valid_to": "2027-12-24T13:18:33",
+   "has_sunshine": false,
+   "has_global_radiation": false,
+   "is_active": true
+  },
+  {
+   "type": "INDIVIDUAL",
+   "id": "11035",
+   "name": "WIEN/HOHE WARTE",
+   "state": "Wien",
+   "lat": 48.24861111111111,
+   "lon": 16.35638888888889,
+   "altitude": 198.0,
+   "valid_from": "1972-01-01T00:00:00",
+   "valid_to": "2027-12-24T13:18:33",
+   "has_sunshine": false,
+   "has_global_radiation": false,
+   "is_active": true
+  },
+  {
+   "type": "INDIVIDUAL",
+   "id": "8989114",
+   "name": "HORNSTEIN",
+   "state": "Burgenland",
+   "lat": 47.87777777777778,
+   "lon": 16.451944444444443,
+   "altitude": 312.0,
+   "valid_from": "2024-03-04T00:00:00",
+   "valid_to": "2027-12-24T13:18:33",
+   "has_sunshine": false,
+   "has_global_radiation": false,
+   "is_active": true
+  },
+  {
+   "type": "INDIVIDUAL",
+   "id": "11384",
+   "name": "HIRSCHENKOGEL",
+   "state": "Niederösterreich",
+   "lat": 47.623333333333335,
+   "lon": 15.833333333333334,
+   "altitude": 1318.0,
+   "valid_from": "1994-06-13T00:00:00",
+   "valid_to": "2025-05-21T00:00:00",
+   "has_sunshine": false,
+   "has_global_radiation": false,
+   "is_active": false
+  }
+ ],
+ "id_type": "Synop"
+}

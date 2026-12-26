@@ -1,0 +1,79 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.94"
+license = "MIT OR Apache-2.0"
+publish = false
+
+# Versions of the dependencies are set here once; the crates use them through `dep = { workspace = true }`.
+[workspace.dependencies]
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "signal", "sync", "time"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter", "fmt"] }
+anyhow = "1.0.105"
+thiserror = "2.0.21"
+serde = { version = "1.0.229", features = ["derive"] }
+# raw_value: records of a source are parsed one by one, an invalid one does not spoil the others.
+serde_json = { version = "1.0.154", features = ["raw_value"] }
+chrono = { version = "0.4.45", default-features = false, features = ["std", "clock", "serde"] }
+# METAR files are compressed themselves and not at the HTTP level. The crate is already in the build, through reqwest.
+flate2 = "1.1.11"
+# Networks that return XML (Finland, Slovenia, Cyprus). No dependencies, does not parse DTD.
+roxmltree = "0.21.3"
+# Without default features: HTTP/2, system-proxy and charset are not needed; TLS is rustls.
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls", "gzip"] }
+
+# Without default features: form, matched-path, original-uri, tower-log are not needed.
+axum = { version = "0.8.9", default-features = false, features = ["http1", "json", "query", "tokio", "tracing"] }
+utoipa = { version = "6.0.0", features = ["chrono", "uuid"] }
+tower = { version = "0.5.3", features = ["util"] }
+# Without TLS: the database is local. macros = SQL checks at compile time, migrate = sqlx::migrate!,
+# uuid = event ids.
+sqlx = { version = "0.9.1", default-features = false, features = ["postgres", "runtime-tokio", "chrono", "uuid", "macros", "migrate"] }
+# Reading a stream of sqlx rows (`try_next`); already in the build through sqlx.
+futures-util = { version = "0.3.34", default-features = false }
+# Without default features: TLS is not needed (the broker is local), only TCP is left.
+rumqttc = { version = "0.25.1", default-features = false }
+# The WIS 2.0 subscription goes over TLS (only collector enables rumqttc with `use-rustls`).
+# Certificates are checked in the same way as in reqwest: the TLS setup of rumqttc itself panics if
+# the system certificates cannot be read.
+rustls-platform-verifier = "0.7.1"
+# Reports inside WIS 2.0 messages. The crate is already in the build, through axum.
+base64 = "0.23.1"
+# v7: event ids are ordered by time; serde: serialization to CloudEvents.
+uuid = { version = "1.29.3", features = ["v7", "serde"] }
+# API access keys: random bytes from the OS and a hash for the database. Both are already in the tree (sqlx, uuid).
+getrandom = "0.4.3"
+sha2 = { version = "0.11.0", default-features = false }
+# Benchmarks. Without default features: plots and parallel statistics are not needed.
+criterion = { version = "0.8.2", default-features = false, features = ["cargo_bench_support"] }
+
+ventus-core = { path = "crates/core" }
+ventus-collector = { path = "crates/collector" }
+ventus-processor = { path = "crates/processor" }
+ventus-api = { path = "crates/api" }
+ventus-storage = { path = "crates/storage" }
+ventus-events = { path = "crates/events" }
+ventus-monitor = { path = "crates/monitor" }
+
+# Conventions (docs/develop/set-up.md) that the compiler/clippy checks.
+[workspace.lints.rust]
+# deny and not forbid: where justified, `#[allow(unsafe_code)]` + `// SAFETY:` + a benchmark is possible.
+unsafe_code = "deny"
+
+[workspace.lints.clippy]
+# unwrap/expect are forbidden outside tests (clippy.toml allows them in tests).
+unwrap_used = "warn"
+expect_used = "warn"
+print_stdout = "warn"
+print_stderr = "warn"
+dbg_macro = "warn"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+debug = "line-tables-only"  # readable stack traces and profiles without bloating the binary

@@ -1,0 +1,28 @@
+2026-12-19T17:50:33.033Z === 30k: 30000 stations
+2026-12-19T17:50:35.051Z setup: users: 3, rules created: 50, enabled again: 0, disabled: 0; checked by the engine: 3 system and 50 user rules; keys: /home/mitakaasaa/Projects/ventus-meteo/loadtest-results/30k/keys.txt
+2026-12-19T17:50:35.190Z weatherd started (weatherd): pid 1545603 wrapper 1545598
+2026-12-19T17:50:35.192Z S1 start
+2026-12-19T17:50:40.195Z perf s1 enable
+2026-12-19T17:51:40.210Z perf s1 disable
+2026-12-19T18:05:35.482Z S1 end
+2026-12-19T18:05:35.485Z S2 start
+2026-12-19T18:15:35.498Z perf s2 enable
+2026-12-19T18:17:35.542Z perf s2 disable
+2026-12-19T18:35:36.042Z S2 end
+2026-12-19T18:35:36.043Z S4 start
+2026-12-19T18:40:06.057Z perf s4 enable
+2026-12-19T18:41:06.076Z perf s4 disable
+2026-12-19T18:46:36.305Z S4 end
+2026-12-19T18:46:36.307Z S5 start
+2026-12-19T18:48:36.315Z broker restart
+2026-12-19T18:48:38.496Z broker restarted
+2026-12-19T18:56:36.509Z S5 end
+2026-12-19T18:56:36.512Z weatherd stop: pid 1545603
+2026-12-19T18:56:37.175Z weatherd stopped
+2026-12-19T18:56:37.176Z S3 down for 3600 s
+2026-12-19T19:56:37.196Z weatherd started (weatherd-s3): pid 1783351 wrapper 1783351
+2026-12-19T19:56:37.204Z S3 start
+2026-12-19T20:11:37.886Z S3 end
+2026-12-19T20:11:37.888Z weatherd stop: pid 1783351
+2026-12-19T20:11:38.400Z weatherd stopped
+2026-12-19T20:11:38.402Z === 30k done

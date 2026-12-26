@@ -1,0 +1,2 @@
+fix-20b: to rules loaded 6.1 s, weatherd rss peak 2016 MB, cpu 20.8 s, postgres cpu 15.4 s, memory peak 1.998GiB 
+fix-20b: stop 9.0 s, timed out

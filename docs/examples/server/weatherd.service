@@ -1,0 +1,22 @@
+[Unit]
+Description=ventus-meteo weather data service
+Wants=network-online.target
+After=network-online.target docker.service
+
+[Service]
+ExecStart=/opt/ventus/weatherd
+EnvironmentFile=/opt/ventus/.env
+# The service writes nothing to disk and needs no rights.
+DynamicUser=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+# After a power cut the database may start later than the service.
+Restart=always
+RestartSec=10
+# It stops within 9 seconds: it has to write what it has collected.
+TimeoutStopSec=15
+
+[Install]
+WantedBy=multi-user.target

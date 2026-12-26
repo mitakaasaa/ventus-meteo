@@ -1,0 +1,25 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n            SELECT m.minute AS \"minute!\"\n            FROM generate_series(\n                date_trunc('minute', $2::timestamptz), $3::timestamptz, INTERVAL '1 minute'\n            ) AS m(minute)\n            CROSS JOIN LATERAL (\n                SELECT 1 FROM observation o\n                WHERE o.observed_at >= m.minute\n                  AND o.observed_at < m.minute + INTERVAL '1 minute'\n                  AND o.observed_at >= $2 AND o.observed_at < $3\n                  AND o.source = $1\n                ORDER BY o.observed_at\n                LIMIT 1\n            ) AS hit\n            WHERE m.minute < $3\n            ORDER BY m.minute\n            ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "minute!",
+        "type_info": "Timestamptz",
+        "origin": "Expression"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Text",
+        "Timestamptz",
+        "Timestamptz"
+      ]
+    },
+    "nullable": [
+      null
+    ]
+  },
+  "hash": "c370aabb524351c1489aad46fd04ea6490d2f27e59196c23326fa41f52a8bdba"
+}

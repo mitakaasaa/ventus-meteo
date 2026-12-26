@@ -1,0 +1,190 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n            SELECT id, station_id, rule, transition, reason, observed_at, fetched_at, source,\n                   metric, aggregate, window_secs, value, previous_value, threshold\n            FROM event\n            WHERE ($1::uuid IS NULL OR id > $1)\n              AND ($2::text IS NULL OR station_id = $2)\n              AND ($3::text IS NULL OR rule = $3)\n              AND ($4::timestamptz IS NULL OR observed_at >= $4)\n              AND ($5::timestamptz IS NULL OR observed_at < $5)\n              -- The owner is the part of the rule id before the first hyphen, system rules\n              -- have no hyphen (`RuleId::owner`; guaranteed by a CHECK in the `rule` table).\n              AND (position('-' IN rule) = 0 OR split_part(rule, '-', 1) = $6)\n            ORDER BY id\n            LIMIT $7\n            ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "id",
+        "type_info": "Uuid",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "id"
+          }
+        }
+      },
+      {
+        "ordinal": 1,
+        "name": "station_id",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "station_id"
+          }
+        }
+      },
+      {
+        "ordinal": 2,
+        "name": "rule",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "rule"
+          }
+        }
+      },
+      {
+        "ordinal": 3,
+        "name": "transition",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "transition"
+          }
+        }
+      },
+      {
+        "ordinal": 4,
+        "name": "reason",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "reason"
+          }
+        }
+      },
+      {
+        "ordinal": 5,
+        "name": "observed_at",
+        "type_info": "Timestamptz",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "observed_at"
+          }
+        }
+      },
+      {
+        "ordinal": 6,
+        "name": "fetched_at",
+        "type_info": "Timestamptz",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "fetched_at"
+          }
+        }
+      },
+      {
+        "ordinal": 7,
+        "name": "source",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "source"
+          }
+        }
+      },
+      {
+        "ordinal": 8,
+        "name": "metric",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "metric"
+          }
+        }
+      },
+      {
+        "ordinal": 9,
+        "name": "aggregate",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "aggregate"
+          }
+        }
+      },
+      {
+        "ordinal": 10,
+        "name": "window_secs",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "window_secs"
+          }
+        }
+      },
+      {
+        "ordinal": 11,
+        "name": "value",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "value"
+          }
+        }
+      },
+      {
+        "ordinal": 12,
+        "name": "previous_value",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "previous_value"
+          }
+        }
+      },
+      {
+        "ordinal": 13,
+        "name": "threshold",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "threshold"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Uuid",
+        "Text",
+        "Text",
+        "Timestamptz",
+        "Timestamptz",
+        "Text",
+        "Int8"
+      ]
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "hash": "78e531c40e27b01ce52145731ac6a9a0e2cf79a0d05949bb92ba74646dcbdf1b"
+}

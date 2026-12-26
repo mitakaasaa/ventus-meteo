@@ -1,0 +1,1299 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "0c47645f-752e-6c66-8d82-dffb80dae530",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "humidity",
+    "created": "2026-12-22T20:10:20.721206Z",
+    "value": 95.2,
+    "observed": "2026-12-22T20:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "d76ba53c-155d-ac40-49ef-224e2cfdb0d7",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "pressure",
+    "created": "2026-12-22T20:10:20.722564Z",
+    "value": 1014.0,
+    "observed": "2026-12-22T20:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fc84717b-edf8-98bb-97b5-e82195923ed6",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "pressure_at_sea",
+    "created": "2026-12-22T20:10:20.724465Z",
+    "value": 1016.0,
+    "observed": "2026-12-22T20:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "da0324a0-c45f-057a-303f-2629cb259e49",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "temp_dew",
+    "created": "2026-12-22T20:10:20.726171Z",
+    "value": 3.8,
+    "observed": "2026-12-22T20:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "624c30f9-7af2-cbb2-34d2-a272d46189f4",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "temp_dry",
+    "created": "2026-12-22T20:10:20.726594Z",
+    "value": 4.5,
+    "observed": "2026-12-22T20:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "1fd56640-0b47-b7d6-bb8c-cd893b01029e",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "wind_dir",
+    "created": "2026-12-22T20:10:20.727601Z",
+    "value": 120.0,
+    "observed": "2026-12-22T20:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "3d9e4097-57a2-1dfc-49dc-10ad48e4f69b",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "wind_speed",
+    "created": "2026-12-22T20:10:20.727989Z",
+    "value": 3.6,
+    "observed": "2026-12-22T20:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "e373ec66-a23f-d503-c391-fc9b5432e910",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "cloud_cover",
+    "created": "2026-12-22T20:10:20.85351Z",
+    "value": 100.0,
+    "observed": "2026-12-22T20:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "92c5766c-e18b-a5fa-9da6-7148e34c209f",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "visibility",
+    "created": "2026-12-22T20:10:20.85436Z",
+    "value": 10000.0,
+    "observed": "2026-12-22T20:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "f0029edf-02ed-f9e9-8c9b-63043f7e947e",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3188,
+     55.4709
+    ]
+   },
+   "properties": {
+    "parameterId": "precip_past10min",
+    "created": "2026-12-22T20:11:00.969308Z",
+    "value": 0.0,
+    "observed": "2026-12-22T20:10:00Z",
+    "stationId": "05408"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "24f5904a-a5c2-3721-3418-61ab0be20abb",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "temp_dew",
+    "created": "2026-12-22T20:00:25.070422Z",
+    "value": 3.9,
+    "observed": "2026-12-22T20:00:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "8fa6bd86-ed22-2b9b-7e89-f1b719f75c80",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "temp_dry",
+    "created": "2026-12-22T20:00:25.070714Z",
+    "value": 4.4,
+    "observed": "2026-12-22T20:00:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "46daed7b-bcf8-5687-e02a-ad66125a9947",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "wind_dir",
+    "created": "2026-12-22T20:00:25.072425Z",
+    "value": 112.0,
+    "observed": "2026-12-22T20:00:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "717fead7-b35f-82b6-a18b-1a889ef81c09",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "wind_speed",
+    "created": "2026-12-22T20:00:25.073676Z",
+    "value": 3.6,
+    "observed": "2026-12-22T20:00:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "06b8419d-413a-f121-6114-1fb78c9dd270",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "humidity",
+    "created": "2026-12-22T20:00:25.146277Z",
+    "value": 96.4,
+    "observed": "2026-12-22T20:00:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bbfd2375-fbdf-e540-1cfe-666b7a26453c",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "pressure",
+    "created": "2026-12-22T20:00:25.14686Z",
+    "value": 1013.9,
+    "observed": "2026-12-22T20:00:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "72d6c047-ade6-3612-3179-4f18759b0560",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "pressure_at_sea",
+    "created": "2026-12-22T20:00:25.147092Z",
+    "value": 1016.0,
+    "observed": "2026-12-22T20:00:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "0498b00d-28d5-0b46-75f5-f136e1fb73a4",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "cloud_cover",
+    "created": "2026-12-22T20:00:25.150752Z",
+    "value": 100.0,
+    "observed": "2026-12-22T20:00:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "6cdcb662-5ca6-1111-c8e9-c03a5851c7bf",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "visibility",
+    "created": "2026-12-22T20:00:25.151187Z",
+    "value": 10000.0,
+    "observed": "2026-12-22T20:00:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "a2d34231-77e9-ab37-c397-98af29ce2c0b",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3188,
+     55.4709
+    ]
+   },
+   "properties": {
+    "parameterId": "precip_past10min",
+    "created": "2026-12-22T20:01:02.26445Z",
+    "value": 0.0,
+    "observed": "2026-12-22T20:00:00Z",
+    "stationId": "05408"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "200efa4c-e972-000c-31cd-e8c8ff0ef366",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3188,
+     55.4709
+    ]
+   },
+   "properties": {
+    "parameterId": "precip_past1h",
+    "created": "2026-12-22T20:01:02.264907Z",
+    "value": 0.0,
+    "observed": "2026-12-22T20:00:00Z",
+    "stationId": "05408"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "c5e435af-f9d3-0c95-a3ff-bc82dad5a02a",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "pressure",
+    "created": "2026-12-22T19:50:27.768025Z",
+    "value": 1013.8,
+    "observed": "2026-12-22T19:50:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "3f9eb793-22a1-1a7d-f61b-5b42b4653964",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "pressure_at_sea",
+    "created": "2026-12-22T19:50:27.769236Z",
+    "value": 1015.8,
+    "observed": "2026-12-22T19:50:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "e4f537ef-466a-e040-092b-6d0a6c2ad9c2",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "temp_dew",
+    "created": "2026-12-22T19:50:27.770932Z",
+    "value": 3.9,
+    "observed": "2026-12-22T19:50:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bf97e39b-99ed-09e3-ee32-223034292376",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "temp_dry",
+    "created": "2026-12-22T19:50:27.772031Z",
+    "value": 4.5,
+    "observed": "2026-12-22T19:50:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "76390ab4-bd79-d560-0e80-709dfd5a3bd6",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "wind_dir",
+    "created": "2026-12-22T19:50:27.846742Z",
+    "value": 115.0,
+    "observed": "2026-12-22T19:50:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "711477b7-93c0-f532-0e87-367d56b19bbd",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "wind_speed",
+    "created": "2026-12-22T19:50:27.848979Z",
+    "value": 4.63,
+    "observed": "2026-12-22T19:50:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "c8b818b2-3ac4-206c-b1d2-1696ac1b16db",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "humidity",
+    "created": "2026-12-22T19:50:27.766582Z",
+    "value": 96.1,
+    "observed": "2026-12-22T19:50:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "52c15d12-1bb0-0ecf-5a2b-2607ed7ea13d",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "cloud_cover",
+    "created": "2026-12-22T19:50:27.96766Z",
+    "value": 100.0,
+    "observed": "2026-12-22T19:50:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "377a7392-d51a-6dbd-1db8-f064b5f44a1b",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "visibility",
+    "created": "2026-12-22T19:50:27.968177Z",
+    "value": 10000.0,
+    "observed": "2026-12-22T19:50:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "251d3130-20aa-18f7-acc4-5511d56773b0",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3188,
+     55.4709
+    ]
+   },
+   "properties": {
+    "parameterId": "precip_past10min",
+    "created": "2026-12-22T19:51:05.867007Z",
+    "value": 0.0,
+    "observed": "2026-12-22T19:50:00Z",
+    "stationId": "05408"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "36d5eff6-101b-e1e6-4a2a-4652f42c162a",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3188,
+     55.4709
+    ]
+   },
+   "properties": {
+    "parameterId": "precip_past10min",
+    "created": "2026-12-22T19:41:08.01965Z",
+    "value": 0.0,
+    "observed": "2026-12-22T19:40:00Z",
+    "stationId": "05408"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "89439a8a-cfaf-facc-e888-ee58d0e86b42",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "humidity",
+    "created": "2026-12-22T19:40:30.897351Z",
+    "value": 96.1,
+    "observed": "2026-12-22T19:40:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "67668631-6ccc-f1cd-33a9-5d3e8cbe707d",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "pressure",
+    "created": "2026-12-22T19:40:30.898286Z",
+    "value": 1013.7,
+    "observed": "2026-12-22T19:40:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "18442a46-dacc-20fa-6000-f91980babaef",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "pressure_at_sea",
+    "created": "2026-12-22T19:40:30.899639Z",
+    "value": 1015.8,
+    "observed": "2026-12-22T19:40:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "5ef43396-0bc8-7f05-2156-c14b31641764",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "temp_dew",
+    "created": "2026-12-22T19:40:30.903052Z",
+    "value": 3.9,
+    "observed": "2026-12-22T19:40:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "7cfd0830-799e-7950-c033-798164e675a8",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "temp_dry",
+    "created": "2026-12-22T19:40:30.905608Z",
+    "value": 4.5,
+    "observed": "2026-12-22T19:40:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "8d1fef16-84c1-b21f-c4d2-c5c6f406d956",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "wind_dir",
+    "created": "2026-12-22T19:40:30.907805Z",
+    "value": 120.0,
+    "observed": "2026-12-22T19:40:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "723adf1b-3aba-dd16-5ae6-8a6d5770e1ce",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "wind_speed",
+    "created": "2026-12-22T19:40:30.910097Z",
+    "value": 3.6,
+    "observed": "2026-12-22T19:40:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ac2dbdb8-0806-911b-d86d-417c9f73538b",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "cloud_cover",
+    "created": "2026-12-22T19:40:30.947441Z",
+    "value": 100.0,
+    "observed": "2026-12-22T19:40:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "83440bc3-66a8-ff35-69f6-78fc161d2d8c",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "visibility",
+    "created": "2026-12-22T19:40:30.948437Z",
+    "value": 10000.0,
+    "observed": "2026-12-22T19:40:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "9333b2fa-f3c9-7db1-a27e-5e7707d4d4da",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "humidity",
+    "created": "2026-12-22T19:30:21.095113Z",
+    "value": 95.7,
+    "observed": "2026-12-22T19:30:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "494bf9d1-fe1a-0121-0b09-6f024fdd954e",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "pressure",
+    "created": "2026-12-22T19:30:21.095868Z",
+    "value": 1013.8,
+    "observed": "2026-12-22T19:30:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "898a902f-dfdd-dfbf-2d51-3f9a7e01a15b",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "pressure_at_sea",
+    "created": "2026-12-22T19:30:21.096442Z",
+    "value": 1015.8,
+    "observed": "2026-12-22T19:30:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "65a778b7-a88e-2d34-f353-466474175de8",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "temp_dew",
+    "created": "2026-12-22T19:30:21.099705Z",
+    "value": 3.8,
+    "observed": "2026-12-22T19:30:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "9d88ff36-3269-a7eb-0735-5de7fde082d6",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "temp_dry",
+    "created": "2026-12-22T19:30:21.099956Z",
+    "value": 4.5,
+    "observed": "2026-12-22T19:30:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "d78cfc7f-afe5-c9f9-06c9-d81d692e376d",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "wind_dir",
+    "created": "2026-12-22T19:30:21.100394Z",
+    "value": 113.0,
+    "observed": "2026-12-22T19:30:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "f952eac1-e0b3-2ad0-857d-75d128878afd",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "wind_speed",
+    "created": "2026-12-22T19:30:21.100888Z",
+    "value": 3.09,
+    "observed": "2026-12-22T19:30:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "f6937f1c-846a-3d0a-1b8b-231cfd5ebe4d",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "cloud_cover",
+    "created": "2026-12-22T19:30:21.117364Z",
+    "value": 100.0,
+    "observed": "2026-12-22T19:30:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "059cfb54-fc02-0d40-e0e9-5b162e3bf241",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "visibility",
+    "created": "2026-12-22T19:30:21.117651Z",
+    "value": 10000.0,
+    "observed": "2026-12-22T19:30:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "0e731c33-a363-7bed-e7c4-d736b1a84b45",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3188,
+     55.4709
+    ]
+   },
+   "properties": {
+    "parameterId": "precip_past10min",
+    "created": "2026-12-22T19:31:06.455275Z",
+    "value": 0.0,
+    "observed": "2026-12-22T19:30:00Z",
+    "stationId": "05408"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "0e83c430-5912-3853-e9f8-1eccf9bfa091",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "temp_dew",
+    "created": "2026-12-22T19:20:19.354587Z",
+    "value": 3.8,
+    "observed": "2026-12-22T19:20:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "b2991f19-2e29-9dff-e5c8-72a0c2c7a0eb",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "temp_dry",
+    "created": "2026-12-22T19:20:19.355027Z",
+    "value": 4.4,
+    "observed": "2026-12-22T19:20:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "8151677f-ec09-071b-2ff1-c64050a13107",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "wind_dir",
+    "created": "2026-12-22T19:20:19.356011Z",
+    "value": 107.0,
+    "observed": "2026-12-22T19:20:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "1596d7b7-a73c-1a6d-d356-93fa4dc67a94",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "wind_speed",
+    "created": "2026-12-22T19:20:19.358989Z",
+    "value": 3.6,
+    "observed": "2026-12-22T19:20:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "4431c814-4122-7d7c-adc2-80bf3d0404f0",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "cloud_cover",
+    "created": "2026-12-22T19:20:19.553759Z",
+    "value": 100.0,
+    "observed": "2026-12-22T19:20:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bd717a50-c27b-559c-7b37-4a4ecaea4474",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "visibility",
+    "created": "2026-12-22T19:20:19.554146Z",
+    "value": 10000.0,
+    "observed": "2026-12-22T19:20:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "55be6189-5d7e-5e06-903b-ffe6f0b8426d",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "humidity",
+    "created": "2026-12-22T19:20:19.554594Z",
+    "value": 95.6,
+    "observed": "2026-12-22T19:20:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "69188498-a9f6-42bc-eb59-be551d46febc",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "pressure",
+    "created": "2026-12-22T19:20:19.55482Z",
+    "value": 1013.7,
+    "observed": "2026-12-22T19:20:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cd1c203b-9d06-e73d-a0fa-75fb88223896",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "pressure_at_sea",
+    "created": "2026-12-22T19:20:19.554982Z",
+    "value": 1015.7,
+    "observed": "2026-12-22T19:20:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "f86a6624-1bc7-668e-99a9-2c5a2754022b",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3188,
+     55.4709
+    ]
+   },
+   "properties": {
+    "parameterId": "precip_past10min",
+    "created": "2026-12-22T19:20:57.417919Z",
+    "value": 0.0,
+    "observed": "2026-12-22T19:20:00Z",
+    "stationId": "05408"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "a3a30db8-a3be-cd18-ef0f-2d106ae46d38",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "humidity",
+    "created": "2026-12-22T19:10:20.005385Z",
+    "value": 95.5,
+    "observed": "2026-12-22T19:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "e8aa0f6a-c304-3050-294e-07ce8cac2b3b",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "temp_dew",
+    "created": "2026-12-22T19:10:20.012568Z",
+    "value": 3.8,
+    "observed": "2026-12-22T19:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "8c5379ec-ef19-c8ea-7503-b553717c49f7",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "temp_dry",
+    "created": "2026-12-22T19:10:20.01479Z",
+    "value": 4.5,
+    "observed": "2026-12-22T19:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "f46a7eeb-6d7f-532d-1bef-e25f230c0ce8",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "wind_dir",
+    "created": "2026-12-22T19:10:20.017228Z",
+    "value": 103.0,
+    "observed": "2026-12-22T19:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ed99f877-25d7-2a3b-5e55-baa7fa084d5d",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "wind_speed",
+    "created": "2026-12-22T19:10:20.019934Z",
+    "value": 3.6,
+    "observed": "2026-12-22T19:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "5d41a40b-760a-9611-226f-a30a1111c4b6",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "cloud_cover",
+    "created": "2026-12-22T19:10:20.021584Z",
+    "value": 100.0,
+    "observed": "2026-12-22T19:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "5deb3d9b-8b90-b1a3-4fd8-de599fad5c94",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "visibility",
+    "created": "2026-12-22T19:10:20.023391Z",
+    "value": 10000.0,
+    "observed": "2026-12-22T19:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "93a92758-1f73-4c56-1601-a7bf26ec6a34",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "pressure",
+    "created": "2026-12-22T19:10:20.007247Z",
+    "value": 1013.5,
+    "observed": "2026-12-22T19:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "21f30c65-405d-3db1-dcf8-b5f1c90a0efe",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "parameterId": "pressure_at_sea",
+    "created": "2026-12-22T19:10:20.008722Z",
+    "value": 1015.5,
+    "observed": "2026-12-22T19:10:00Z",
+    "stationId": "06190"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "6e5a8b13-f5d9-fbb8-aa97-efde077f41e6",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3188,
+     55.4709
+    ]
+   },
+   "properties": {
+    "parameterId": "precip_past10min",
+    "created": "2026-12-22T19:11:01.348416Z",
+    "value": 0.0,
+    "observed": "2026-12-22T19:10:00Z",
+    "stationId": "05408"
+   }
+  }
+ ],
+ "timeStamp": "2026-12-22T21:41:50Z",
+ "numberReturned": 23923,
+ "links": [
+  {
+   "href": "https://opendataapi.dmi.dk/v2/metObs/collections/observation/items?datetime=2026-12-22T18:00:00Z/2026-12-22T20:59:59Z&limit=300000",
+   "rel": "self",
+   "type": "application/geo+json",
+   "title": "This document"
+  },
+  {
+   "href": "https://opendataapi.dmi.dk/v2/metObs/collections/observation/items?datetime=2026-12-22T18:00:00Z/2026-12-22T20:59:59Z&limit=300000&offset=23923",
+   "rel": "next",
+   "type": "application/geo+json",
+   "title": "Next set of results"
+  }
+ ]
+}

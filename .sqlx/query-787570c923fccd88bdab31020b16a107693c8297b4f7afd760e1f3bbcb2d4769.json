@@ -1,0 +1,184 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n                    SELECT DISTINCT ON (station_id, rule)\n                        id, station_id, rule, transition, reason, observed_at, fetched_at,\n                        source, metric, aggregate, window_secs, value, previous_value, threshold\n                    FROM event\n                    WHERE station_id >= $1\n                    ORDER BY station_id, rule, id DESC\n                    ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "id",
+        "type_info": "Uuid",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "id"
+          }
+        }
+      },
+      {
+        "ordinal": 1,
+        "name": "station_id",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "station_id"
+          }
+        }
+      },
+      {
+        "ordinal": 2,
+        "name": "rule",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "rule"
+          }
+        }
+      },
+      {
+        "ordinal": 3,
+        "name": "transition",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "transition"
+          }
+        }
+      },
+      {
+        "ordinal": 4,
+        "name": "reason",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "reason"
+          }
+        }
+      },
+      {
+        "ordinal": 5,
+        "name": "observed_at",
+        "type_info": "Timestamptz",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "observed_at"
+          }
+        }
+      },
+      {
+        "ordinal": 6,
+        "name": "fetched_at",
+        "type_info": "Timestamptz",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "fetched_at"
+          }
+        }
+      },
+      {
+        "ordinal": 7,
+        "name": "source",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "source"
+          }
+        }
+      },
+      {
+        "ordinal": 8,
+        "name": "metric",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "metric"
+          }
+        }
+      },
+      {
+        "ordinal": 9,
+        "name": "aggregate",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "aggregate"
+          }
+        }
+      },
+      {
+        "ordinal": 10,
+        "name": "window_secs",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "window_secs"
+          }
+        }
+      },
+      {
+        "ordinal": 11,
+        "name": "value",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "value"
+          }
+        }
+      },
+      {
+        "ordinal": 12,
+        "name": "previous_value",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "previous_value"
+          }
+        }
+      },
+      {
+        "ordinal": 13,
+        "name": "threshold",
+        "type_info": "Float4",
+        "origin": {
+          "Table": {
+            "table": "event",
+            "name": "threshold"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Text"
+      ]
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "hash": "787570c923fccd88bdab31020b16a107693c8297b4f7afd760e1f3bbcb2d4769"
+}

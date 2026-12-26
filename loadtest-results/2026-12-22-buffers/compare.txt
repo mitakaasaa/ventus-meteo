@@ -1,0 +1,12 @@
+cut 2026-12-22 13:20:00+00
+== before
+VmHWM: 2570488 kB
+VmRSS: 2471056 kB
+VmSwap: 6428 kB
+observations=412317 events=29894 batch_us=10201012 
+== after
+VmHWM: 1505572 kB
+VmRSS: 1365712 kB
+VmSwap: 0 kB
+observations=416665 events=30141 batch_us=7093680 
+events before 27744 after 27744 of window rules 13064 only before 0 only after 0

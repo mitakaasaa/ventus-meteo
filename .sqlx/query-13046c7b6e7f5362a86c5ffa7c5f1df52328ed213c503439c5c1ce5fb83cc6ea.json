@@ -1,0 +1,35 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n            SELECT id, definition::text AS \"definition!\"\n            FROM rule\n            WHERE enabled AND deleted_at IS NULL\n              AND (owner IS NULL OR EXISTS (\n                  SELECT FROM api_key\n                  -- LEAST skips NULL: a key that is not revoked ends at `expires_at`.\n                  WHERE user_name = rule.owner\n                    AND LEAST(expires_at, revoked_at) > now() - $1::interval\n              ))\n            ORDER BY id\n            ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "id",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "rule",
+            "name": "id"
+          }
+        }
+      },
+      {
+        "ordinal": 1,
+        "name": "definition!",
+        "type_info": "Text",
+        "origin": "Expression"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Interval"
+      ]
+    },
+    "nullable": [
+      false,
+      null
+    ]
+  },
+  "hash": "13046c7b6e7f5362a86c5ffa7c5f1df52328ed213c503439c5c1ce5fb83cc6ea"
+}

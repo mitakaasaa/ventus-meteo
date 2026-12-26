@@ -1,0 +1,54 @@
+before|400 minute stations, threshold|95.764
+before|400 minute stations, avg 1 h|191.50
+before|400 minute stations, avg 24 h|2238.2
+before|400 minute stations, drop 24 h|2178.7
+before|400 minute stations, sum 24 h|1318.5
+before|400 10-minute stations, avg 24 h|727.29
+before|400 10-minute stations, sum 24 h|641.85
+before|400 hourly stations, avg 24 h|779.59
+before|400 hourly stations, sum 24 h|649.61
+after|400 minute stations, threshold|107.73
+after|400 minute stations, avg 1 h|211.63
+after|400 minute stations, avg 24 h|1777.6
+after|400 minute stations, drop 24 h|1738.3
+after|400 minute stations, sum 24 h|1074.1
+after|400 10-minute stations, avg 24 h|374.46
+after|400 10-minute stations, sum 24 h|288.66
+after|400 hourly stations, avg 24 h|174.54
+after|400 hourly stations, sum 24 h|163.09
+before|400 minute stations, threshold|93.975
+before|400 minute stations, avg 1 h|198.97
+before|400 minute stations, avg 24 h|2137.4
+before|400 minute stations, drop 24 h|2236.4
+before|400 minute stations, sum 24 h|1236
+before|400 10-minute stations, avg 24 h|732.10
+before|400 10-minute stations, sum 24 h|671.30
+before|400 hourly stations, avg 24 h|745.18
+before|400 hourly stations, sum 24 h|665.69
+after|400 minute stations, threshold|112.97
+after|400 minute stations, avg 1 h|187.08
+after|400 minute stations, avg 24 h|1696.2
+after|400 minute stations, drop 24 h|1745.9
+after|400 minute stations, sum 24 h|1008.9
+after|400 10-minute stations, avg 24 h|384.45
+after|400 10-minute stations, sum 24 h|277.34
+after|400 hourly stations, avg 24 h|161.31
+after|400 hourly stations, sum 24 h|158.38
+before|400 minute stations, threshold|96.301
+before|400 minute stations, avg 1 h|187.14
+before|400 minute stations, avg 24 h|2201.8
+before|400 minute stations, drop 24 h|2116.7
+before|400 minute stations, sum 24 h|1269.4
+before|400 10-minute stations, avg 24 h|725.61
+before|400 10-minute stations, sum 24 h|644.86
+before|400 hourly stations, avg 24 h|776.17
+before|400 hourly stations, sum 24 h|646.98
+after|400 minute stations, threshold|105.12
+after|400 minute stations, avg 1 h|193.64
+after|400 minute stations, avg 24 h|1795.3
+after|400 minute stations, drop 24 h|1769.1
+after|400 minute stations, sum 24 h|1029.8
+after|400 10-minute stations, avg 24 h|374.13
+after|400 10-minute stations, sum 24 h|292.89
+after|400 hourly stations, avg 24 h|166.21
+after|400 hourly stations, sum 24 h|157.34

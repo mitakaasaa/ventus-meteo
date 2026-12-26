@@ -1,0 +1,77 @@
+# --- Rust ---
+/target/
+**/target/
+# Cargo.lock is NOT ignored: weatherd is a binary, builds must be reproducible.
+**/*.rs.bk
+*.pdb
+
+# rustfmt / merges
+*.orig
+*.rej
+
+# --- Secrets and local config ---
+.env
+.env.*
+!.env.example
+config.local.*
+*.local.toml
+
+# --- sqlx ---
+# The .sqlx/ directory (data for SQLX_OFFLINE) IS COMMITTED, otherwise CI cannot build query! macros.
+
+# --- Load tests ---
+# Results of the runs are committed (loadtest-results/<date>/), except the keys and the heavy raw
+# data: perf.data and heaptrack cannot be read without the same binary, the rest is ~100 MB each.
+loadtest-results/**/keys*.txt
+loadtest-results/**/perf.data*
+loadtest-results/**/perf-*.folded
+loadtest-results/**/perf-*.err
+loadtest-results/**/perf-*.script
+loadtest-results/**/.win-*
+loadtest-results/**/heaptrack-data*
+loadtest-results/**/heaptrack-peak.stacks
+loadtest-results/**/heaptrack-peak.demangled
+loadtest-results/**/api.csv
+# Build with frame pointers for perf (deploy/loadtest/scenarios).
+/target-fp/
+
+# --- Profiling and coverage ---
+*.profraw
+*.profdata
+perf.data
+perf.data.old
+flamegraph.svg
+dhat-heap.json
+heaptrack.*.zst
+heaptrack.*.gz
+lcov.info
+/coverage/
+tarpaulin-report.*
+
+# --- Docker volumes, if mounted inside the repository ---
+/deploy/data/
+/deploy/pgdata/
+/deploy/mosquitto/data/
+/deploy/mosquitto/log/
+
+# --- Editors / IDE ---
+# Shared VS Code settings are committed, the rest is personal.
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Local tools ---
+# .codegraph/ ignores its own contents through .codegraph/.gitignore.
+
+# Claude Code: .claude/settings.json, agents/, skills/, hooks/ and .mcp.json are committed, personal files are not.
+.claude/settings.local.json
+.claude/agent-memory-local/
+.claude/worktrees/

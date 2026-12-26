@@ -1,0 +1,5 @@
+new8-7b: postgres container cpu 23811 ms, docker-proxy cpu 870 ms
+new8-7b: to rules loaded 9.1 s, rss peak 1985 MB, cpu 29.0 s, postgres peak 1.985GiB 
+01:22:35.494268Z collected periods loaded depth_hours=26 covered_minutes=1418 last=2026-12-19 23:00:00 UTC earlier=2026-12-18 23:22:00 UTC elapsed_ms=62
+01:22:43.652791Z  INFO weatherd::restore: state restored from database stations=30000 rule_states=282974 rows=6678795 current=30000 recent_measurements=2136000 deep_pairs=0 ranges=32 connections=8 elapsed_ms=8119
+01:22:44.433289Z rules loaded rules=53 broken=0 rule_states=282974 closed_rule_states=0 retired_rule_states=0 stale_rule_states=282974

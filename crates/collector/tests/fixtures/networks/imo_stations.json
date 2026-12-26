@@ -1,0 +1,80 @@
+[
+ {
+  "station": 1,
+  "name": "Reykjavík",
+  "abbr": "rvk",
+  "type": "sk",
+  "lat": 64.1288833618,
+  "lon": -21.9081897736,
+  "ele": 60.2000007629,
+  "wigos": "0-20000-0-04030",
+  "owner": "Veðurstofa Íslands",
+  "start": 1920,
+  "ending": null
+ },
+ {
+  "station": 94,
+  "name": "Kirkjuból",
+  "abbr": "krkb",
+  "type": "ur",
+  "lat": 64.3072509766,
+  "lon": -21.9279003143,
+  "ele": 10.0,
+  "wigos": "0-352-0-000094",
+  "owner": "Veðurstofa Íslands",
+  "start": 1996,
+  "ending": null
+ },
+ {
+  "station": 1361,
+  "name": "Grindavík",
+  "abbr": "grvik",
+  "type": "sj",
+  "lat": 63.8437805176,
+  "lon": -22.417049408,
+  "ele": 9.3000001907,
+  "wigos": "0-20000-0-04120",
+  "owner": "Veðurstofa Íslands",
+  "start": 2008,
+  "ending": null
+ },
+ {
+  "station": 1350,
+  "name": "Keflavíkurflugvöllur",
+  "abbr": "kefla",
+  "type": "sj",
+  "lat": 63.9828987122,
+  "lon": -22.6005191803,
+  "ele": 50.9000015259,
+  "wigos": "0-20000-0-04018",
+  "owner": "Veðurstofa Íslands",
+  "start": 2008,
+  "ending": null
+ },
+ {
+  "station": 31392,
+  "name": "Hellisheiði",
+  "abbr": "hellh",
+  "type": "sj",
+  "lat": 64.0187835693,
+  "lon": -21.3423805237,
+  "ele": 360.0,
+  "wigos": "0-352-21-031392",
+  "owner": "Vegagerðin",
+  "start": 1992,
+  "ending": null
+ },
+ {
+  "station": 5965,
+  "name": "Þórudalur",
+  "abbr": "thord",
+  "type": "sj",
+  "lat": 65.0363693237,
+  "lon": -14.571100235,
+  "ele": 300.0,
+  "wigos": "0-352-11-005965",
+  "owner": "Landsnet",
+  "start": 2017,
+  "ending": null
+ }
+]

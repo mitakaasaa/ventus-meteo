@@ -1,0 +1,6 @@
+old-2: postgres container cpu 534505 ms, docker-proxy cpu 4030 ms
+old-2: to rules loaded 490.0 s, rss peak 2121 MB, cpu 20.6 s, postgres peak 2.02GiB 
+01:30:35.983379Z collected periods loaded depth_hours=26 covered_minutes=1417 last=2026-12-19 23:00:00 UTC earlier=2026-12-18 23:23:00 UTC elapsed_ms=439782
+01:30:46.673356Z hot state restored from database stations=30000
+01:31:25.352252Z rule windows restored from database observations=6678795 elapsed_ms=17116
+01:31:26.082304Z rules loaded rules=53 broken=0 rule_states=282974 closed_rule_states=0 retired_rule_states=0 stale_rule_states=282974

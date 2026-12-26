@@ -1,0 +1,15 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n            UPDATE rule SET applied_definition = loaded.definition::jsonb\n            FROM UNNEST($1::text[], $2::text[]) AS loaded(id, definition)\n            WHERE rule.id = loaded.id\n              AND rule.applied_definition IS DISTINCT FROM loaded.definition::jsonb\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "TextArray",
+        "TextArray"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "f149e1c27fae8d7fe8505d38a8f77cdb9b898c9630ccf74646f365b27b26a531"
+}

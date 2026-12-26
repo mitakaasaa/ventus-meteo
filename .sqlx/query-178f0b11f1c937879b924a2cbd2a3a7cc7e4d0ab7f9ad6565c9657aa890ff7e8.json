@@ -1,0 +1,32 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n            WITH chunk AS (\n                SELECT id, station_id, rule\n                FROM event\n                WHERE id > $1 AND id < $2\n                ORDER BY id\n                LIMIT $3\n            ), gone AS (\n                DELETE FROM event\n                USING chunk\n                WHERE event.id = chunk.id\n                  AND chunk.id < (\n                      SELECT newer.id\n                      FROM event newer\n                      WHERE newer.station_id = chunk.station_id AND newer.rule = chunk.rule\n                      ORDER BY newer.id DESC\n                      LIMIT 1\n                  )\n                RETURNING event.id\n            )\n            SELECT (SELECT id FROM chunk ORDER BY id DESC LIMIT 1) AS last,\n                   (SELECT count(*) FROM gone) AS \"deleted!\"\n            ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "last",
+        "type_info": "Uuid",
+        "origin": "Expression"
+      },
+      {
+        "ordinal": 1,
+        "name": "deleted!",
+        "type_info": "Int8",
+        "origin": "Expression"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Uuid",
+        "Uuid",
+        "Int8"
+      ]
+    },
+    "nullable": [
+      null,
+      null
+    ]
+  },
+  "hash": "178f0b11f1c937879b924a2cbd2a3a7cc7e4d0ab7f9ad6565c9657aa890ff7e8"
+}

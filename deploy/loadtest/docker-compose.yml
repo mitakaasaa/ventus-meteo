@@ -1,0 +1,31 @@
+# Broker for load tests (stage 5): separate from the main one, so that hundreds of thousands of
+# retained messages of synthetic stations do not stay in its persistence. Postgres is shared, from
+# deploy/docker-compose.yml, and `loadtest setup` creates the database `ventus_load`.
+#   docker compose -f deploy/loadtest/docker-compose.yml up -d
+#   docker compose -f deploy/loadtest/docker-compose.yml down -v
+# `-v` also removes the anonymous volumes of the image (`/mosquitto/data`, `/mosquitto/log`): without it they stay.
+name: ventus-load
+
+services:
+  mosquitto-load:
+    image: eclipse-mosquitto:2
+    environment:
+      WEATHERD_MQTT_PASSWORD: ${WEATHERD_MQTT_PASSWORD:-weatherd}
+    # As in the main broker, but the password file is in an anonymous volume of the image: nothing is
+    # left after `down -v`.
+    command:
+      - sh
+      - -c
+      - |
+        set -e
+        umask 077
+        # The volume survives a restart and a recreation of the container, and `-c` does not write over a file.
+        rm -f /mosquitto/data/passwd
+        mosquitto_passwd -c -b /mosquitto/data/passwd weatherd "$$WEATHERD_MQTT_PASSWORD"
+        chown mosquitto:mosquitto /mosquitto/data/passwd
+        exec mosquitto -c /mosquitto/config/mosquitto.conf
+    ports:
+      - "127.0.0.1:1884:1883"
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ../mosquitto.acl:/mosquitto/config/mosquitto.acl:ro

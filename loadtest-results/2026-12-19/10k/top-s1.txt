@@ -1,0 +1,46 @@
+samples 2858585830
+
+## threads
+100.00% tokio-rt-worker
+
+## self
+ 25.09% [libc.so.6]
+  7.07% <ventus_processor::rules::RuleEngine>::refresh
+  6.36% div_euclid
+  5.65% <ventus_collector::synthetic::Synthetic>::noise
+  3.89% <ventus_processor::window::StationWindows>::insert
+  3.18% is_none_or<chrono::datetime::DateTime<chrono::offset::utc::Utc>, ventus_processor::rules::{impl#4}::observe::{closure_env#0}>
+  2.47% signed
+  2.47% <core::hash::sip::Hasher<core::hash::sip::Sip13Rounds> as core::hash::Hasher>::write
+  2.47% cfree
+  1.77% _mm_movemask_epi8
+  1.41% wrapping_mul
+  1.41% unit
+  1.41% splitmix64
+  1.41% {closure#0}<(ventus_core::station::StationId, ventus_processor::rules::StationState), alloc::alloc::Global, hashbrown::map::equivalent_key::{closure_env#0}<ventus_core::station::StationId, ventus_core::station::StationId, ventus_processor::rules::StationState>>
+  1.41% {closure#0}<(ventus_core::station::StationId, ventus_events::outbox::StationSlots), alloc::alloc::Global, hashbrown::map::equivalent_key::{closure_env#0}<ventus_core::station::StationId, ventus_core::station::StationId, ventus_events::outbox::StationSlots>>
+  1.41% <alloc::raw_vec::RawVecInner>::try_allocate_in
+  1.06% <ventus_collector::synthetic::Synthetic>::metrics
+  1.06% u8to64_le
+  1.06% [libm.so.6]
+  1.06% get_or_insert_with<ventus_processor::window::Minutes, ventus_processor::window::{impl#3}::insert::{closure_env#0}>
+  1.06% copy_nonoverlapping<u8>
+  1.06% capacity<alloc::alloc::Global>
+  0.71% record
+  0.71% probe_seq
+  0.71% next<core::slice::iter::Iter<ventus_processor::rules::Slot>, core::slice::iter::IterMut<ventus_processor::rules::RuleState>>
+  0.71% insert
+  0.71% current_memory<alloc::alloc::Global>
+  0.71% {closure#0}<(ventus_core::station::StationId, ventus_processor::state::Entry), alloc::alloc::Global, hashbrown::map::equivalent_key::{closure_env#0}<ventus_core::station::StationId, ventus_core::station::StationId, ventus_processor::state::Entry>>
+  0.71% clone
+  0.71% build_hasher
+  0.35% write<(ventus_core::station::StationId, ventus_core::station::StationInfo)>
+  0.35% write<((&ventus_core::station::StationId, chrono::datetime::DateTime<chrono::offset::utc::Utc>, ventus_core::observation::Source), usize)>
+  0.35% write_u8<core::hash::sip::Hasher<core::hash::sip::Sip13Rounds>>
+  0.35% wrapping_add
+  0.35% ventus_storage::write::dedupe
+  0.35% <ventus_processor::cadence::Cadence>::is_stale
+  0.35% <ventus_core::station::StationInfo as core::clone::Clone>::clone
+  0.35% unwrap<rumqttc::eventloop::Event>
+  0.35% unpack
+  0.35% <u8 as <[_]>::to_vec_in::ConvertVec>::to_vec::<alloc::alloc::Global>

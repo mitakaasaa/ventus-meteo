@@ -1,0 +1,30 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "INSERT INTO station_health_1h AS h (\n             station_id, hour, interval_s, steady, max_delay_s,\n             delay_1, delay_2, delay_3, delay_5, delay_10, delay_15,\n             delay_20, delay_30, delay_45, delay_60, delay_120, delay_more)\n         SELECT * FROM UNNEST(\n             $1::text[], $2::timestamptz[], $3::int[], $4::bool[], $5::int[],\n             $6::int[], $7::int[], $8::int[], $9::int[], $10::int[], $11::int[],\n             $12::int[], $13::int[], $14::int[], $15::int[], $16::int[], $17::int[])\n         ON CONFLICT (station_id, hour) DO UPDATE SET\n             interval_s = COALESCE(EXCLUDED.interval_s, h.interval_s),\n             steady = EXCLUDED.steady,\n             max_delay_s = GREATEST(h.max_delay_s, EXCLUDED.max_delay_s),\n             delay_1 = h.delay_1 + EXCLUDED.delay_1,\n             delay_2 = h.delay_2 + EXCLUDED.delay_2,\n             delay_3 = h.delay_3 + EXCLUDED.delay_3,\n             delay_5 = h.delay_5 + EXCLUDED.delay_5,\n             delay_10 = h.delay_10 + EXCLUDED.delay_10,\n             delay_15 = h.delay_15 + EXCLUDED.delay_15,\n             delay_20 = h.delay_20 + EXCLUDED.delay_20,\n             delay_30 = h.delay_30 + EXCLUDED.delay_30,\n             delay_45 = h.delay_45 + EXCLUDED.delay_45,\n             delay_60 = h.delay_60 + EXCLUDED.delay_60,\n             delay_120 = h.delay_120 + EXCLUDED.delay_120,\n             delay_more = h.delay_more + EXCLUDED.delay_more",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "TextArray",
+        "TimestamptzArray",
+        "Int4Array",
+        "BoolArray",
+        "Int4Array",
+        "Int4Array",
+        "Int4Array",
+        "Int4Array",
+        "Int4Array",
+        "Int4Array",
+        "Int4Array",
+        "Int4Array",
+        "Int4Array",
+        "Int4Array",
+        "Int4Array",
+        "Int4Array",
+        "Int4Array"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "6302056212306cea3659375bfee91493bb5a0f5d1a7d0d0a4aba547d5a0b21d3"
+}

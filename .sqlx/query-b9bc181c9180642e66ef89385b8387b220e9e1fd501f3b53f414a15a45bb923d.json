@@ -1,0 +1,15 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n            UPDATE rule SET deleted_at = now()\n            WHERE id = $1 AND owner = $2 AND deleted_at IS NULL\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Text",
+        "Text"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "b9bc181c9180642e66ef89385b8387b220e9e1fd501f3b53f414a15a45bb923d"
+}

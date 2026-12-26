@@ -1,0 +1,307 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "92ca41f8-904f-0aaf-816a-06eb57b21332",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3305,
+     55.4749
+    ]
+   },
+   "properties": {
+    "owner": "DMI",
+    "country": "DNK",
+    "anemometerHeight": null,
+    "wmoCountryCode": null,
+    "operationFrom": "2018-11-26T00:00:00Z",
+    "parameterId": [
+     "precip_dur_past10min",
+     "precip_dur_past1h",
+     "precip_past10min",
+     "precip_past1h",
+     "precip_past1min"
+    ],
+    "created": "2026-10-14T10:51:09Z",
+    "barometerHeight": null,
+    "validFrom": "2018-11-26T00:00:00Z",
+    "type": "Pluvio",
+    "stationHeight": 14.0,
+    "regionId": "6",
+    "name": "H. C. Andersen Airport",
+    "wmoStationId": null,
+    "operationTo": null,
+    "updated": null,
+    "stationId": "05408",
+    "validTo": "2025-10-30T11:31:59Z",
+    "status": "Active"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "39909e1c-7a42-e92e-bb8a-9b551596db1a",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3188,
+     55.4709
+    ]
+   },
+   "properties": {
+    "owner": "DMI",
+    "country": "DNK",
+    "anemometerHeight": null,
+    "wmoCountryCode": null,
+    "operationFrom": "2018-11-26T00:00:00Z",
+    "parameterId": [
+     "precip_dur_past10min",
+     "precip_dur_past1h",
+     "precip_past10min",
+     "precip_past1h",
+     "precip_past1min"
+    ],
+    "created": "2026-10-14T10:51:09Z",
+    "barometerHeight": null,
+    "validFrom": "2025-10-30T11:31:59Z",
+    "type": "Pluvio",
+    "stationHeight": 14.0,
+    "regionId": "6",
+    "name": "H. C. Andersen Airport",
+    "wmoStationId": null,
+    "operationTo": null,
+    "updated": null,
+    "stationId": "05408",
+    "validTo": null,
+    "status": "Active"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ab18f2a3-409f-5a2b-d699-49029cdc9848",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "owner": "Danske lufthavne",
+    "country": "DNK",
+    "anemometerHeight": null,
+    "wmoCountryCode": "6080",
+    "operationFrom": "1977-06-01T00:00:00Z",
+    "parameterId": [
+     "cloud_cover",
+     "cloud_height",
+     "humidity",
+     "humidity_past1h",
+     "precip_dur_past10min",
+     "precip_dur_past1h",
+     "precip_past10min",
+     "precip_past1h",
+     "pressure",
+     "pressure_at_sea",
+     "temp_dew",
+     "temp_dry",
+     "temp_grass",
+     "temp_grass_max_past1h",
+     "temp_grass_mean_past1h",
+     "temp_grass_min_past1h",
+     "temp_max_past12h",
+     "temp_max_past1h",
+     "temp_mean_past1h",
+     "temp_min_past12h",
+     "temp_min_past1h",
+     "visib_mean_last10min",
+     "visibility",
+     "weather",
+     "wind_dir",
+     "wind_dir_past1h",
+     "wind_gust_always_past1h",
+     "wind_gust_last1h",
+     "wind_gust_last3h",
+     "wind_gust_last6h",
+     "wind_gust_past10min",
+     "wind_max",
+     "wind_max_per10min_past1h",
+     "wind_min",
+     "wind_min_past1h",
+     "wind_speed",
+     "wind_speed_past1h"
+    ],
+    "created": "2026-10-14T10:51:09Z",
+    "barometerHeight": null,
+    "validFrom": "1977-06-01T00:00:00Z",
+    "type": "Synop",
+    "stationHeight": 15.0,
+    "regionId": "6",
+    "name": "Bornholms Lufthavn",
+    "wmoStationId": "06190",
+    "operationTo": null,
+    "updated": null,
+    "stationId": "06190",
+    "validTo": "2019-01-15T13:34:47Z",
+    "status": "Active"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "e576b382-7320-9fad-004b-dd3b86249d40",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "owner": "Danske lufthavne",
+    "country": "DNK",
+    "anemometerHeight": null,
+    "wmoCountryCode": "6080",
+    "operationFrom": "1977-06-01T00:00:00Z",
+    "parameterId": [
+     "cloud_cover",
+     "cloud_height",
+     "humidity",
+     "humidity_past1h",
+     "precip_dur_past10min",
+     "precip_dur_past1h",
+     "precip_past10min",
+     "precip_past1h",
+     "pressure",
+     "pressure_at_sea",
+     "temp_dew",
+     "temp_dry",
+     "temp_grass",
+     "temp_grass_max_past1h",
+     "temp_grass_mean_past1h",
+     "temp_grass_min_past1h",
+     "temp_max_past12h",
+     "temp_max_past1h",
+     "temp_mean_past1h",
+     "temp_min_past12h",
+     "temp_min_past1h",
+     "visib_mean_last10min",
+     "visibility",
+     "weather",
+     "wind_dir",
+     "wind_dir_past1h",
+     "wind_gust_always_past1h",
+     "wind_gust_last1h",
+     "wind_gust_last3h",
+     "wind_gust_last6h",
+     "wind_gust_past10min",
+     "wind_max",
+     "wind_max_per10min_past1h",
+     "wind_min",
+     "wind_min_past1h",
+     "wind_speed",
+     "wind_speed_past1h"
+    ],
+    "created": "2026-10-14T10:51:09Z",
+    "barometerHeight": 17.0,
+    "validFrom": "2019-01-15T13:34:47Z",
+    "type": "Synop",
+    "stationHeight": 15.0,
+    "regionId": "6",
+    "name": "Bornholms Lufthavn",
+    "wmoStationId": "06190",
+    "operationTo": null,
+    "updated": null,
+    "stationId": "06190",
+    "validTo": "2019-02-01T18:44:07Z",
+    "status": "Active"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "afafad0a-6447-20b4-eae5-c1634f0f57c4",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7494,
+     55.0677
+    ]
+   },
+   "properties": {
+    "owner": "Danske lufthavne",
+    "country": "DNK",
+    "anemometerHeight": 10.0,
+    "wmoCountryCode": "6080",
+    "operationFrom": "1977-06-01T00:00:00Z",
+    "parameterId": [
+     "cloud_cover",
+     "cloud_height",
+     "humidity",
+     "humidity_past1h",
+     "precip_dur_past10min",
+     "precip_dur_past1h",
+     "precip_past10min",
+     "precip_past1h",
+     "pressure",
+     "pressure_at_sea",
+     "temp_dew",
+     "temp_dry",
+     "temp_grass",
+     "temp_grass_max_past1h",
+     "temp_grass_mean_past1h",
+     "temp_grass_min_past1h",
+     "temp_max_past12h",
+     "temp_max_past1h",
+     "temp_mean_past1h",
+     "temp_min_past12h",
+     "temp_min_past1h",
+     "visib_mean_last10min",
+     "visibility",
+     "weather",
+     "wind_dir",
+     "wind_dir_past1h",
+     "wind_gust_always_past1h",
+     "wind_gust_last1h",
+     "wind_gust_last3h",
+     "wind_gust_last6h",
+     "wind_gust_past10min",
+     "wind_max",
+     "wind_max_per10min_past1h",
+     "wind_min",
+     "wind_min_past1h",
+     "wind_speed",
+     "wind_speed_past1h"
+    ],
+    "created": "2026-10-14T10:51:09Z",
+    "barometerHeight": 17.0,
+    "validFrom": "2019-02-01T18:44:07Z",
+    "type": "Synop",
+    "stationHeight": 15.0,
+    "regionId": "6",
+    "name": "Bornholms Lufthavn",
+    "wmoStationId": "06190",
+    "operationTo": null,
+    "updated": null,
+    "stationId": "06190",
+    "validTo": null,
+    "status": "Active"
+   }
+  }
+ ],
+ "timeStamp": "2026-12-22T21:40:25Z",
+ "numberReturned": 1544,
+ "links": [
+  {
+   "href": "https://opendataapi.dmi.dk/v2/metObs/collections/station/items?limit=10000",
+   "rel": "self",
+   "type": "application/geo+json",
+   "title": "This document"
+  },
+  {
+   "href": "https://opendataapi.dmi.dk/v2/metObs/collections/station/items?limit=10000&offset=1544",
+   "rel": "next",
+   "type": "application/geo+json",
+   "title": "Next set of results"
+  }
+ ]
+}

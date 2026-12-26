@@ -1,0 +1,46 @@
+samples 141494948080
+
+## threads
+100.00% tokio-rt-worker
+
+## self
+ 31.90% [libc.so.6]
+ 12.51% serde_json::ser::format_escaped_str_contents::<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>, serde_json::ser::CompactFormatter>
+  3.23% set_len
+  2.85% cfree
+  2.80% <<&mut serde_json::ser::Serializer<_, _> as serde_core::ser::Serializer>::collect_str::Adapter<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>, serde_json::ser::CompactFormatter> as core::fmt::Write>::write_char
+  1.58% <serde_json::ser::Compound<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>, serde_json::ser::CompactFormatter> as serde_core::ser::SerializeMap>::serialize_key::<str>
+  1.32% write_str<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>, serde_json::ser::CompactFormatter>
+  0.99% write_all<bytes::bytes_mut::BytesMut>
+  0.99% <serde_json::ser::Compound<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>, serde_json::ser::CompactFormatter> as serde_core::ser::SerializeStruct>::serialize_field::<core::option::Option<f32>>
+  0.79% reserve
+  0.78% _mm_srli_epi16<3>
+  0.75% add<u8>
+  0.74% _mm_sub_epi16
+  0.73% copy_nonoverlapping<u8>
+  0.69% write_rfc3339<core::fmt::Formatter>
+  0.69% core::fmt::write
+  0.62% <f32 as serde_core::ser::Serialize>::serialize::<&mut serde_json::ser::Serializer<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>>>
+  0.61% <ventus_api::measurements::model::CurrentObservation as serde_core::ser::Serialize>::serialize::<&mut serde_json::ser::Serializer<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>>>
+  0.59% to_decimal<f32, u32>
+  0.57% write_hundreds<core::fmt::Formatter>
+  0.56% unlock
+  0.53% write<f32>
+  0.53% <sqlx_postgres::row::PgRow as sqlx_core::row::Row>::try_get_unchecked::<core::option::Option<f32>, usize>
+  0.53% lock
+  0.50% len
+  0.48% tcache_get_n
+  0.47% decode<sqlx_postgres::database::Postgres, f32>
+  0.46% capacity
+  0.42% <core::fmt::Formatter as core::fmt::Write>::write_char
+  0.40% <ventus_api::measurements::model::CurrentObservation as core::convert::From<ventus_processor::state::Current>>::from
+  0.40% spare_capacity_mut
+  0.40% malloc
+  0.40% {closure#0}<(ventus_core::station::StationId, ventus_processor::state::Entry), alloc::alloc::Global, hashbrown::map::equivalent_key::{closure_env#0}<ventus_core::station::StationId, ventus_core::station::StationId, ventus_processor::state::Entry>>
+  0.32% <sqlx_postgres::row::PgRow as sqlx_core::row::Row>::try_get_raw::<&usize>
+  0.32% <f32 as zmij::private::Sealed>::write_to_zmij_buffer
+  0.32% branch<ventus_processor::state::Latest>
+  0.31% len_utf8
+  0.31% format_escaped_str<&mut bytes::buf::writer::Writer<bytes::bytes_mut::BytesMut>, serde_json::ser::CompactFormatter>
+  0.31% equal_same_length<u8, u8>
+  0.29% count_trailing_nonzeros
