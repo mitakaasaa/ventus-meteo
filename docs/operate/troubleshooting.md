@@ -100,8 +100,8 @@ working that day, so add up to a third):
 
 - **Measurements**: about 350 MB a day. They are compressed to a sixth after 7 days and deleted after 30, so
   they stay at about 4 GB.
-- **Hourly and daily values**: about 100 MB a day. They are **kept forever**, so this is the part that grows: about
-  35 GB a year.
+- **Hourly and daily values**: about 17 MB a day. They are **kept forever**, so this is the part that grows: about
+  6 GB a year. The last weeks are not compressed yet and take up to 2.5 GB more.
 - Events are kept for 90 days, and take little space.
 
 To store less, use fewer sources: see `WEATHERD_PROVIDER` in [Settings](../reference/settings.md#common).

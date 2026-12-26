@@ -113,8 +113,8 @@ and up to 10,000 events while the broker is down.
 | Table | Contents | Kept |
 |---|---|---|
 | `observation` | one row per station, time and source, a column for each metric | 30 days, compressed after 7 |
-| `observation_1h`, `observation_1d` | sums, counts, minimums and maximums, updated by TimescaleDB | forever |
-| `observation_precipitation_1h`, `..._1d` | the same for precipitation, where an hour is `(13:00, 14:00]` | forever |
+| `observation_1h`, `observation_1d` | sums, counts, minimums and maximums, updated by TimescaleDB | forever, compressed after 10 days |
+| `observation_precipitation_1h`, `..._1d` | the same for precipitation, where an hour is `(13:00, 14:00]` | forever, compressed after 10 days |
 | `station` | names and coordinates | forever |
 | `rule`, `event` | rules and the changes of their states | rules forever, events 90 days, the last one of each pair forever |
 | `api_user`, `api_key` | users and hashes of keys | forever |

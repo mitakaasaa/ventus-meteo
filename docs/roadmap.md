@@ -8,11 +8,6 @@ works.
 - **Comparison of sources** with each other and of stations with their neighbours. It should find sensors that
   are wrong by a constant amount, which the [monitor](develop/internals/station-monitor.md) cannot see. Known
   example: `dhmz-zavizan`.
-- **Compression of hourly and daily values.** They are kept forever and are not compressed: about 100 MB a
-  day, 35 GB a year, with the default sources. Rows of measurements shrink to a sixth when compressed; for
-  hourly values this has not been measured. Compress only what is older than the refresh windows (8 and 9
-  days). Then update the numbers in [Install on a server](operate/install.md) and
-  [Watch the service](operate/troubleshooting.md).
 
 ## Terms of the sources
 

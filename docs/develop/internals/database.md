@@ -38,6 +38,12 @@ refresh, up to an hour later.
   with nothing but precipitation has `samples = 0`.
 - **The refresh looks back 8 and 9 days.** Less than the depth of the catch-up would miss late data. More than
   30 days would erase the hours whose rows have been deleted.
+- **They are compressed after 10 days**, when no refresh touches them any more. Hourly values shrink to a
+  quarter, precipitation to a thirtieth, and reading does not get slower. Change the refresh window and this
+  number together; the test `policies_match_the_backfill_depth` guards it.
+- **Chunks of the daily values are 90 days**, those of the hourly ones 10. Compression groups rows by station,
+  and a station has only 10 daily rows in 10 days: such small groups took five times more space than without
+  compression.
 
 ### Create an aggregate again
 
@@ -51,6 +57,8 @@ the rows, 30 days, is lost.** Follow the migrations `20261218000000` to `2026121
    hours before days.
 3. Put all policies back in the last migration. Without a policy the values disappear after 30 days, together
    with the rows.
+4. Put compression and the size of the chunks back too: they are gone with the old aggregate. Copy them from
+   `20261226000000_compress_aggregates.sql`.
 
 ## Events
 
