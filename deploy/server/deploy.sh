@@ -129,7 +129,8 @@ if [ ! -f .unfinished ]; then
         cp -p weatherd weatherd.previous
     fi
     echo "$backup $before" >.unfinished.new
-    sync weatherd* .unfinished.new "$backup"
+    # Everything in this folder has to be on the disk before the mark is: the server may lose power.
+    sync -f .
     mv .unfinished.new .unfinished
 fi
 read -r good_backup good_migrations <.unfinished
