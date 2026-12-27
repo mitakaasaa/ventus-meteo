@@ -6,6 +6,9 @@ can reach it over HTTPS and encrypted MQTT.
 To try the service on your computer, use [Get your first measurement](../guide/quick-start.md)
 instead: it takes one command per part.
 
+A script can do these steps for you and prepare the server for deployments from GitHub: see
+[Deploy from GitHub](deploy-from-github.md).
+
 ## Before you start
 
 - A Linux server with systemd. The steps are written for Debian and Ubuntu.
@@ -58,7 +61,7 @@ the data is used.
    umask 022
    ```
 
-   Docker, the service and your shell all read this file. Write values without quotes and spaces. All
+   Docker, the service and your shell all read this file. Write values without quotes, spaces and `$`. All
    possible settings are in [Settings](../reference/settings.md). The last line lets the service see the
    addresses of the clients behind Caddy; it needs them for the
    [request limits](../reference/settings.md#request-limits).

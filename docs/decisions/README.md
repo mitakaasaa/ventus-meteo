@@ -23,6 +23,7 @@ of memory and processor, speed of development.
 | [0013](0013-invented-data-is-kept-apart.md) | Invented data is never mixed with real data |
 | [0014](0014-current-values-in-pages.md) | Current values of the whole network come in pages |
 | [0015](0015-request-limits-in-the-service.md) | The service itself limits requests |
+| [0016](0016-deployment-from-github.md) | Deployment from GitHub with a button |
 
 To add one, copy the sections of an existing page and take the next number. A decision that no longer holds
 stays here with the status `superseded by NNNN`.
