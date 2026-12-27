@@ -1,0 +1,94 @@
+# Builds weatherd and installs it on the server. Started by hand: Actions, Deploy, Run workflow.
+# How to set it up: docs/operate/deploy-from-github.md.
+name: Deploy
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One at a time, and a started one is never cancelled half way.
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+env:
+  CARGO_TERM_COLOR: always
+  SQLX_OFFLINE: "true"
+
+jobs:
+  build:
+    name: Build
+    if: github.ref == 'refs/heads/master'
+    # Not `latest`: a program built on a newer system than the server may not start there.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - name: CI has passed for this commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          passed=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow ci.yml --commit "$GITHUB_SHA" \
+            --status success --json databaseId --jq length)
+          if [ "$passed" = 0 ]; then
+            echo "::error::CI has not passed for $GITHUB_SHA. Wait for it or fix it, then deploy."
+            exit 1
+          fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+      - run: cargo build --release --locked -p weatherd
+      - name: Pack
+        run: |
+          mkdir -p package/config
+          cp target/release/weatherd package/
+          cp docs/examples/server/* deploy/mosquitto.acl deploy/server/deploy.sh package/config/
+          echo "$GITHUB_SHA" > package/COMMIT
+          tar -czf ventus.tar.gz -C package weatherd COMMIT config
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ventus
+          path: ventus.tar.gz
+          retention-days: 7
+
+  # Apart from the build: the build runs code of all dependencies, and the key must not be near it.
+  deploy:
+    name: Deploy
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    environment: production
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: ventus
+      - name: Install on the server
+        env:
+          KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          HOST: ${{ vars.DEPLOY_HOST }}
+          KNOWN_HOSTS: ${{ vars.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          if [ -z "$KEY" ] || [ -z "$HOST" ] || [ -z "$KNOWN_HOSTS" ]; then
+            echo "::error::Set DEPLOY_SSH_KEY, DEPLOY_HOST and DEPLOY_KNOWN_HOSTS in the environment production"
+            exit 1
+          fi
+          set -o pipefail
+          umask 077
+          printf '%s\n' "$KEY" > "$RUNNER_TEMP/key"
+          printf '%s\n' "$KNOWN_HOSTS" > "$RUNNER_TEMP/known_hosts"
+          # The key is tied to one command on the server, deploy.sh, which reads the archive. Its warnings
+          # and errors are shown on the page of the run.
+          ssh -T -i "$RUNNER_TEMP/key" -o IdentitiesOnly=yes -o BatchMode=yes \
+            -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$RUNNER_TEMP/known_hosts" \
+            -o ConnectTimeout=20 -o ServerAliveInterval=15 -o ServerAliveCountMax=8 \
+            "ventus-deploy@$HOST" < ventus.tar.gz | sed -uE 's/^(warning|error): /::\1::/'
+      - name: The service answers from outside
+        env:
+          HOST: ${{ vars.DEPLOY_HOST }}
+        run: curl -fsS --retry 5 --retry-all-errors --max-time 20 "https://$HOST/healthz" -o /dev/null

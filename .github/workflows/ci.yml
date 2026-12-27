@@ -60,6 +60,7 @@ jobs:
           persist-credentials: false
           fetch-depth: 0
       - run: python3 .github/check_links.py
+      - run: shellcheck --severity=warning deploy/server/*.sh docs/examples/server/*.sh
       # The service refuses to start on a database where a migration was applied in another form.
       - name: Existing migrations are not changed
         if: github.event_name == 'pull_request'

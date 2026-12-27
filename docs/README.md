@@ -23,6 +23,7 @@ something starts or ends: frost, fog, strong wind, or a rule of your own.
 | I want to | Page |
 |---|---|
 | install the service on a server | [Install on a server](operate/install.md) |
+| install new versions with a button on GitHub | [Deploy from GitHub](operate/deploy-from-github.md) |
 | let people create rules | [Give people access](operate/manage-users.md) |
 | change frost, fog and strong wind, or add a rule for everybody | [Change the rules for everybody](operate/change-system-rules.md) |
 | not lose data, install a new version | [Back up and upgrade](operate/back-up-and-upgrade.md) |

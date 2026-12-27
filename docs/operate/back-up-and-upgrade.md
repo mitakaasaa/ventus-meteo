@@ -74,6 +74,9 @@ docker compose restart mosquitto
 
 ## Upgrade the service
 
+If you [deploy from GitHub](deploy-from-github.md), the button does these steps. The copy of the
+database stays on the server.
+
 1. [Make a backup](#make-a-backup). **There is no way back without it:** a new version changes the
    database, and the old version refuses to start on it.
 
