@@ -95,13 +95,15 @@ How much the data takes:
 docker compose exec -T postgres psql -U weatherd -c "SELECT pg_size_pretty(pg_database_size('weatherd'))"
 ```
 
-What to expect with the default sources, measured in December 2026 with about 12,000 stations (`e-soh` was not
-working that day, so add up to a third):
+What to expect with the default sources, measured on a server on 29 December 2026 with 16,600 stations:
 
-- **Measurements**: about 350 MB a day. They are compressed to a sixth after 7 days and deleted after 30, so
-  they stay at about 4 GB.
-- **Hourly and daily values**: about 17 MB a day. They are **kept forever**, so this is the part that grows: about
-  6 GB a year. The last weeks are not compressed yet and take up to 2.5 GB more.
+- **Measurements**: about 425 MB a day. After 7 days they are compressed, a full day from 299 MB to 21 MB, and
+  after 30 days deleted, so they stay at about 4 GB.
+- **Hourly and daily values**: about 29 MB a day after compression. They are **kept forever**, so this is the part
+  that grows: about 10 GB a year. This is an estimate: the rows were counted on the server, the compression was
+  measured earlier on another computer. What is not compressed yet takes up to 4 GB more.
+- **Hourly health of the stations**: about 60 MB a day before compression. It is compressed after 7 days and
+  deleted after 90, so expect 1–2 GB.
 - Events are kept for 90 days, and take little space.
 
 To store less, use fewer sources: see `WEATHERD_PROVIDER` in [Settings](../reference/settings.md#common).
